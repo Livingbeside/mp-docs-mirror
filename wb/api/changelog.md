@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-11-27T02:47:26Z"
-content_sha: 5d846ed7a0fd99f4
+fetched_at: "2026-11-30T02:54:54Z"
+content_sha: fe77c850e493d7cd
 ---
 
 # Журнал изменений WB API
@@ -20,35 +20,35 @@ content_sha: 5d846ed7a0fd99f4
 
 Пн
 
-23
+30
 
 Вт
 
-24
+1
 
 Ср
 
-25
+2
 
 Чт
 
-26
+3
 
 Пт
 
-27
+4
 
 Сб
 
-28
+5
 
 Вс
 
-29
+6
 
 Пн
 
-30
+7
 
 Поиск
 
