@@ -9,7 +9,7 @@ tags:
 spec_version: instorepickup
 source: "https://dev.wildberries.ru/docs/openapi/in-store-pickup"
 deprecated: false
-content_sha: 9b5c655ddd964a73
+content_sha: d0ff5caa19585ea6
 ---
 
 # Сообщить, что заказы приняты покупателями
@@ -45,12 +45,12 @@ content_sha: 9b5c655ddd964a73
   - `orderId` — integer **обязательный**. ID сборочного задания
   - `isError` — boolean **обязательный**. Есть ли ошибки
   - `errors` — array[object]. Детали ошибки
-    - `code` — integer. Код ошибки: - `404` - `409` - `400`
-    - `detail` — string. - `NotFound` — сборочное задание не найдено - `StatusMismatch` — операция невозможна для этого статуса сборочного задания - `ImeiIsNotFilled` — не заполнен IMEI - `OrderNotB2B` — операция доступна только для сборочных заданий с признаком B2B-продажи `"isB2b":true` - `InvalidOriginCountryCode` — некорректный код страны происхождения товара
+    - `code` — integer **обязательный**. Код ошибки: - `404` - `409` - `400`
+    - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено - `StatusMismatch` — операция невозможна для этого статуса сборочного задания - `ImeiIsNotFilled` — не заполнен IMEI - `OrderNotB2B` — операция доступна только для сборочных заданий с признаком B2B-продажи `"isB2b":true` - `InvalidOriginCountryCode` — некорректный код страны происхождения товара
 
 **400** — Неправильный запрос
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки
@@ -73,7 +73,7 @@ content_sha: 9b5c655ddd964a73
 
 **403** — Доступ запрещён
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки

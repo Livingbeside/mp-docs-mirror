@@ -9,7 +9,7 @@ tags:
 spec_version: instorepickup
 source: "https://dev.wildberries.ru/docs/openapi/in-store-pickup"
 deprecated: false
-content_sha: 75d6f3f8dad44301
+content_sha: 528d6c651906ade5
 ---
 
 # Закрепить коды маркировки Честного знака за сборочными заданиями
@@ -56,7 +56,7 @@ content_sha: 75d6f3f8dad44301
 
 **400** — Неправильный запрос
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки
@@ -79,8 +79,8 @@ content_sha: 75d6f3f8dad44301
 
 **403** — Доступ запрещён
 
-- `code` — string. Код ошибки
-- `message` — string. Описание ошибки
+- `code` — string **обязательный**. Код ошибки
+- `message` — string **обязательный**. Описание ошибки
 - `data` — object. Дополнительные данные, обогащающие ошибку
 
 **429** — Слишком много запросов

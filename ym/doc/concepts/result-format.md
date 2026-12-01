@@ -2,8 +2,8 @@
 title: Формат ответа
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/result-format.md"
-fetched_at: "2026-11-28T02:53:44Z"
-content_sha: 5aa08a99f3d625f9
+fetched_at: "2026-12-01T02:55:50Z"
+content_sha: 13d51fca876c2ce2
 ---
 
 ---
@@ -17,10 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/result-format.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22349463
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
     rel: describedby
 ---
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22349463
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
+
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
 
 # Формат ответа
 

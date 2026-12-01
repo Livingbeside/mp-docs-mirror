@@ -9,7 +9,7 @@ tags:
 spec_version: instorepickup
 source: "https://dev.wildberries.ru/docs/openapi/in-store-pickup"
 deprecated: false
-content_sha: 781c11db3c83c06e
+content_sha: 340c1fe2a78d73c3
 ---
 
 # Получить список новых сборочных заданий
@@ -34,32 +34,32 @@ content_sha: 781c11db3c83c06e
 
 **200** — Успешно
 
-- `orders` — array[object]. Список сборочных заданий
-  - `ddate` — string. Планируемая дата доставки
-  - `salePrice` — integer. Цена продавца в валюте продажи с учётом скидки продавца, без учёта скидки WB Клуба, умноженная на 100. Предоставляется в информационных целях
-  - `requiredMeta` — array[string]. Список идентификаторов маркировки, доступных для сборочного задания
-  - `article` — string. Артикул продавца
-  - `rid` — string. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчет о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
-  - `createdAt` — string<date-time>. Дата и время создания сборочного задания
-  - `warehouseAddress` — string. Адрес магазина (склада продавца), на который поступило сборочное задание
-  - `orderCode` — string. Уникальный ID заказа покупателя
-  - `payMode` — string. Режим оплаты: - `prepaid` — предоплатный - `postpaid` — постоплатный - `unknown` — неизвестный
-  - `skus` — array[string]. Массив баркодов товара
-  - `id` — integer. ID сборочного задания
-  - `warehouseId` — integer. ID склада продавца, на который поступило сборочное задание
-  - `nmId` — integer. Артикул WB
-  - `chrtId` — integer<uint64>. ID размера товара в системе WB
-  - `price` — integer. Цена в валюте продажи с учетом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Код валюты продажи указан в поле `currencyCode`. Предоставляется в информационных целях
-  - `finalPrice` — integer. Сумма к оплате покупателем в валюте продажи с учётом всех скидок, умноженная на 100. Код валюты продажи указан в поле `currencyCode`. Предоставляется в информационных целях. Используйте значение поля `finalPrice`, только если в ответе метода получения [цены продавца и суммы к оплате](./in-store-pickup#tag/inStorePickupAssemblyOrders/operation/postV3ClickCollectOrdersFinalPrice) вернулось `"data": null`. Во всех остальных случаях используйте значение поля `originalFinalPrice` из ответа указанного метода
-  - `convertedPrice` — integer. Цена в валюте страны продавца с учетом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Код валюты продажи указан в поле `currencyCode`. Предоставляется в информационных целях
-  - `convertedFinalPrice` — integer. Сумма к оплате покупателем в валюте страны продавца с учетом всех скидок, умноженная на 100. Предоставляется в информационных целях. Используйте значение поля `convertedFinalPrice`, только если в ответе метода получения [цены продавца и суммы к оплате](./in-store-pickup#tag/inStorePickupAssemblyOrders/operation/postV3ClickCollectOrdersFinalPrice) вернулось `"data": null`. Во всех остальных случаях используйте значение поля `convertedOriginalFinalPrice` из ответа того же метода
-  - `currencyCode` — integer<ISO 4217>. Код валюты продажи
-  - `convertedCurrencyCode` — integer<ISO 4217>. Код валюты страны продавца
-  - `cargoType` — integer (1, 2, 3). Тип товара: - `1` — малогабаритный товар (МГТ) - `2` — сверхгабаритный товар (СГТ) - `3` — крупногабаритный товар (КГТ+)
-  - `isZeroOrder` — boolean. Признак заказа товара с нулевым остатком: - `false` — заказ сделан на товар с ненулевым остатком - `true` — заказ сделан на товар с нулевым остатком. Такой заказ можно отменить без штрафа за отмену
+- `orders` — array[object] **обязательный**. Список сборочных заданий
+  - `ddate` — string **обязательный**. Планируемая дата доставки
+  - `salePrice` — integer **обязательный**. Цена продавца в валюте продажи с учётом скидки продавца, без учёта скидки WB Клуба, умноженная на 100. Предоставляется в информационных целях
+  - `requiredMeta` — array[string] **обязательный**. Список идентификаторов маркировки, доступных для сборочного задания
+  - `article` — string **обязательный**. Артикул продавца
+  - `rid` — string **обязательный**. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчет о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
+  - `createdAt` — string<date-time> **обязательный**. Дата и время создания сборочного задания
+  - `warehouseAddress` — string **обязательный**. Адрес магазина (склада продавца), на который поступило сборочное задание
+  - `orderCode` — string **обязательный**. Уникальный ID заказа покупателя
+  - `payMode` — string **обязательный**. Режим оплаты: - `prepaid` — предоплатный - `postpaid` — постоплатный - `unknown` — неизвестный
+  - `skus` — array[string] **обязательный**. Массив баркодов товара
+  - `id` — integer **обязательный**. ID сборочного задания
+  - `warehouseId` — integer **обязательный**. ID склада продавца, на который поступило сборочное задание
+  - `nmId` — integer **обязательный**. Артикул WB
+  - `chrtId` — integer<uint64> **обязательный**. ID размера товара в системе WB
+  - `price` — integer **обязательный**. Цена в валюте продажи с учетом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Код валюты продажи указан в поле `currencyCode`. Предоставляется в информационных целях
+  - `finalPrice` — integer **обязательный**. Сумма к оплате покупателем в валюте продажи с учётом всех скидок, умноженная на 100. Код валюты продажи указан в поле `currencyCode`. Предоставляется в информационных целях. Используйте значение поля `finalPrice`, только если в ответе метода получения [цены продавца и суммы к оплате](./in-store-pickup#tag/inStorePickupAssemblyOrders/operation/postV3ClickCollectOrdersFinalPrice) вернулось `"data": null`. Во всех остальных случаях используйте значение поля `originalFinalPrice` из ответа указанного метода
+  - `convertedPrice` — integer **обязательный**. Цена в валюте страны продавца с учетом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Код валюты продажи указан в поле `currencyCode`. Предоставляется в информационных целях
+  - `convertedFinalPrice` — integer **обязательный**. Сумма к оплате покупателем в валюте страны продавца с учетом всех скидок, умноженная на 100. Предоставляется в информационных целях. Используйте значение поля `convertedFinalPrice`, только если в ответе метода получения [цены продавца и суммы к оплате](./in-store-pickup#tag/inStorePickupAssemblyOrders/operation/postV3ClickCollectOrdersFinalPrice) вернулось `"data": null`. Во всех остальных случаях используйте значение поля `convertedOriginalFinalPrice` из ответа того же метода
+  - `currencyCode` — integer<ISO 4217> **обязательный**. Код валюты продажи
+  - `convertedCurrencyCode` — integer<ISO 4217> **обязательный**. Код валюты страны продавца
+  - `cargoType` — integer (1, 2, 3) **обязательный**. Тип товара: - `1` — малогабаритный товар (МГТ) - `2` — сверхгабаритный товар (СГТ) - `3` — крупногабаритный товар (КГТ+)
+  - `isZeroOrder` — boolean **обязательный**. Признак заказа товара с нулевым остатком: - `false` — заказ сделан на товар с ненулевым остатком - `true` — заказ сделан на товар с нулевым остатком. Такой заказ можно отменить без штрафа за отмену
   - `tireService` — boolean. Указал ли покупатель, что ему требуется услуга шиномонтажа: - `false` — нет, услуга шиномонтажа не требуется - `true` — да, услуга шиномонтажа требуется
-  - `options` — object. Опции заказа
-    - `isB2b` — boolean. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
+  - `options` — object **обязательный**. Опции заказа
+    - `isB2b` — boolean **обязательный**. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
 
 **401** — Не авторизован
 
@@ -79,8 +79,8 @@ content_sha: 781c11db3c83c06e
 
 **403** — Доступ запрещён
 
-- `code` — string. Код ошибки
-- `message` — string. Описание ошибки
+- `code` — string **обязательный**. Код ошибки
+- `message` — string **обязательный**. Описание ошибки
 - `data` — object. Дополнительные данные, обогащающие ошибку
 
 **429** — Слишком много запросов

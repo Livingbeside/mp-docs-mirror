@@ -9,7 +9,7 @@ tags:
 spec_version: instorepickup
 source: "https://dev.wildberries.ru/docs/openapi/in-store-pickup"
 deprecated: false
-content_sha: d708d0e4acde3dd3
+content_sha: 79d671a4b18b5543
 ---
 
 # Получить цены продавца и суммы к оплате
@@ -53,11 +53,11 @@ content_sha: d708d0e4acde3dd3
   - `errors` — array[object]. Детали ошибки
     - `code` — integer **обязательный**. Код ошибки: - `404` — `NotFound` - `400` — `StatusMismatch` - `422` — `PriceNotCalculated`
     - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено (`404`) - `StatusMismatch` — операция невозможна для этого статуса сборочного задания (`400`) - `PriceNotCalculated` — операция невозможна для сборочных заданий, созданных ранее 23.07.2026 (`422`)
-  - `isError` — boolean. Есть ли ошибки
+  - `isError` — boolean **обязательный**. Есть ли ошибки
 
 **400** — Неправильный запрос
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки
@@ -80,7 +80,7 @@ content_sha: d708d0e4acde3dd3
 
 **403** — Доступ запрещён
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки

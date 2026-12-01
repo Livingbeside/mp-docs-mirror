@@ -9,7 +9,7 @@ tags:
 spec_version: instorepickup
 source: "https://dev.wildberries.ru/docs/openapi/in-store-pickup"
 deprecated: false
-content_sha: bae4e338ca4dd8af
+content_sha: 251e5c2512d42230
 ---
 
 # Закрепить GTIN за сборочными заданиями
@@ -54,7 +54,7 @@ content_sha: bae4e338ca4dd8af
 
 **400** — Неправильный запрос
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки
@@ -77,8 +77,8 @@ content_sha: bae4e338ca4dd8af
 
 **403** — Доступ запрещён
 
-- `code` — string. Код ошибки
-- `message` — string. Описание ошибки
+- `code` — string **обязательный**. Код ошибки
+- `message` — string **обязательный**. Описание ошибки
 - `data` — object. Дополнительные данные, обогащающие ошибку
 
 **429** — Слишком много запросов

@@ -9,7 +9,7 @@ tags:
 spec_version: instorepickup
 source: "https://dev.wildberries.ru/docs/openapi/in-store-pickup"
 deprecated: false
-content_sha: 8cd1db7004668142
+content_sha: 9e2e0f45d365f898
 ---
 
 # Получить статусы сборочных заданий
@@ -66,17 +66,17 @@ content_sha: 8cd1db7004668142
 
 **200** — Успешно
 
-- `orders` — array[object]. Информация о статусах
-  - `errors` — array[object]. Информация об ошибке
+- `orders` — array[object] **обязательный**. Информация о статусах
+  - `errors` — array[object] **обязательный**. Информация об ошибке
     - `code` — integer **обязательный**. Код ошибки
     - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено
   - `orderId` — integer **обязательный**. ID сборочного задания
-  - `supplierStatus` — string. Статус сборочного задания, установленный продавцом
-  - `wbStatus` — string. Статус сборочного задания в системе Wildberries
+  - `supplierStatus` — string **обязательный**. Статус сборочного задания, установленный продавцом
+  - `wbStatus` — string **обязательный**. Статус сборочного задания в системе Wildberries
 
 **400** — Неправильный запрос
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки
@@ -99,7 +99,7 @@ content_sha: 8cd1db7004668142
 
 **403** — Доступ запрещён
 
-- `detail` — object. Детали ошибки
+- `detail` — object **обязательный**. Детали ошибки
 - `origin` — string **обязательный**. ID внутреннего сервиса WB
 - `requestId` — string **обязательный**. Уникальный ID запроса
 - `title` — string **обязательный**. Заголовок ошибки

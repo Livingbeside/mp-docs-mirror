@@ -4,17 +4,17 @@ marketplace: ozon
 kind: article
 path: /contract-for-sellers/account-brand/contract-for-brands-en
 source: "https://seller-edu.ozon.ru/libra/contract-for-sellers/account-brand/contract-for-brands-en"
-updated: "2026-09-25 15:45:08"
+updated: "2026-11-30 15:34:19"
 doc_id: 660
-fetched_at: "2026-10-27T02:42:25Z"
-content_sha: 88f4469c2513377e
+fetched_at: "2026-12-01T02:53:06Z"
+content_sha: b160a121cfa04609
 ---
 
 # Trademark Holder Agreement
 
 _Главная / Договоры для Продавцов на платформе Ozon / Договор кабинета бренда_
 
-This revision is effective as of  October 1, 2026. We publish amendments in advance: if the rules on this page are not already in effect, see the [previous version](https://seller-edu.ozon.ru/contract-for-sellers/account-brand/spisok-izmenenii-contract-for-brands).
+This revision is effective as of December 7, 2026. We publish amendments in advance: if the rules on this page are not already in effect, see the [previous version](https://seller-edu.ozon.ru/contract-for-sellers/account-brand/spisok-izmenenii-contract-for-brands).
 
 By accepting the Trademark Holder Agreement (hereinafter referred to as the Agreement), the Right Holder confirms that they have read its text and fully understand its terms and conditions. If the Right Holder disagrees with the terms and conditions, they are obliged to refuse to enter into the Agreement.
 
@@ -393,65 +393,45 @@ The Right Holder shall regularly check the Brand PA and email for such Notices. 
 
 14.5. All disputes shall be resolved through negotiations. The period for examining the Right Holder's claim shall be 30 calendar days of its receipt. Ozon has the right to request from the Right Holder additional information and documents, failing which Ozon may refusing to examine the claim. If an agreement is not reached, the dispute shall be settled at the Arbitrazh court of the city of Moscow in accordance with the applicable laws of the Russian Federation.
 
-# 15. Specific Provisions for Foreign Sellers
+# 15. Definitions
 
-15.1. The provisions specified in this Section of the Agreement shall apply to Rights Holders who are Foreign Sellers.
+15.1. **Ozon** shall mean Internet Solutions Limited Liability Company (OGRN: 1027739244741, INN: 7704217370; KPP: 770301001, having its registered office at: 123112, Moscow, 10 Presnenskaya Embankment, floor 41, Premise I, room 6), that owns and operates the Platform.
 
-15.2. By registering on the Platform as a Right Holder, Foreign Seller agrees to be bound by the terms of this Agreement. The provisions of Clauses 1.1 and 1.2 of the Agreement shall not be applicable to Foreign Sellers.
+15.2. **Supplier Storefront** shall the namesake section of the service interface on the website [https://data.ozon.ru/](https://data.ozon.ru/), as well as the “Suppliers” section in the Seller's Personal Account on the Platform.
 
-15.3. The terms and conditions of the Agreement shall apply provided that the Subscription (as the part of Premium Plus, Premium Pro services), additional services, or features are available in the Brand PA.
+15.3. **Client** shall mean a fully legally capable physical person (individual entrepreneur) or a legal entity purchasing products from the Seller via the Platform (or a party specified as the recipient of the goods) solely for personal use, rather then for business purposes.
 
-15.4. Services for promoting products under the Right Holder's Trademark are provided by Ozon to Foreign Sellers within the framework of the provisions of the [Contract for the placement of goods from abroad on Ozon Platform (cross-border)](https://docs.ozon.ru/global/en/contracts-for-sellers/dogovor/?country=CN) (is not part of the Agreement except in cases specified in it), governing the Brand promotion service.
+15.4. **BES key** shall mean a unique sequence of symbols intended for creating an electronic signature. Codes, passwords and other means or their combination can play the role of the BES key.  BES is created by the Rights Holder in the Ozon information system when confirming actions in the brand PA using the BES key, successful authentication by the Rights Holder in the brand PA or entering a digital code received by the Rights Holder via SMS, including when authenticating via Ozon ID.
 
-15.5. The following links shall apply to the indicated Rights Holders instead of the corresponding links specified in the Agreement:
+15.5. **Brand PA** shall mean the Right Holder's personal account on the Platform that contains information about the Right Holder.
 
-| **Section** | **Applicable link** |
-| --- | --- |
-| 4. Inspection of the Right Holder's Documents | [List of documents](https://docs.ozon.ru/global/en/brand-account/brand-account-registration/?country=CN#document-list) |
-| 6. Premium Brand Subscription | [The Subscription access period](https://docs.ozon.ru/global/en/brand-account/premium-brand/?country=CN) [Contract for Ozon Platform Sellers](https://docs.ozon.ru/global/en/contracts-for-sellers/dogovor/?country=CN) (Contract for the placement of goods from abroad on Ozon Platform (cross-border)) [Ozon Tech services agreement](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/contract-ozon-technology) |
-| 9. Product Promotion | [Requirements for Advertising Materials](https://docs.ozon.ru/global/en/promotion/media-advertising/requirements-to-advertising-materials/?country=CN) |
+15.6. **Advertising data operator** shall mean the owner of a computer program designed to identify dissemination of advertising on the Internet information and telecommunications network, authorized by Roskomnadzor to keep records of advertising on the Internet information and telecommunications network and provide information to Roskomnadzor.
 
-# 16. Definitions
+15.7. **Platform** shall mean an aggregator of information about products, i.e. information system (computer program) posted on the Website.
 
-16.1. **Ozon** shall mean Internet Solutions Limited Liability Company (OGRN: 1027739244741, INN: 7704217370; KPP: 770301001, having its registered office at: 123112, Moscow, 10 Presnenskaya Embankment, floor 41, Premise I, room 6), that owns and operates the Platform.
+15.8. **Subscription** – Subscription Premium Brand.
 
-16.2. **Supplier Storefront** shall the namesake section of the service interface on the website [https://data.ozon.ru/](https://data.ozon.ru/), as well as the “Suppliers” section in the Seller's Personal Account on the Platform.
-
-16.3. **Client** shall mean a fully legally capable physical person (individual entrepreneur) or a legal entity purchasing products from the Seller via the Platform (or a party specified as the recipient of the goods) solely for personal use, rather then for business purposes.
-
-16.4. **BES key** shall mean a unique sequence of symbols intended for creating an electronic signature. Codes, passwords and other means or their combination can play the role of the BES key.  BES is created by the Rights Holder in the Ozon information system when confirming actions in the brand PA using the BES key, successful authentication by the Rights Holder in the brand PA or entering a digital code received by the Rights Holder via SMS, including when authenticating via Ozon ID.
-
-16.5. **Brand PA** shall mean the Right Holder's personal account on the Platform that contains information about the Right Holder.
-
-16.6. **Advertising data operator** shall mean the owner of a computer program designed to identify dissemination of advertising on the Internet information and telecommunications network, authorized by Roskomnadzor to keep records of advertising on the Internet information and telecommunications network and provide information to Roskomnadzor.
-
-16.7. **Platform** shall mean an aggregator of information about products, i.e. information system (computer program) posted on the Website.
-
-16.8. **Subscription** – Subscription Premium Brand.
-
-16.9. **Right Holder** shall mean:
+15.9. **Right Holder** shall mean:
 
 (a) the **principal Right Holder**, a person in whose name the Trademark is registered;
 
 (b) the **Right Holder’ Representative** shall mean an individual entrepreneur, legal entity or a branch of a legal entity representing the Right Holder’s interests for Trademark protection under a power of attorney, an agreement, the Right Holder’s consent or any other supporting document.
 
-16.10. **Seller** shall mean an individual entrepreneur or a legal entity registered within the Russian Federation, or a self-employed citizen of the Russian Federation that has completed registration on the Platform and concluded a [Contract for Sellers on the Ozon Platform](https://seller-edu.ozon.ru/contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon) (is not part of the Agreement except in cases specified in it), as well as Foreign Seller.
+15.10. **Seller** shall mean an individual entrepreneur or a legal entity registered within the Russian Federation, or a self-employed citizen of the Russian Federation that has completed registration on the Platform and concluded a [Contract for Sellers on the Ozon Platform](https://seller-edu.ozon.ru/contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon) (is not part of the Agreement except in cases specified in it), as well as other persons who have registered on the Platform and entered into an agreement for the placement of goods on the Platform.
 
-**Foreign Seller** shall mean a person concluded [Contract for the placement of goods from abroad on Ozon Platform (cross-border)](https://docs.ozon.ru/global/en/contracts-for-sellers/dogovor/?country=CN) (is not part of the Agreement except in cases specified in it), as well as Foreign Seller.
+15.11. **Basic Electronic Signature (BES)** shall mean a basic electronic signature, which through the use of a BES key confirms that an electronic document was formed by the Rights Holder or Ozon performing actions in the personal account.
 
-16.11. **Basic Electronic Signature (BES)** shall mean a basic electronic signature, which through the use of a BES key confirms that an electronic document was formed by the Rights Holder or Ozon performing actions in the personal account.
+15.12. **IPRs **mean Intellectual Property Rights.
 
-16.12. **IPRs **mean Intellectual Property Rights.
+15.13. **Website** shall mean [www.ozon.ru](http://www.ozon.ru/) and Ozon mobile application, both owned and administered by Ozon.
 
-16.13. **Website** shall mean [www.ozon.ru](http://www.ozon.ru/) and Ozon mobile application, both owned and administered by Ozon.
+15.14. **Disputed Product** shall mean a product offered by the Seller for sale on the Platform, in respect of which there are doubts as to the Seller's right to offer such product for sale.
 
-16.14. **Disputed Product** shall mean a product offered by the Seller for sale on the Platform, in respect of which there are doubts as to the Seller's right to offer such product for sale.
+15.15. **Trademark** shall mean a word mark that serves to individualize products on the Platform and the right to which is protected by the laws of the Russian Federation. The Trademark name indicated when requesting access to the Brand PA should be completely identical with the trademark name recorded in the register.
 
-16.15. **Trademark** shall mean a word mark that serves to individualize products on the Platform and the right to which is protected by the laws of the Russian Federation. The Trademark name indicated when requesting access to the Brand PA should be completely identical with the trademark name recorded in the register.
+15.16. **Notice** shall mean an electronic communication sent by Ozon to the Right Holder in the Brand PA or by e-mail.
 
-16.16. **Notice** shall mean an electronic communication sent by Ozon to the Right Holder in the Brand PA or by e-mail.
-
-16.17. **FIPS** means Federal Institute of Industrial Property.
+15.17. **FIPS** means Federal Institute of Industrial Property.
 
 **Extra links:**
 

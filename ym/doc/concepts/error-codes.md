@@ -2,8 +2,8 @@
 title: Типы ошибок и что с ними делать
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md"
-fetched_at: "2026-11-28T02:53:46Z"
-content_sha: 666c5ba2e371e250
+fetched_at: "2026-12-01T02:55:50Z"
+content_sha: af1bd9f12739192e
 ---
 
 ---
@@ -17,10 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22349463
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
     rel: describedby
 ---
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22349463
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
+
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
 
 # Типы ошибок и что с ними делать
 
@@ -510,6 +512,8 @@ alternate:
 ||**businessId in X-Business-Id header ('headerBusinessId') does not match the business that the campaign 'campaignId' belongs to ('actualBusinessId')** | Идентификатор кабинета в заголовке `X-Business-Id` не совпадает с кабинетом, к которому принадлежит магазин. | Убедитесь, что в заголовке `X-Business-Id` указан идентификатор кабинета, к которому принадлежит переданный идентификатор магазина. | Встречается во всех методах, в которых передается `campaignId`. ||
 
 ||**Entity id from request body does not match businessId in X-Business-Id header ('businessId')** | Идентификатор сущности в теле запроса (`businessId`/`campaignId`) не совпадает с идентификатором кабинета в заголовке `X-Business-Id`. | Если в теле запроса передан `businessId`, то убедитесь, что он совпадает со значением в заголовке `X-Business-Id`. Если передан `campaignId`, то убедитесь, что магазин относится к бизнесу, переданному в заголовке `X-Business-Id`. | Встречается в методах генерации отчетов. ||
+
+||**Conflicting campaignId values in the request** | В запросе указаны несовпадающие значения `campaignId`. | Убедитесь, что во всех параметрах запроса указан один и тот же идентификатор магазина `campaignId`. | Встречается в методах генерации отчетов, которые принимают `campaignId`. ||
 |#
 
 ## Ошибки 404 Not Found {#404}

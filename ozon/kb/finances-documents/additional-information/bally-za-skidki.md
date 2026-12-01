@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /finances-documents/additional-information/bally-za-skidki
 source: "https://seller-edu.ozon.ru/libra/finances-documents/additional-information/bally-za-skidki"
-updated: "2026-11-19 11:26:29"
+updated: "2026-11-30 16:53:34"
 doc_id: 8540
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: cc465468a2bfbf7b
+fetched_at: "2026-12-01T02:53:06Z"
+content_sha: 5ebc324c406cd180
 ---
 
 # Баллы за скидки
@@ -15,6 +15,10 @@ content_sha: cc465468a2bfbf7b
 _Главная / Финансы, налоги и документооборот / Дополнительная информация_
 
 Что такое баллы за скидки и как они влияют на заработок продавца
+
+**Закрываем механику «Баллы за скидки» **
+
+С 1 декабря 2026 года действует новый порядок расчёта стоимости услуг. Учтем в нём дополнительные скидки от Ozon. [Подробнее](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/full-actual-commissions)
 
 # Что такое баллы за скидки
 

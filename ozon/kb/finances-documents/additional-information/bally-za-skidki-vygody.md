@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /finances-documents/additional-information/bally-za-skidki-vygody
 source: "https://seller-edu.ozon.ru/libra/finances-documents/additional-information/bally-za-skidki-vygody"
-updated: "2026-07-17 13:44:20"
+updated: "2026-11-30 16:54:38"
 doc_id: 13546
-fetched_at: "2026-08-28T12:11:15Z"
-content_sha: b1100cdaba9a7afa
+fetched_at: "2026-12-01T02:53:06Z"
+content_sha: 7aac3ec3a0908c01
 ---
 
 # Детализация по скидкам, за которые начисляем баллы
@@ -15,6 +15,10 @@ content_sha: b1100cdaba9a7afa
 _Главная / Финансы, налоги и документооборот / Дополнительная информация_
 
 Как посмотреть детализацию по скидкам за баллы и что влияет на размер скидок
+
+**Закрываем механику «Баллы за скидки»**
+
+С 1 декабря 2026 года действует новый порядок расчёта стоимости услуг. Учтем в нём дополнительные скидки от Ozon. [Подробнее](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/full-actual-commissions)
 
 # Что такое Баллы за скидки
 

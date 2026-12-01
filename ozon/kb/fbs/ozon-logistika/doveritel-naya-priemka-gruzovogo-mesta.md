@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta"
-updated: "2026-11-26 14:39:49"
+updated: "2026-11-30 09:49:37"
 doc_id: 811
-fetched_at: "2026-11-27T02:44:48Z"
-content_sha: f6a7f3a3754c5308
+fetched_at: "2026-12-01T02:53:06Z"
+content_sha: 4d005ca1cb11ba6d
 ---
 
 # Доверительная приёмка грузового места
@@ -93,8 +93,6 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Волгоград — Пржевальского (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#волгоград-пржевальского-сц)
 
 [Волгодонск — Степная (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#волгодонск-степная-сц)
-
-[Вологда — Белозерское (СЦ)](/fbs/punkty-priema/regiony#%D0%B2%D0%BE%D0%BB%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BC%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D0%B0-%D1%81%D1%86)
 
 [Вологда — Клубова (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#вологда-клубова-сц)
 

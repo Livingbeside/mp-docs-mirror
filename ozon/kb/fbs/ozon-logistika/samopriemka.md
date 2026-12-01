@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/samopriemka
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/samopriemka"
-updated: "2026-11-26 14:39:19"
+updated: "2026-11-30 09:49:17"
 doc_id: 1780
-fetched_at: "2026-11-27T02:44:48Z"
-content_sha: ed0132802946f42c
+fetched_at: "2026-12-01T02:53:06Z"
+content_sha: 6685bab6d63c967d
 ---
 
 # Самоприёмка отправлений
@@ -89,8 +89,6 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Волгоград — Пржевальского (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#волгоград-пржевальского-сц)
 
 [Волгодонск — Степная (СЦ)](/fbs/punkty-priema/regiony#%D0%B2%D0%BE%D0%BB%D0%B3%D0%BE%D0%B4%D0%BE%D0%BD%D1%81%D0%BA-%D1%81%D1%82%D0%B5%D0%BF%D0%BD%D0%B0%D1%8F-%D1%81%D1%86)
-
-[Вологда — Белозерское (СЦ)](/fbs/punkty-priema/regiony#%D0%B2%D0%BE%D0%BB%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BC%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D0%B0-%D1%81%D1%86)
 
 [Вологда — Клубова (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#вологда-клубова-сц)
 

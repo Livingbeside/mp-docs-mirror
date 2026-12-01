@@ -3,17 +3,23 @@ title: Обновления Seller API
 marketplace: ozon
 kind: changelog
 chat_type: SELLER_API_UPDATES
-messages: 35
+messages: 36
 source: "https://api-seller.ozon.ru/v3/chat/history (OAuth через fbs-hub)"
-fetched_at: "2026-11-25T07:18:14Z"
-content_sha: b0e1a0232d2cbba0
+fetched_at: "2026-12-01T02:53:22Z"
+content_sha: 8ab393089483fcdf
 ---
 
 # Обновления Seller API
 
 _обновления самого API_
 
-Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 35.
+Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 36.
+
+## 2026-11-30 13:35:39
+
+**Аутентификация сервисных приложений через Client Credentials Flow**  
+В соответствии со стандартом RFC 6749 (Client Credentials Flow) приложение аутентифицируется парой ключей (client_id и client_secret) и получает токен от собственного имени. Продавец в процессе не участвует, а браузер и redirect_uri не требуются для данного типа авторизации.  
+[Подробнее по ссылке](https://dev.ozon.ru/start/597-Autentifikatsiia-servisnykh-prilozhenii-cherez-Client-Credentials-Flow/)
 
 ## 2026-11-23 12:38:26
 

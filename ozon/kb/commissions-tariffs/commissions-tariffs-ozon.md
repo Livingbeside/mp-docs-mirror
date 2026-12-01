@@ -6,8 +6,8 @@ path: /commissions-tariffs/commissions-tariffs-ozon
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon"
 updated: "2026-02-01 21:21:52"
 doc_id: 691
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: 7cef79df10edfb3b
+fetched_at: "2026-12-01T02:53:06Z"
+content_sha: bfecfdea6c1e98b2
 ---
 
 # Комиссии и тарифы Ozon
@@ -21,7 +21,7 @@ _Главная / Комиссии и тарифы_
 | Если товар по какой-то причине не удовлетворяет покупателя, продавец оплачивает расходы, которые могут повлечь возвраты, невыкупы или отмены, и платит за обратную логистику. | Часть услуг обязательна, часть вы можете подключать по необходимости — например, размещение на складах Ozon, кросс-докинг, эквайринг, утилизация товаров и Premium-программы. За несоблюдение правил платформы предусмотрены штрафы — например, при превышении индекса ошибок. |  |
 
 ## Вложенные разделы
-- [Вознаграждение Ozon за продажу товаров](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)
+- [Продажа товаров](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)
 - [Расходы на доставку до покупателя](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)
 - [Расходы при возвратах, невыкупах, отменах](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)
 - [Расходы на другие услуги и штрафы](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)

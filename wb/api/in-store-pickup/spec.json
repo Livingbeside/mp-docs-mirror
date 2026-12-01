@@ -322,6 +322,10 @@
             "type": "string"
           }
         },
+        "required": [
+          "code",
+          "message"
+        ],
         "type": "object"
       },
       "MetaDetailsErrors": {
@@ -442,7 +446,8 @@
         "required": [
           "origin",
           "requestId",
-          "title"
+          "title",
+          "detail"
         ],
         "type": "object"
       },
@@ -478,6 +483,10 @@
             "type": "string"
           }
         },
+        "required": [
+          "code",
+          "detail"
+        ],
         "type": "object"
       },
       "api.CheckIdentityRequest": {
@@ -504,6 +513,9 @@
             "type": "boolean"
           }
         },
+        "required": [
+          "ok"
+        ],
         "type": "object"
       },
       "api.CustomsDeclarationSetResponse": {
@@ -556,6 +568,9 @@
             "type": "string"
           }
         },
+        "required": [
+          "code"
+        ],
         "type": "object"
       },
       "api.GTIN": {
@@ -859,6 +874,9 @@
                 "type": "boolean"
               }
             },
+            "required": [
+              "isB2b"
+            ],
             "type": "object"
           },
           "orderCode": {
@@ -913,6 +931,31 @@
             "type": "integer"
           }
         },
+        "required": [
+          "ddate",
+          "salePrice",
+          "requiredMeta",
+          "article",
+          "rid",
+          "createdAt",
+          "warehouseAddress",
+          "orderCode",
+          "payMode",
+          "skus",
+          "id",
+          "warehouseId",
+          "nmId",
+          "chrtId",
+          "price",
+          "finalPrice",
+          "convertedPrice",
+          "convertedFinalPrice",
+          "currencyCode",
+          "convertedCurrencyCode",
+          "cargoType",
+          "isZeroOrder",
+          "options"
+        ],
         "type": "object"
       },
       "api.NewOrders": {
@@ -925,6 +968,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "orders"
+        ],
         "type": "object"
       },
       "api.Order": {
@@ -1008,6 +1054,9 @@
                 "type": "boolean"
               }
             },
+            "required": [
+              "isB2b"
+            ],
             "type": "object"
           },
           "orderCode": {
@@ -1056,6 +1105,28 @@
             "type": "integer"
           }
         },
+        "required": [
+          "article",
+          "rid",
+          "createdAt",
+          "warehouseAddress",
+          "orderCode",
+          "payMode",
+          "skus",
+          "id",
+          "warehouseId",
+          "nmId",
+          "chrtId",
+          "price",
+          "finalPrice",
+          "convertedPrice",
+          "convertedFinalPrice",
+          "currencyCode",
+          "convertedCurrencyCode",
+          "cargoType",
+          "isZeroOrder",
+          "options"
+        ],
         "type": "object"
       },
       "api.OrderClientInfo": {
@@ -1081,6 +1152,12 @@
             "type": "integer"
           }
         },
+        "required": [
+          "phone",
+          "firstName",
+          "orderID",
+          "phoneCode"
+        ],
         "type": "object"
       },
       "api.OrderClientInfoResp": {
@@ -1092,6 +1169,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "orders"
+        ],
         "type": "object"
       },
       "api.OrderFinalPriceResult": {
@@ -1155,7 +1235,8 @@
           }
         },
         "required": [
-          "orderId"
+          "orderId",
+          "isError"
         ],
         "type": "object"
       },
@@ -1182,7 +1263,10 @@
           }
         },
         "required": [
-          "orderId"
+          "orderId",
+          "supplierStatus",
+          "wbStatus",
+          "errors"
         ],
         "type": "object"
       },
@@ -1217,6 +1301,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "orders"
+        ],
         "type": "object"
       },
       "api.Orders": {
@@ -1234,6 +1321,10 @@
             "type": "array"
           }
         },
+        "required": [
+          "next",
+          "orders"
+        ],
         "type": "object"
       },
       "api.OrdersErrorResponse": {
@@ -1396,7 +1487,8 @@
                     },
                     "required": [
                       "decision",
-                      "key"
+                      "key",
+                      "value"
                     ],
                     "type": "object"
                   },
