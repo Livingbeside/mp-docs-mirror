@@ -9,7 +9,7 @@ tags:
 spec_version: ordersfbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbw"
 deprecated: false
-content_sha: cb30dc9d24f647d2
+content_sha: f58ecdcba1434d8b
 ---
 
 # Детали поставки{{ /api/v1/supplies/{ID} }}
@@ -40,31 +40,31 @@ content_sha: cb30dc9d24f647d2
 
 **200** — Успешно
 
-- `phone` — string. Телефон пользователя, создавшего поставку
-- `statusID` — integer (1, 2, 3, 4, 5, 6). ID статуса поставки: - `1` — Не запланировано - `2` — Запланировано - `3` — Отгрузка разрешена - `4` — Идёт приёмка - `5` — Принято - `6` — Отгружено на воротах
+- `phone` — string **обязательный**. Телефон пользователя, создавшего поставку
+- `statusID` — integer (1, 2, 3, 4, 5, 6) **обязательный**. ID статуса поставки: - `1` — Не запланировано - `2` — Запланировано - `3` — Отгрузка разрешена - `4` — Идёт приёмка - `5` — Принято - `6` — Отгружено на воротах
 - `virtualTypeID` — integer. ID типа виртуальной поставки. Отображается только для поставок с `"boxTypeID":0`. - `0` — Перенос остатков - `1` — Обезличка - `4` — QR-поставка - `5` — Допринято - `6` — Скан-приёмка
-- `boxTypeID` — integer. ID типа поставки: - `0` — Без коробов (виртуальная поставка) - `1` и `2` — Короба - `5` — Монопаллеты - `6` — Суперсейф
-- `createDate` — string. Дата и время создания поставки
+- `boxTypeID` — integer **обязательный**. ID типа поставки: - `0` — Без коробов (виртуальная поставка) - `1` и `2` — Короба - `5` — Монопаллеты - `6` — Суперсейф
+- `createDate` — string **обязательный**. Дата и время создания поставки
 - `supplyDate` — string. Плановая дата отгрузки поставки
 - `factDate` — string. Дата фактической отгрузки поставки
 - `updatedDate` — string. Дата изменения поставки
-- `warehouseID` — integer. ID склада, на который планируется поставка
-- `warehouseName` — string. Название склада, на который планируется поставка
+- `warehouseID` — integer **обязательный**. ID склада, на который планируется поставка
+- `warehouseName` — string **обязательный**. Название склада, на который планируется поставка
 - `actualWarehouseID` — integer. ID склада, на который поставка была привезена
-- `actualWarehouseName` — string. Название склада, на который поставка привезена
+- `actualWarehouseName` — string **обязательный**. Название склада, на который поставка привезена
 - `transitWarehouseID` — integer. ID транзитного склада
-- `transitWarehouseName` — string. Название транзитного склада
+- `transitWarehouseName` — string **обязательный**. Название транзитного склада
 - `acceptanceCost` — number. Предварительная стоимость приёмки, ₽
 - `paidAcceptanceCoefficient` — number. Коэффициент приёмки
 - `rejectReason` — string. Причина, по которой поставка не может быть принята
 - `supplierAssignName` — string. Краткое название продавца
 - `storageCoef` — string. Коэффициент хранения
 - `deliveryCoef` — string. Коэффициент логистики
-- `quantity` — integer. Добавлено в поставку/заказ, шт
-- `readyForSaleQuantity` — integer. Поступило в продажу, шт
-- `acceptedQuantity` — integer. Принято, шт
-- `unloadingQuantity` — integer. Количество товара, находящегося на раскладке, шт
-- `depersonalizedQuantity` — integer. Количество обезличенного товара, шт
+- `quantity` — integer **обязательный**. Добавлено в поставку/заказ, шт
+- `readyForSaleQuantity` — integer **обязательный**. Поступило в продажу, шт
+- `acceptedQuantity` — integer **обязательный**. Принято, шт
+- `unloadingQuantity` — integer **обязательный**. Количество товара, находящегося на раскладке, шт
+- `depersonalizedQuantity` — integer **обязательный**. Количество обезличенного товара, шт
 - `discrepancies` — integer. Расхождения между заявленным и фактическим количеством товара в поставке. Только при `"statusID":5`
 - `isBoxOnPallet` — boolean. Тип поставки — **Поштучная палета**: - `true` — да - `false` — нет Поле возвращается только при `"boxTypeID": 2`
 - `correctedQuantity` — integer. Количество товаров по Акту корректировки, которое не входит в `acceptedQuantity`. Возвращается, если есть расхождения, зафиксированные при приёмке поставки

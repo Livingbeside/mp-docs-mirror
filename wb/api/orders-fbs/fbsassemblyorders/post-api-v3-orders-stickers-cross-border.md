@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 35d88e748c985591
+content_sha: bab00014e8d61de1
 ---
 
 # Получить стикеры сборочных заданий трансграничных поставок
@@ -50,9 +50,9 @@ content_sha: 35d88e748c985591
 
 **200** — Успешно
 
-- `stickers` — array[object]
-  - `orderId` — integer. ID сборочного задания
-  - `status` — string (awaitingTrackNumber, ready). Статус генерации стикера: - `awaitingTrackNumber` — стикер не готов. Ожидается трек-номер от перевозчика. - `ready` — стикер готов
+- `stickers` — array[object] **обязательный**
+  - `orderId` — integer **обязательный**. ID сборочного задания
+  - `status` — string (awaitingTrackNumber, ready) **обязательный**. Статус генерации стикера: - `awaitingTrackNumber` — стикер не готов. Ожидается трек-номер от перевозчика. - `ready` — стикер готов
   - `parcelId` — string. Трек-номер в стикере для отслеживания сборочного задания
   - `file` — string<byte>. Стикер в формате PDF, кодировка base64
   - `partA` — string. Первая часть ID стикера для печати подписи

@@ -5,7 +5,7 @@ tag: salesFunnel
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
-content_sha: 430c0ed3427fd5bf
+content_sha: 13236253b4166411
 ---
 
 # Воронка продаж
@@ -16,9 +16,9 @@ content_sha: 430c0ed3427fd5bf
 
  Узнать больше об аналитике воронки продаж можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/material/sales-funnel-report)
 
-Методы получения [статистики](https://seller.wildberries.ru/content-analytics/interactive-report/main):
- 1. [Карточек товаров за период](./analytics#tag/salesFunnel/operation/postV3SalesFunnelProducts)
- 2. [Карточек товаров по дням](./analytics#tag/salesFunnel/operation/postV3SalesFunnelProductsHistory)
- 3. [Групп карточек товаров по дням](./analytics#tag/salesFunnel/operation/postV3SalesFunnelGroupedHistory)
+С помощью методов этого подраздела вы можете получить [статистику](https://seller.wildberries.ru/content-analytics/interactive-report/main):
+ - [карточек товаров за период](./analytics#tag/salesFunnel/operation/postV3SalesFunnelProducts)
+ - [карточек товаров по дням](./analytics#tag/salesFunnel/operation/postV3SalesFunnelProductsHistory)
+ - [групп карточек товаров по дням](./analytics#tag/salesFunnel/operation/postV3SalesFunnelGroupedHistory)
 
  Таймзоны представлены в формате IANA, актуальный список можно посмотреть [здесь](https://nodatime.org/TimeZones)

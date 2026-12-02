@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 3314c9c3b0a3d52d
+content_sha: 7f842d72cf7a842e
 ---
 
 # Перевести сборочные задания из доставки на сборку{{ /api/marketplace/v3/fbs/supplies/{supplyId}/orders/transfer }}
@@ -54,7 +54,7 @@ content_sha: 3314c9c3b0a3d52d
 
 **200** — Успешно
 
-- `transferredOrders` — array[object]
+- `transferredOrders` — array[object] **обязательный**
   - `error` — object. Детали ошибки
     - `detail` — string. Детали ошибки
     - `code` — integer. Внутренний код ошибки

@@ -5,7 +5,7 @@ tag: feedbacks
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/customer-communication"
-content_sha: 1632f5e61837748d
+content_sha: fdfba2551e243bb6
 ---
 
 # Отзывы
@@ -14,14 +14,15 @@ content_sha: 1632f5e61837748d
 
  Узнать больше об отзывах можно в [справочном центре](https://seller.wildberries.ru/instructions/material/A-79?goBackOption=prevRoute&categoryId=3c971375-9939-45e8-ab82-376019be8942)
 
-Методы для получения отзывов:
- 1. [Непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)
- 2. [Необработанные отзывы](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCountUnanswered)
- 3. [Количество отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCount)
- 4. [Список отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks)
- 5. [Список архивных отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksArchive)
+С помощью методов этого подраздела вы можете получить:
+ - [непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)
+ - [необработанные отзывы](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCountUnanswered)
+ - [количество отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCount)
+ - [список отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks)
+ - [один отзыв по его ID](./customer-communication#tag/feedbacks/operation/getV1Feedback)
+ - [список архивных отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksArchive)
 
-Вы можете получить товар [один отзыв по его ID](./customer-communication#tag/feedbacks/operation/getV1Feedback) и работать с полученными вопросами через методы:
- 1. [Ответить на отзыв](./customer-communication#tag/feedbacks/operation/postV1FeedbacksAnswer)
- 1. [Отредактировать ответ на отзыв](./customer-communication#tag/feedbacks/operation/patchV1FeedbacksAnswer)
- 1. [Возврат товара по ID отзыва](./customer-communication#tag/feedbacks/operation/postV1FeedbacksOrderReturn)
+Также вы можете:
+ - [ответить на отзыв](./customer-communication#tag/feedbacks/operation/postV1FeedbacksAnswer)
+ - [отредактировать ответ на отзыв](./customer-communication#tag/feedbacks/operation/patchV1FeedbacksAnswer)
+ - [вернуть товар по ID отзыва](./customer-communication#tag/feedbacks/operation/postV1FeedbacksOrderReturn)

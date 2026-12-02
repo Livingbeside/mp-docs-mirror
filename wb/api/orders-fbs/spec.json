@@ -826,18 +826,15 @@
             "description": "Номер заказа",
             "example": 134567,
             "type": "integer"
-          },
-          "phone": {
-            "description": "Телефон для связи с клиентом",
-            "example": "79871234567",
-            "type": "string"
-          },
-          "phoneCode": {
-            "description": "Не используется",
-            "example": "0",
-            "type": "string"
           }
-        }
+        },
+        "required": [
+          "fullName",
+          "firstName",
+          "lastName",
+          "middleName",
+          "orderID"
+        ]
       },
       "CrossborderTurkeyClientInfoResp": {
         "properties": {
@@ -850,6 +847,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "orders"
+        ],
         "type": "object"
       },
       "Error": {
@@ -894,6 +894,11 @@
               "type": "string"
             }
           },
+          "required": [
+            "key",
+            "value",
+            "decision"
+          ],
           "type": "object"
         },
         "type": "array"
@@ -931,6 +936,11 @@
                 "type": "number"
               }
             },
+            "required": [
+              "fullAddress",
+              "longitude",
+              "latitude"
+            ],
             "type": "object"
           },
           "article": {
@@ -1057,6 +1067,9 @@
                 "type": "boolean"
               }
             },
+            "required": [
+              "isB2B"
+            ],
             "type": "object"
           },
           "orderUid": {
@@ -1109,6 +1122,34 @@
             "type": "integer"
           }
         },
+        "required": [
+          "address",
+          "scanPrice",
+          "comment",
+          "deliveryType",
+          "supplyId",
+          "trackNumber",
+          "officeId",
+          "orderUid",
+          "article",
+          "colorCode",
+          "rid",
+          "createdAt",
+          "offices",
+          "skus",
+          "id",
+          "warehouseId",
+          "nmId",
+          "chrtId",
+          "price",
+          "convertedPrice",
+          "currencyCode",
+          "convertedCurrencyCode",
+          "cargoType",
+          "crossBorderType",
+          "isZeroOrder",
+          "options"
+        ],
         "type": "object"
       },
       "OrderNew": {
@@ -1135,6 +1176,11 @@
                 "type": "number"
               }
             },
+            "required": [
+              "fullAddress",
+              "longitude",
+              "latitude"
+            ],
             "type": "object"
           },
           "article": {
@@ -1242,7 +1288,7 @@
             "nullable": false,
             "type": "integer"
           },
-          "isPickupPointDispatchAllowed": {
+          "isPickupPointShipmentAllowed": {
             "description": "Можно ли отгрузить заказ на ПВЗ:\n  - `false` — нет\n  - `true` — да\n",
             "example": true,
             "nullable": false,
@@ -1294,6 +1340,9 @@
                 "type": "boolean"
               }
             },
+            "required": [
+              "isB2B"
+            ],
             "type": "object"
           },
           "orderUid": {
@@ -1359,6 +1408,38 @@
             "type": "integer"
           }
         },
+        "required": [
+          "address",
+          "scanPrice",
+          "salePrice",
+          "requiredMeta",
+          "optionalMeta",
+          "deliveryType",
+          "comment",
+          "officeId",
+          "finalPrice",
+          "convertedFinalPrice",
+          "orderUid",
+          "article",
+          "colorCode",
+          "rid",
+          "createdAt",
+          "offices",
+          "skus",
+          "id",
+          "warehouseId",
+          "nmId",
+          "chrtId",
+          "price",
+          "convertedPrice",
+          "currencyCode",
+          "convertedCurrencyCode",
+          "cargoType",
+          "crossBorderType",
+          "isZeroOrder",
+          "isPickupPointShipmentAllowed",
+          "options"
+        ],
         "type": "object"
       },
       "OrdersRequestAPI": {
@@ -1439,6 +1520,17 @@
             "type": "string"
           }
         },
+        "required": [
+          "firstName",
+          "dateEnd",
+          "lastName",
+          "carModel",
+          "carNumber",
+          "officeName",
+          "officeAddress",
+          "officeId",
+          "id"
+        ],
         "type": "object"
       },
       "PassOffice": {
@@ -1464,6 +1556,11 @@
             "type": "string"
           }
         },
+        "required": [
+          "name",
+          "address",
+          "id"
+        ],
         "type": "object"
       },
       "Response4XX": {
@@ -1573,7 +1670,7 @@
             "nullable": true,
             "type": "boolean"
           },
-          "isPickupPointDispatchAllowed": {
+          "isPickupPointShipmentAllowed": {
             "description": "Можно ли отгрузить заказ на ПВЗ:\n  - `false` — нет\n  - `true` — да\n",
             "example": true,
             "nullable": false,
@@ -1633,6 +1730,22 @@
           }
         },
         "required": [
+          "closedAt",
+          "scanDt",
+          "destinationOfficeId",
+          "crossBorderType",
+          "isB2b",
+          "shippingPointId",
+          "waybillUuid",
+          "shippingDt",
+          "shippingType",
+          "id",
+          "name",
+          "createdAt",
+          "recommendedWhId",
+          "cargoType",
+          "done",
+          "isPickupPointShipmentAllowed",
           "spotAvailable"
         ],
         "type": "object"
@@ -1723,6 +1836,9 @@
             "type": "string"
           }
         },
+        "required": [
+          "id"
+        ],
         "type": "object"
       },
       "TrbxStickers": {
@@ -1738,6 +1854,10 @@
             "type": "string"
           }
         },
+        "required": [
+          "barcode",
+          "file"
+        ],
         "type": "object"
       },
       "UpdateSuppliesDispatchMethodRequest": {
@@ -1886,6 +2006,9 @@
                 "type": "string"
               }
             },
+            "required": [
+              "parcel"
+            ],
             "type": "object"
           },
           "crossBorderType": {
@@ -1922,6 +2045,9 @@
                 "type": "boolean"
               }
             },
+            "required": [
+              "isB2B"
+            ],
             "type": "object"
           },
           "orderUid": {
@@ -2132,6 +2258,10 @@
             ]
           }
         },
+        "required": [
+          "metaDetails",
+          "id"
+        ],
         "type": "object"
       },
       "v3.OrdersMetaAPI": {
@@ -2143,6 +2273,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "orders"
+        ],
         "type": "object"
       },
       "v3.SupplyOrderIDsAPI": {
@@ -2162,6 +2295,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "orderIds"
+        ],
         "type": "object"
       },
       "v3.TransferOrderToAssembly": {
@@ -2219,6 +2355,9 @@
             "type": "array"
           }
         },
+        "required": [
+          "transferredOrders"
+        ],
         "type": "object"
       }
     },
@@ -2231,7 +2370,7 @@
     }
   },
   "info": {
-    "description": "<div class=\"api-block\">\n\nС помощью методов раздела Заказы FBS (Fulfillment by Seller) вы можете:\n  - получать информацию о [сборочных заданиях](./orders-fbs#tag/fbsAssemblyOrders) и их статусах, отменять сборочные задания, получать стикеры\n  - добавлять, редактировать и удалять [идентификаторы маркировки](./orders-fbs#tag/fbsLabelIdentifiers) сборочных заданий\n  - управлять [поставками](./orders-fbs#tag/fbsSupplies)\n  - создавать, редактировать и удалять [пропуска](./orders-fbs#tag/fbsPasses) на склады WB\n\nПротестировать методы FBS вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/marketplaceFbs) для эмуляции действий пользователя\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0771-7571-aea9-11d5b597f34c/zakazy-fbs\">инструкции</a> по работе с <strong>заказами FBS</strong>\n</div>\n\n\n<div class=\"description_important\">\n  Узнать больше о заказах FBS можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/category/b3e60238-fd4c-49ce-8668-ff688725a12d\">справочном центре</a>\n</div>\n",
+    "description": "<div class=\"api-block\">\n\nС помощью методов раздела Заказы FBS (Fulfillment by Seller) вы можете:\n  - получать информацию о [сборочных заданиях](./orders-fbs#tag/fbsAssemblyOrders) и их статусах, отменять сборочные задания, получать стикеры\n  - добавлять, редактировать и удалять [идентификаторы маркировки](./orders-fbs#tag/fbsLabelIdentifiers) сборочных заданий\n  - управлять [поставками](./orders-fbs#tag/fbsSupplies)\n  - создавать, редактировать и удалять [пропуска](./orders-fbs#tag/fbsPasses) на склады WB\n\nПротестировать методы FBS вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/marketplaceFbs) для эмуляции действий пользователя.\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0771-7571-aea9-11d5b597f34c/zakazy-fbs\">инструкции</a> по работе с <strong>заказами FBS</strong>\n</div>\n\n\n<div class=\"description_important\">\n  Узнать больше о заказах FBS можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/category/b3e60238-fd4c-49ce-8668-ff688725a12d\">справочном центре</a>\n</div>\n",
     "title": "Заказы FBS",
     "version": "order",
     "x-file-name": "orders-fbs"
@@ -2382,7 +2521,7 @@
                 "schema": {
                   "properties": {
                     "type": {
-                      "description": "Тип автовозврата:\n  - `allToWarehouse` — все товары отправляются на склад WB, кроме товаров тех [предметов](/openapi/orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ\n  - `allToPickupPoint` — все товары отправляются на пункт выдачи заказов\n  - `manual` — используются ручные настройки\n",
+                      "description": "Тип автовозврата:\n  - `allToWarehouse` — все товары отправляются на склад WB, кроме товаров тех [предметов](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ\n  - `allToPickupPoint` — все товары отправляются на пункт выдачи заказов\n  - `manual` — используются ручные настройки\n",
                       "enum": [
                         "allToWarehouse",
                         "allToPickupPoint",
@@ -2471,7 +2610,7 @@
               "schema": {
                 "properties": {
                   "type": {
-                    "description": "Тип автовозврата малогабаритных товаров:\n  - `allToWarehouse` — отправлять все товары на склад WB, кроме товаров тех [предметов](/openapi/orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ\n  - `allToPickupPoint` — отправлять все товары на пункт выдачи заказов\n  - `manual` — использовать ручные настройки\n",
+                    "description": "Тип автовозврата малогабаритных товаров:\n  - `allToWarehouse` — отправлять все товары на склад WB, кроме товаров тех [предметов](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ\n  - `allToPickupPoint` — отправлять все товары на пункт выдачи заказов\n  - `manual` — использовать ручные настройки\n",
                     "enum": [
                       "allToWarehouse",
                       "allToPickupPoint",
@@ -2831,7 +2970,7 @@
                             "type": "boolean"
                           },
                           "type": {
-                            "description": "Куда будет возвращён товар:\n  - `auto` — место возврата определяется автоматически\n  - `byWarehouse` — на склад WB\n  - `byPickupPoint` — на пункт выдачи заказов\n  - `byCourier` — продавцу курьером. Всегда для товаров тех [предметов](/openapi/orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ\n",
+                            "description": "Куда будет возвращён товар:\n  - `auto` — место возврата определяется автоматически\n  - `byWarehouse` — на склад WB\n  - `byPickupPoint` — на пункт выдачи заказов\n  - `byCourier` — продавцу курьером. Всегда для товаров тех [предметов](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ\n",
                             "enum": [
                               "auto",
                               "byWarehouse",
@@ -3829,7 +3968,7 @@
     },
     "/api/marketplace/v3/supplies/{supplyId}/orders": {
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод добавляет до 100 [сборочных заданий](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders) к поставке и переводит их в [статус](./orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus) `confirm` — на сборке.\n\nМожет перемещать сборочные задания:\n  - между активными поставками\n  - из закрытой поставки в активную, если сборочные задания требуют [повторной отгрузки](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3SuppliesOrdersReshipment)\n\n<div class=\"description_important\">\n  В пустую поставку можно добавить любые сборочные задания, поступившие на один и тот же склад.<br>\n  Поставка приобретает признаки первого добавленного в неё сборочного задания из <a href=\"/docs/openapi/orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId\">полей</a>:\n    <li><code>crossBorderType</code> — трансграничная или внутренняя поставка</li>\n    <li><code>cargoType</code> — габаритный тип</li>\n    <li><code>isB2b</code> — B2B-продажа</li>\n  </ul>\n  После этого в поставку можно добавить сборочные задания только с такими же признаками <code>crossBorderType</code>, <code>cargoType</code>, <code>isB2b</code>, как у поставки.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод добавляет до 100 [сборочных заданий](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders) к поставке и переводит их в [статус](./orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus) `confirm` — на сборке.\n\nМожет перемещать сборочные задания:\n  - между активными поставками\n  - из закрытой поставки в активную, если сборочные задания требуют [повторной отгрузки](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3SuppliesOrdersReshipment)\n\n<div class=\"description_important\">\n  В пустую поставку можно добавить любые сборочные задания, поступившие на один и тот же склад.<br>\n  Поставка приобретает признаки первого добавленного в неё сборочного задания из <a href=\"./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId\">полей</a>:\n    <li><code>crossBorderType</code> — трансграничная или внутренняя поставка</li>\n    <li><code>cargoType</code> — габаритный тип</li>\n    <li><code>isB2b</code> — B2B-продажа</li>\n  </ul>\n  После этого в поставку можно добавить сборочные задания только с такими же признаками <code>crossBorderType</code>, <code>cargoType</code>, <code>isB2b</code>, как у поставки.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
         "operationId": "patchV3SuppliesSupplyIdOrders",
         "parameters": [
           {
@@ -4007,6 +4146,10 @@
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "next",
+                    "orders"
+                  ],
                   "type": "object"
                 }
               }
@@ -4207,6 +4350,9 @@
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "orders"
+                  ],
                   "type": "object"
                 }
               }
@@ -4360,12 +4506,22 @@
                             "type": "string"
                           }
                         },
+                        "required": [
+                          "supplierStatus",
+                          "wbStatus",
+                          "isCancellable",
+                          "isTransferable",
+                          "id"
+                        ],
                         "type": "object"
                       },
                       "nullable": false,
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "orders"
+                  ],
                   "type": "object"
                 }
               }
@@ -4505,7 +4661,7 @@
                               "properties": {
                                 "code": {
                                   "description": "Статус-код сборочного задания/заказа:\n  - `dispatched_to_delivery_service` — Продавец передал заказ в службу доставки в своей стране\n  - `on_way_to_delivery_service` — Заказ едет на склад службы доставки в стране продавца\n  - `accepted_by_carrier` — Товар принят перевозчиком\n  - `assembling` — Отправлен на сборку\n  - `assembled` — Собран на складе\n  - `sorted` — Отсортирован\n  - `replaced_at_warehouse` — Замена на складе\n  - `prepared_for_shipment` — Подготовлен к отгрузке\n  - `in_search` — На поиске\n  - `arrived_at_dct` — Поступил в распределительный центр-транзит\n  - `arrived_at_sct` — Поступил в сортировочный центр-транзит\n  - `arrived_at_dc` — Поступил в распределительный центр\n  - `arrived_at_sc` — Поступил в сортировочный центр\n  - `prepared_for_shipment_at_sc` — Подготовлен к отгрузке в сортировочном центре\n  - `shipped_at_sc` — Отгружено сортировочным центром\n  - `shipped_at_dct` — Отгружен распределительным центром — транзит\n  - `shipped_at_dc` — Отгружен распределительным центром\n  - `delivered_at_sc` — Доставлен в сортировочный/распределительный центр (СЦ/РЦ)\n  - `on_way_to_sc` — В пути в сортировочный центр\n  - `on_way_to_dc` — В пути в распределительный центр\n  - `on_way_to_pp` — В пути на пункт выдачи\n  - `arrived_at_pp` — Прибыл на пункт выдачи\n  - `accepted_at_pp` — Приёмка в пункте выдачи\n  - `ready_for_pick_up` — Готов к выдаче\n  - `arrived_at_pp` — Поступил на пункт выдачи заказов (ПВЗ)\n  - `received_by_client` — Получен клиентом\n  - `delivered_at_parcel_locker` — Доставлен в постамат\n  - `canceled_by_client` — Покупатель отменил заказ при получении\n  - `cancel_after_expiration` — Отмена по сроку хранения\n  - `at_courier` — Передан курьеру\n  - `moved_to_return_box` — Перемещен в возвратную коробку\n  - `accepted_for_return` — Принят к возврату на ПВЗ\n  - `created` — Оформлен\n  - `canceled_by_seller` — Отменен продавцом\n  - `dispatched_by_seller` — Отгружено по данным продавца\n  - `delivered` — Заказ выдан\n  - `on_way` — В пути\n  - `arrived_at_wb_wh` — Поступил на склад WB\n  - `dispatched_from_wh` — Отправлен со склада\n  - `customs_clearance` — Таможенное оформление\n  - `customs_clearance_completed` — Выпущен таможней\n  - `departed_from_origin_country` — Отправлен из страны продавца\n  - `arrived_in_destination_country` — Прибытие в страну назначения\n  - `on_way_to_wb_sc` — Отправлен до сортировочного центра (СЦ) WB\n  - `accepted_at_wb_sc` — Принят СЦ WB\n  - `canceled` — Отмена\n  - `failed_to_reach_client` — Не дозвонились до клиента\n",
-                                  "example": "SORTED",
+                                  "example": "sorted",
                                   "type": "string"
                                 },
                                 "date": {
@@ -4515,16 +4671,27 @@
                                   "type": "string"
                                 }
                               },
+                              "required": [
+                                "date",
+                                "code"
+                              ],
                               "type": "object"
                             },
                             "type": "array"
                           }
                         },
+                        "required": [
+                          "statuses",
+                          "orderID"
+                        ],
                         "type": "object"
                       },
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "orders"
+                  ],
                   "type": "object"
                 }
               }
@@ -4659,6 +4826,9 @@
                     "type": "array"
                   }
                 },
+                "required": [
+                  "orders"
+                ],
                 "type": "object"
               }
             }
@@ -4705,12 +4875,22 @@
                             "type": "string"
                           }
                         },
+                        "required": [
+                          "partA",
+                          "partB",
+                          "barcode",
+                          "file",
+                          "orderId"
+                        ],
                         "type": "object"
                       },
                       "nullable": false,
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "stickers"
+                  ],
                   "type": "object"
                 }
               }
@@ -4835,7 +5015,8 @@
                 "type": "object"
               }
             }
-          }
+          },
+          "required": true
         },
         "responses": {
           "200": {
@@ -4915,12 +5096,19 @@
                             "type": "string"
                           }
                         },
+                        "required": [
+                          "orderId",
+                          "status"
+                        ],
                         "type": "object"
                       },
                       "nullable": false,
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "stickers"
+                  ],
                   "type": "object"
                 }
               }
@@ -5000,7 +5188,7 @@
     },
     "/api/v3/orders/{orderId}/cancel": {
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод отменяет [сборочное задание](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders) и переводит в [статус](./orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus) `cancel` — отменено продавцом.\n\n<div class=\"description_important\">\nСборочное задание можно отменить до его передачи Wildberries.\nЧтобы проверить, можно ли отменить сборочное задание, используйте метод получения <a href =\"/docs/openapi/orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus\">статусов сборочных заданий</a>, поле <code>isCancellable</code>.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 100 запросов | 600 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод отменяет [сборочное задание](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders) и переводит в [статус](./orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus) `cancel` — отменено продавцом.\n\n<div class=\"description_important\">\nСборочное задание можно отменить до его передачи Wildberries.\nЧтобы проверить, можно ли отменить сборочное задание, используйте метод получения <a href =\"./orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus\">статусов сборочных заданий</a>, поле <code>isCancellable</code>.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 100 запросов | 600 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
         "operationId": "patchV3OrdersOrderIdCancel",
         "parameters": [
           {
@@ -6040,6 +6228,9 @@
                       "type": "integer"
                     }
                   },
+                  "required": [
+                    "id"
+                  ],
                   "type": "object"
                 }
               }
@@ -6443,6 +6634,10 @@
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "next",
+                    "supplies"
+                  ],
                   "type": "object"
                 }
               }
@@ -6546,6 +6741,9 @@
                       "type": "string"
                     }
                   },
+                  "required": [
+                    "id"
+                  ],
                   "type": "object"
                 }
               }
@@ -6654,11 +6852,18 @@
                             "description": "ID поставки"
                           }
                         },
+                        "required": [
+                          "supplyID",
+                          "orderID"
+                        ],
                         "type": "object"
                       },
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "orders"
+                  ],
                   "type": "object"
                 }
               }
@@ -6974,6 +7179,10 @@
                       "type": "string"
                     }
                   },
+                  "required": [
+                    "barcode",
+                    "file"
+                  ],
                   "type": "object"
                 }
               }
@@ -7305,6 +7514,9 @@
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "trbxes"
+                  ],
                   "type": "object"
                 }
               }
@@ -7421,6 +7633,9 @@
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "trbxIds"
+                  ],
                   "type": "object"
                 }
               }
@@ -7558,6 +7773,9 @@
                       "type": "array"
                     }
                   },
+                  "required": [
+                    "stickers"
+                  ],
                   "type": "object"
                 }
               }
@@ -7648,7 +7866,7 @@
   ],
   "tags": [
     {
-      "description": "<div class=\"api-description\">\n\n<div class=\"api-block\">\n\nС помощью методов раздела Заказы FBS (Fulfillment by Seller) вы можете:\n  - получать информацию о [сборочных заданиях](./orders-fbs#tag/fbsAssemblyOrders) и их статусах, отменять сборочные задания, получать стикеры\n  - добавлять, редактировать и удалять [идентификаторы маркировки](./orders-fbs#tag/fbsLabelIdentifiers) сборочных заданий\n  - управлять [поставками](./orders-fbs#tag/fbsSupplies)\n  - создавать, редактировать и удалять [пропуска](./orders-fbs#tag/fbsPasses) на склады WB\n\nПротестировать методы FBS вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/marketplaceFbs) для эмуляции действий пользователя\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0771-7571-aea9-11d5b597f34c/zakazy-fbs\">инструкции</a> по работе с <strong>заказами FBS</strong>\n</div>\n\n\n<div class=\"description_important\">\n  Узнать больше о заказах FBS можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/category/b3e60238-fd4c-49ce-8668-ff688725a12d\">справочном центре</a>\n</div>\n\n\n</div>",
+      "description": "<div class=\"api-description\">\n\n<div class=\"api-block\">\n\nС помощью методов раздела Заказы FBS (Fulfillment by Seller) вы можете:\n  - получать информацию о [сборочных заданиях](./orders-fbs#tag/fbsAssemblyOrders) и их статусах, отменять сборочные задания, получать стикеры\n  - добавлять, редактировать и удалять [идентификаторы маркировки](./orders-fbs#tag/fbsLabelIdentifiers) сборочных заданий\n  - управлять [поставками](./orders-fbs#tag/fbsSupplies)\n  - создавать, редактировать и удалять [пропуска](./orders-fbs#tag/fbsPasses) на склады WB\n\nПротестировать методы FBS вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/marketplaceFbs) для эмуляции действий пользователя.\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0771-7571-aea9-11d5b597f34c/zakazy-fbs\">инструкции</a> по работе с <strong>заказами FBS</strong>\n</div>\n\n\n<div class=\"description_important\">\n  Узнать больше о заказах FBS можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/category/b3e60238-fd4c-49ce-8668-ff688725a12d\">справочном центре</a>\n</div>\n\n\n</div>",
       "name": "Заказы FBS",
       "x-traitTag": true
     },
@@ -7658,22 +7876,22 @@
       "x-displayName": "Сборочные задания FBS"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше об идентификаторах маркировки можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-305?goBackOption=prevRoute&categoryId=6d85301c-719b-4145-9275-2ac8b793f345\">справочном центре</a>, а так же в <a href=\"/knowledge-base/articles/019e9273-118b-7b69-a25a-ea1d756f05d9/rabota-s-markirovkoi-po-modeli-fbs\">инструкции по работе с маркировкой</a>.\n</div>\n\nС помощью этих методов вы можете [получить](./orders-fbs#tag/fbsLabelIdentifiers/operation/postV3OrdersMeta), [удалить](./orders-fbs#tag/fbsLabelIdentifiers/operation/deleteV3OrdersOrderIdMeta) и отредактировать идентификаторы маркировки [сборочных заданий](./orders-fbs#tag/fbsAssemblyOrders):\n  - [Код маркировки Честного знака](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaSgtin)\n  - [УИН](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaUin)\n  - [IMEI](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaImei)\n  - [GTIN](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaGtin)\n  - [Срок годности товара](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaExpiration)\n  - [Номер ДТ](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaCustomsDeclaration)\n\nЗаполнять идентификаторы маркировки сборочных заданий в песочнице необязательно\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше об идентификаторах маркировки можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-305?goBackOption=prevRoute&categoryId=6d85301c-719b-4145-9275-2ac8b793f345\">справочном центре</a>, а также в <a href=\"/knowledge-base/articles/019e9273-118b-7b69-a25a-ea1d756f05d9/rabota-s-markirovkoi-po-modeli-fbs\">инструкции по работе с маркировкой</a>.\n</div>\n\nС помощью методов этого подраздела вы можете [получить](./orders-fbs#tag/fbsLabelIdentifiers/operation/postV3OrdersMeta), [удалить](./orders-fbs#tag/fbsLabelIdentifiers/operation/deleteV3OrdersOrderIdMeta) и отредактировать идентификаторы маркировки [сборочных заданий](./orders-fbs#tag/fbsAssemblyOrders):\n  - [Код маркировки Честного знака](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaSgtin)\n  - [УИН](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaUin)\n  - [IMEI](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaImei)\n  - [GTIN](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaGtin)\n  - [Срок годности товара](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaExpiration)\n  - [Номер ДТ](./orders-fbs#tag/fbsLabelIdentifiers/operation/putV3OrdersOrderIdMetaCustomsDeclaration)\n\nЗаполнять идентификаторы маркировки сборочных заданий в песочнице необязательно\n",
       "name": "fbsLabelIdentifiers",
       "x-displayName": "Идентификаторы маркировки FBS"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о поставках FBS можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-11?goBackOption=prevRoute&categoryId=6d85301c-719b-4145-9275-2ac8b793f345\">справочном центре</a>\n</div>\n\nДля работы с поставками:\n\n  <div class=\"description_important\">\n  Пункты 3-5 обязательны к выполнению при доставке поставки на пункт выдачи заказов (ПВЗ).\n  </div>\n\n  1. [Создайте новую поставку](./orders-fbs#tag/fbsSupplies/operation/postV3Supplies). В ответ вернется ID созданной поставки в формате `WB-GI-1234567`.\n  1. В текущую новую поставку [добавьте сборочные задания](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdOrders), которые вы повезёте на склад или ПВЗ. После того, как сборочные задания будут добавлены к поставке, они будут переведены в статус `confirm` — на сборке.\n  1. [Установите параметры отгрузки поставки](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod). Для этого получите [список пунктов отгрузки поставок](./orders-fbs#tag/fbsSupplies/operation/getV3FbsShippingPoints). Доступно только для продавцов из РФ.<br>\n  \n  1. [Добавьте грузоместа в поставку](./orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbx).\n  1. [Проверьте список грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx).\n  1. [Получите стикеры грузомест](./orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbxStickers). Распечатайте и наклейте стикеры на грузоместа.\n  1. После того как поставка будет укомплектована нужными сборочными заданиями, необходимо [передать её в доставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver). Если поставка не была передана в доставку, то при сканировании её QR-кода или приёмке первого товара на ПВЗ поставка автоматически закроется. При передаче сборочных заданий в доставку они будут автоматически собраны и переведены в статус `complete` — в доставке.\n  \n  1. Если поставка была отсканирована в пункте приёмки, но при этом в ней всё ещё есть неотсканированные товары, спустя определённое время необходимо доставить их повторно. Проверьте все [сборочные задания, требующие повторной отгрузки на данный момент](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3SuppliesOrdersReshipment). Данные сборочные задания можно перевести в [другую активную поставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdOrders). Сборочное задание также будет переведено в статус `confirm` — на сборке.\n\nТакже вы можете:\n  - [удалить грузоместа из поставки](./orders-fbs#tag/fbsSupplies/operation/deleteV3SuppliesSupplyIdTrbx), но только пока поставка находится на сборке\n  - получить [ID всех сборочных заданий, добавленных к поставке](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdOrderIds)\n  - получить информацию [обо всех поставках продавца](./orders-fbs#tag/fbsSupplies/operation/getV3Supplies) или [о конкретной поставке](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId)\n  - [удалить поставку](./orders-fbs#tag/fbsSupplies/operation/deleteV3SuppliesSupplyId) при условии, что она активна и за ней не закреплены сборочные задания\n  - [перемещать сборочные задания между активными поставками](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdOrders). Нельзя перемещать сборочное задание из уже закрытой поставки, только если оно не требует повторной отгрузки\n  - [переводить сборочные задания из доставки на сборку](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesSupplyIdOrdersTransfer)\n  - получить [QR-код поставки](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdBarcode) в форматах SVG, ZPL или PNG. Доступно только после передачи поставки в доставку\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о поставках FBS можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-11?goBackOption=prevRoute&categoryId=6d85301c-719b-4145-9275-2ac8b793f345\">справочном центре</a>\n</div>\n\nДля работы с поставками:\n\n  <div class=\"description_important\">\n    Пункты 3-5 обязательны к выполнению при доставке поставки на пункт выдачи заказов (ПВЗ).\n  </div>\n\n  1. [Создайте новую поставку](./orders-fbs#tag/fbsSupplies/operation/postV3Supplies). В ответ вернется ID созданной поставки в формате `WB-GI-1234567`.\n  1. В текущую новую поставку [добавьте сборочные задания](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdOrders), которые вы повезёте на склад или ПВЗ. После того, как сборочные задания будут добавлены к поставке, они будут переведены в статус `confirm` — на сборке.\n  1. [Установите параметры отгрузки поставки](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod). Для этого получите [список пунктов отгрузки поставок](./orders-fbs#tag/fbsSupplies/operation/getV3FbsShippingPoints). Доступно только для продавцов из РФ.<br>\n  \n  1. [Добавьте грузоместа в поставку](./orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbx).\n  1. [Проверьте список грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx).\n  1. [Получите стикеры грузомест](./orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbxStickers). Распечатайте и наклейте стикеры на грузоместа.\n  1. После того как поставка будет укомплектована нужными сборочными заданиями, необходимо [передать её в доставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver). Если поставка не была передана в доставку, то при сканировании её QR-кода или приёмке первого товара на ПВЗ поставка автоматически закроется. При передаче сборочных заданий в доставку они будут автоматически собраны и переведены в статус `complete` — в доставке.\n  \n  1. Если поставка была отсканирована в пункте приёмки, но при этом в ней всё ещё есть неотсканированные товары, спустя определённое время необходимо доставить их повторно. Проверьте все [сборочные задания, требующие повторной отгрузки на данный момент](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3SuppliesOrdersReshipment). Данные сборочные задания можно перевести в [другую активную поставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdOrders). Сборочное задание также будет переведено в статус `confirm` — на сборке.\n\nТакже вы можете:\n  - [удалить грузоместа из поставки](./orders-fbs#tag/fbsSupplies/operation/deleteV3SuppliesSupplyIdTrbx), но только пока поставка находится на сборке\n  - получить [ID всех сборочных заданий, добавленных к поставке](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdOrderIds)\n  - получить информацию [обо всех поставках продавца](./orders-fbs#tag/fbsSupplies/operation/getV3Supplies) или [о конкретной поставке](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId)\n  - [удалить поставку](./orders-fbs#tag/fbsSupplies/operation/deleteV3SuppliesSupplyId) при условии, что она активна и за ней не закреплены сборочные задания\n  - [перемещать сборочные задания между активными поставками](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdOrders). Нельзя перемещать сборочное задание из уже закрытой поставки, только если оно не требует повторной отгрузки\n  - [переводить сборочные задания из доставки на сборку](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesSupplyIdOrdersTransfer)\n  - получить [QR-код поставки](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdBarcode) в форматах SVG, ZPL или PNG. Доступно только после передачи поставки в доставку\n",
       "name": "fbsSupplies",
       "x-displayName": "Поставки FBS"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\nС помощью методов этого раздела вы можете:\n  - получить [список складов WB, для которых требуется пропуск](./orders-fbs#tag/fbsPasses/operation/getV3PassesOffices)\n  - получить [список пропусков](./orders-fbs#tag/fbsPasses/operation/getV3Passes)\n  - [создать новые пропуска](./orders-fbs#tag/fbsPasses/operation/postV3Passes)\n  - [обновить пропуска](./orders-fbs#tag/fbsPasses/operation/putV3PassesPassId)\n  - [удалить пропуска](./orders-fbs#tag/fbsPasses/operation/deleteV3PassesPassId)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\nС помощью методов этого подраздела вы можете:\n  - получить [список складов WB, для которых требуется пропуск](./orders-fbs#tag/fbsPasses/operation/getV3PassesOffices)\n  - получить [список пропусков](./orders-fbs#tag/fbsPasses/operation/getV3Passes)\n  - [создать новые пропуска](./orders-fbs#tag/fbsPasses/operation/postV3Passes)\n  - [обновить пропуска](./orders-fbs#tag/fbsPasses/operation/putV3PassesPassId)\n  - [удалить пропуска](./orders-fbs#tag/fbsPasses/operation/deleteV3PassesPassId)\n",
       "name": "fbsPasses",
       "x-displayName": "Пропуска FBS"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\nС помощью методов этого раздела вы можете управлять [настройками автовозврата](https://seller.wildberries.ru/marketplace-settings) малогабаритных товаров:\n  - [получить](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturns) и [обновить](/openapi/orders-fbs#tag/autoreturnSettings/operation/patchV3FbsSettingsAutoreturns) настройки автовозврата продавца\n  - [получить](./orders-fbs#tag/autoreturnSettings/operation/postV3FbsSettingsAutoreturnsItems) и [обновить](/openapi/orders-fbs#tag/autoreturnSettings/operation/patchV3FbsSettingsAutoreturnsItems) настройки автовозврата товара\n  - получить [список предметов, которые не хранятся на складах WB](/openapi/orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Маркетплейс</strong>\n</div>\n\nС помощью методов этого подраздела вы можете управлять [настройками автовозврата](https://seller.wildberries.ru/marketplace-settings) малогабаритных товаров:\n  - [получить](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturns) и [обновить](./orders-fbs#tag/autoreturnSettings/operation/patchV3FbsSettingsAutoreturns) настройки автовозврата продавца\n  - [получить](./orders-fbs#tag/autoreturnSettings/operation/postV3FbsSettingsAutoreturnsItems) и [обновить](./orders-fbs#tag/autoreturnSettings/operation/patchV3FbsSettingsAutoreturnsItems) настройки автовозврата товара\n  - получить [список предметов, которые не хранятся на складах WB](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted)\n",
       "name": "autoreturnSettings",
       "x-displayName": "Настройки автовозврата"
     }

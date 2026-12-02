@@ -4,18 +4,18 @@ api: wb-customer-communication
 spec_version: communication
 operations: 25
 source: "https://dev.wildberries.ru/docs/openapi/customer-communication"
-content_sha: 268a8a27a44791ad
+content_sha: fc44be6e242ee6fc
 ---
 
 # Общение с покупателями
 
 Узнать больше об общении с покупателями можно в [справочном центре](https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b)
 
-С помощью методов общения с покупателями вы можете работать с:
- 1. [Вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей
- 2. [Закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)
- 3. [Чатами с покупателями](./customer-communication#tag/buyersChat)
- 4. [Заявками покупателей на возврат](./customer-communication#tag/buyersReturns)
+С помощью методов этого раздела вы можете:
+ - работать с [вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей
+ - управлять [закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)
+ - отвечать в [чатах с покупателями](./customer-communication#tag/buyersChat) и получать информацию о них
+ - получать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns) и отвечать на них
 
 Протестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами
 

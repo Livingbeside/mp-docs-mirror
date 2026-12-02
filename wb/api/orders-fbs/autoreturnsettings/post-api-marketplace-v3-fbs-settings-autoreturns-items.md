@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 44e5b5118a314e27
+content_sha: be6c174a78201ecc
 ---
 
 # Получить настройки автовозврата товаров
@@ -46,7 +46,7 @@ content_sha: 44e5b5118a314e27
 - `results` — array[object] **обязательный**
   - `success` — boolean. - `true` — настройки автовозврата товара успешно получены
   - `chrtId` — integer<uint64> **обязательный**. ID размера товара в системе WB
-  - `type` — string (auto, byWarehouse, byPickupPoint, byCourier). Куда будет возвращён товар: - `auto` — место возврата определяется автоматически - `byWarehouse` — на склад WB - `byPickupPoint` — на пункт выдачи заказов - `byCourier` — продавцу курьером. Всегда для товаров тех [предметов](/openapi/orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ
+  - `type` — string (auto, byWarehouse, byPickupPoint, byCourier). Куда будет возвращён товар: - `auto` — место возврата определяется автоматически - `byWarehouse` — на склад WB - `byPickupPoint` — на пункт выдачи заказов - `byCourier` — продавцу курьером. Всегда для товаров тех [предметов](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ
   - `changeable` — boolean. - `true` — настройки автовозврата товара можно изменить
   - `error` — array[object]. Детали ошибки
     - `code` — integer **обязательный**. Код ошибки

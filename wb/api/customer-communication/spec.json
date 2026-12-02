@@ -728,6 +728,11 @@
             "type": "string"
           }
         },
+        "required": [
+          "chatID",
+          "replySign",
+          "clientName"
+        ],
         "type": "object"
       },
       "ChatsResponse": {
@@ -804,6 +809,11 @@
             "type": "string"
           }
         },
+        "required": [
+          "chatID",
+          "eventID",
+          "eventType"
+        ],
         "type": "object"
       },
       "EventAttachments": {
@@ -971,6 +981,13 @@
             "type": "string"
           }
         },
+        "required": [
+          "nmID",
+          "price",
+          "priceCurrency",
+          "rid",
+          "size"
+        ],
         "type": "object"
       },
       "MessageResponse": {
@@ -998,6 +1015,11 @@
                 "type": "string"
               }
             },
+            "required": [
+              "addTime",
+              "chatID",
+              "sign"
+            ],
             "type": "object"
           }
         },
@@ -1729,7 +1751,7 @@
     }
   },
   "info": {
-    "description": "<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов общения с покупателями вы можете работать с:\n  1. [Вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей\n  2. [Закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)\n  3. [Чатами с покупателями](./customer-communication#tag/buyersChat)\n  4. [Заявками покупателей на возврат](./customer-communication#tag/buyersReturns)\n\nПротестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n",
+    "description": "<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете:\n  - работать с [вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей\n  - управлять [закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)\n  - отвечать в [чатах с покупателями](./customer-communication#tag/buyersChat) и получать информацию о них\n  - получать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns) и отвечать на них\n\nПротестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n",
     "title": "Общение с покупателями",
     "version": "communication",
     "x-file-name": "communications"
@@ -5447,7 +5469,8 @@
                   "errors": [],
                   "result": {
                     "addTime": 1712848270018,
-                    "chatID": "1:641b623c-5c0e-295b-db03-3d5b4d484c32"
+                    "chatID": "1:641b623c-5c0e-295b-db03-3d5b4d484c32",
+                    "sign": ""
                   }
                 },
                 "schema": {
@@ -5578,32 +5601,32 @@
   ],
   "tags": [
     {
-      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов общения с покупателями вы можете работать с:\n  1. [Вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей\n  2. [Закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)\n  3. [Чатами с покупателями](./customer-communication#tag/buyersChat)\n  4. [Заявками покупателей на возврат](./customer-communication#tag/buyersReturns)\n\nПротестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n\n\n</div>",
+      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете:\n  - работать с [вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей\n  - управлять [закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)\n  - отвечать в [чатах с покупателями](./customer-communication#tag/buyersChat) и получать информацию о них\n  - получать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns) и отвечать на них\n\nПротестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n\n\n</div>",
       "name": "Общение с покупателями",
       "x-traitTag": true
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о вопросах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-81?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\nМетоды для получения вопросов:\n  1. [Непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  2. [Неотвеченные вопросы](./customer-communication#tag/questions/operation/getV1QuestionsCountUnanswered)\n  3. [Количество вопросов](./customer-communication#tag/questions/operation/getV1QuestionsCount)\n  4. [Список вопросов](./customer-communication#tag/questions/operation/getV1Questions)\n\n  Вы можете получить [один вопрос по его ID](./customer-communication#tag/questions/operation/getV1Question) и [работать с полученными вопросами](./customer-communication#tag/questions/operation/patchV1Questions).\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о вопросах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-81?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить:\n  - [непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  - [неотвеченные вопросы](./customer-communication#tag/questions/operation/getV1QuestionsCountUnanswered)\n  - [количество вопросов](./customer-communication#tag/questions/operation/getV1QuestionsCount)\n  - [список вопросов](./customer-communication#tag/questions/operation/getV1Questions)\n  - [один вопрос по его ID](./customer-communication#tag/questions/operation/getV1Question)\n\nТакже вы можете [обрабатывать](./customer-communication#tag/questions/operation/patchV1Questions) полученные вопросы.\n",
       "name": "questions",
       "x-displayName": "Вопросы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше об отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-79?goBackOption=prevRoute&categoryId=3c971375-9939-45e8-ab82-376019be8942\">справочном центре</a>\n</div>\n\nМетоды для получения отзывов:\n  1. [Непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  2. [Необработанные отзывы](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCountUnanswered)\n  3. [Количество отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCount)\n  4. [Список отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks)\n  5. [Список архивных отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksArchive)\n\nВы можете получить товар [один отзыв по его ID](./customer-communication#tag/feedbacks/operation/getV1Feedback) и работать с полученными вопросами через методы:\n  1. [Ответить на отзыв](./customer-communication#tag/feedbacks/operation/postV1FeedbacksAnswer)\n  1. [Отредактировать ответ на отзыв](./customer-communication#tag/feedbacks/operation/patchV1FeedbacksAnswer)\n  1. [Возврат товара по ID отзыва](./customer-communication#tag/feedbacks/operation/postV1FeedbacksOrderReturn)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше об отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-79?goBackOption=prevRoute&categoryId=3c971375-9939-45e8-ab82-376019be8942\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить:\n  - [непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  - [необработанные отзывы](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCountUnanswered)\n  - [количество отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCount)\n  - [список отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks)\n  - [один отзыв по его ID](./customer-communication#tag/feedbacks/operation/getV1Feedback)\n  - [список архивных отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksArchive)\n\nТакже вы можете:\n  - [ответить на отзыв](./customer-communication#tag/feedbacks/operation/postV1FeedbacksAnswer)\n  - [отредактировать ответ на отзыв](./customer-communication#tag/feedbacks/operation/patchV1FeedbacksAnswer)\n  - [вернуть товар по ID отзыва](./customer-communication#tag/feedbacks/operation/postV1FeedbacksOrderReturn)\n",
       "name": "feedbacks",
       "x-displayName": "Отзывы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о закреплённых отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/pinned-reviews?categoryId=3c971375-9939-45e8-ab82-376019be8942&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью этих методов вы можете:\n  1. [Получить список закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1Pins)\n  2. [Закрепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/postV1Pins). Метод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**\n  3. [Открепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/deleteV1Pins)\n  4. [Получить количество закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsCount)\n  5. [Получить лимиты закреплённых отзывов по подписке и тарифной опции](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsLimits)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о закреплённых отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/pinned-reviews?categoryId=3c971375-9939-45e8-ab82-376019be8942&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете:\n  - [получить список закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1Pins)\n  - [закрепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/postV1Pins). Метод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**\n  - [открепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/deleteV1Pins)\n  - [получить количество закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsCount)\n  - [получить лимиты закреплённых отзывов по подписке и тарифной опции](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsLimits)\n",
       "name": "pinnedFeedbacks",
       "x-displayName": "Закреплённые отзывы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Чат с покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о чате с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-76?goBackOption=prevRoute&categoryId=62727f31-fac5-477a-9e6e-4789aff9de2e\">справочном центре</a>\n</div>\n\nЧат позволяет продавцам и покупателям общаться напрямую.\n<br>Покупатели могут обращаться с вопросами по товарам или претензиями. Рекомендуем отвечать на сообщения в чате в течение 10 дней.\n\n<br><br>Чат всегда начинает покупатель. В одном чате можно общаться только с одним покупателем.\n\n<div class=\"description_important\">\n  Обработка заявок на возврат товара доступна только в <a class=\"link\" target=\"_blank\" href=\"https://seller.wildberries.ru/chat-with-clients\">веб-версии чатов с покупателями</a>.\n</div>\n\nРабота с чатами:\n  1. [Получите список чатов](./customer-communication#tag/buyersChat/operation/getV1SellerChats). Сохраните ID чатов в своей базе данных — это позволит обновлять информацию о чатах при получении событий.\n  2. [Получите события чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents): сообщения. У новых чатов значение поля `isNewChat` будет `true`.\n  3. [Отправляйте сообщения в чат](./customer-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Чат с покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о чате с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-76?goBackOption=prevRoute&categoryId=62727f31-fac5-477a-9e6e-4789aff9de2e\">справочном центре</a>\n</div>\n\nЧат позволяет продавцам и покупателям общаться напрямую.\n<br>Покупатели могут обращаться с вопросами по товарам или претензиями. Рекомендуем отвечать на сообщения в чате в течение 10 дней.\n\n<br><br>Чат всегда начинает покупатель. В одном чате можно общаться только с одним покупателем.\n\n<div class=\"description_important\">\n  Обработка заявок на возврат товара доступна только в <a class=\"link\" target=\"_blank\" href=\"https://seller.wildberries.ru/chat-with-clients\">веб-версии чатов с покупателями</a>.\n</div>\n\nС помощью методов чатов с покупателями вы можете:\n  - [получать списки чатов](./customer-communication#tag/buyersChat/operation/getV1SellerChats). Сохраняйте ID чатов в своей базе данных — это позволит обновлять информацию о чатах при получении событий\n  - [получать события чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents) — сообщения. У новых чатов значение поля `isNewChat` будет `true`\n  - [отправлять сообщения в чат](./customer-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
       "name": "buyersChat",
       "x-displayName": "Чат с покупателями"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Возвраты покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о возвратах покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-102?categoryId=8499952e-79d5-4be4-9c75-4aa29e0eb146&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью этих методов вы можете:\n  1. Отслеживать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims)\n  2. [Отвечать на заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Возвраты покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о возвратах покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-102?categoryId=8499952e-79d5-4be4-9c75-4aa29e0eb146&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете:\n  - отслеживать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims)\n  - [отвечать на заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim)\n",
       "name": "buyersReturns",
       "x-displayName": "Возвраты покупателями"
     }

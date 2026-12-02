@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/media-advertising/rezultaty-mediinaya-reklama
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/media-advertising/rezultaty-mediinaya-reklama"
-updated: "2026-08-21 13:23:38"
+updated: "2026-12-01 13:32:00"
 doc_id: 27946
-fetched_at: "2026-08-28T12:11:15Z"
-content_sha: 088e9c821fd7688c
+fetched_at: "2026-12-02T02:48:40Z"
+content_sha: b67d36f61855aa0d
 ---
 
 # Как посмотреть результаты продвижения в «Медийной рекламе»
@@ -140,5 +140,9 @@ _Главная / Продвижение / «Медийная реклама»_
 В списке [всех кампаний](#результаты-по-всем-кампаниям-сразу).
 
 В [детализации расходов](https://seller.ozon.ru/app/advertisement/budget-details) — эта сумма будет отображаться и в закрывающих документах. Чтобы посмотреть детализацию, откройте **[Продвижение → Медийная реклама](https://seller.ozon.ru/app/advertisement/!#/media)** и нажмите **Дополнительно → Детализация расходов**.
+
+В личном кабинете в разделе **[Финансы](https://seller.ozon.ru/app/finances/)** откройте [детализацию](https://seller-edu.ozon.ru/libra/finances-documents/calculations-documents/work-with-finance#%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8). В фильтре выберите тип начисления **Размещение медийной рекламы. **Чтобы посмотреть начисления и списания за конкретные месяцы, измените период в фильтре.
+
+В актах оказанных услуг **УПД-1 по услугам «Озон Технологий»** по итогам месяца.
 
 # Что ещё полезно знать

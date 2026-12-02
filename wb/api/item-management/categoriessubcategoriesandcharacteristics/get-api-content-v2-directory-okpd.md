@@ -9,7 +9,7 @@ tags:
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
 deprecated: false
-content_sha: 847218af3b92c721
+content_sha: d7dfac47efe75ccb
 ---
 
 # Код ОКПД2 предмета
@@ -18,7 +18,7 @@ content_sha: 847218af3b92c721
 
 Описание метода
 
-Метод возвращает список кодов ОКПД2 по ID [предмета](./work-with-products#tag/categoriesSubcategoriesAndCharacteristics/paths/~1content~1v2~1object~1all/get) и фрагменту кода ОКПД2.
+Метод возвращает список кодов ОКПД2 по ID [предмета](./item-management#tag/categoriesSubcategoriesAndCharacteristics/paths/~1content~1v2~1object~1all/get) и фрагменту кода ОКПД2.
 
 Лимит запросов на один профиль продавца для всех методов категории Контент:
 

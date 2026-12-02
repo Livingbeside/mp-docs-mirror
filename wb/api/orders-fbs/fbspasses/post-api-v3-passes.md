@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: ff10db58422c34df
+content_sha: d234ca625ed9b25d
 ---
 
 # Создать пропуск
@@ -44,7 +44,7 @@ content_sha: ff10db58422c34df
 
 **201** — Создано
 
-- `id` — integer. ID пропуска продавца
+- `id` — integer **обязательный**. ID пропуска продавца
 
 **400** — Неправильный запрос
 

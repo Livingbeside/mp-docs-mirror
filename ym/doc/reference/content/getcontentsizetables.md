@@ -2,8 +2,8 @@
 title: Таблицы размеров по идентификаторам
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/content/getContentSizeTables.md"
-fetched_at: "2026-12-01T02:56:15Z"
-content_sha: 97ff8aaa6cb8c70a
+fetched_at: "2026-12-02T02:51:53Z"
+content_sha: 40a058dd0ef300c4
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/content/getContentSizeTables.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
 
 <!-- source: ru/api/content/getContentSizeTables.md -->
 <div class="openapi">

@@ -4,7 +4,7 @@ api: wb-orders-fbs
 spec_version: order
 operations: 43
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
-content_sha: 2d834e872a775731
+content_sha: fc988da8221d5587
 ---
 
 # Заказы FBS
@@ -15,7 +15,7 @@ content_sha: 2d834e872a775731
  - управлять [поставками](./orders-fbs#tag/fbsSupplies)
  - создавать, редактировать и удалять [пропуска](./orders-fbs#tag/fbsPasses) на склады WB
 
-Протестировать методы FBS вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/marketplaceFbs) для эмуляции действий пользователя
+Протестировать методы FBS вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/marketplaceFbs) для эмуляции действий пользователя.
 
  Узнать, как использовать методы в бизнес-кейсах, можно в [инструкции](/knowledge-base/articles/019d49a4-0771-7571-aea9-11d5b597f34c/zakazy-fbs) по работе с заказами FBS
 

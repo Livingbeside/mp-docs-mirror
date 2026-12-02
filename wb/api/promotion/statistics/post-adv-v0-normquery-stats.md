@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: 8d63eed780746e09
+content_sha: 08255a542b8b581c
 ---
 
 # Статистика поисковых кластеров
@@ -49,18 +49,18 @@ content_sha: 8d63eed780746e09
   - `advert_id` — integer **обязательный**. ID кампании
   - `nm_id` — integer **обязательный**. Артикул WB
   - `stats` — array[object]
-    - `norm_query` — string. Поисковый кластер
+    - `norm_query` — string **обязательный**. Поисковый кластер
     - `views` — integer. Количество просмотров. Для кампаний с типом оплаты `cpc` — за клики — значение будет `null`
-    - `clicks` — integer. Количество кликов
-    - `atbs` — integer. Сколько раз товар добавили в корзину
-    - `orders` — integer. Количество заказов
+    - `clicks` — integer **обязательный**. Количество кликов
+    - `atbs` — integer **обязательный**. Сколько раз товар добавили в корзину
+    - `orders` — integer **обязательный**. Количество заказов
     - `ctr` — number<double>. Кликабельность — отношение числа кликов к количеству показов, %. Для кампаний с типом оплаты `cpc` — за клики — значение будет `null`
-    - `cpc` — number<double>. Стоимость одного клика в базовых единицах валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
+    - `cpc` — number<double> **обязательный**. Стоимость одного клика в базовых единицах валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
     - `cpm` — number<double>. Средняя стоимость за тысячу показов в базовых единицах валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances). Для кампаний с типом оплаты `cpc` — за клики — значение будет `null`
-    - `avg_pos` — number<double>. Средняя позиция товара на страницах поисковой выдачи
-    - `shks` — integer. Количество заказанных товаров, шт.
-    - `spend` — number<double>. Затраты на продвижение товаров в конкретном поисковом кластере кампании
-    - `currency` — string<ISO 4217>. Валюта [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
+    - `avg_pos` — number<double> **обязательный**. Средняя позиция товара на страницах поисковой выдачи
+    - `shks` — integer **обязательный**. Количество заказанных товаров, шт.
+    - `spend` — number<double> **обязательный**. Затраты на продвижение товаров в конкретном поисковом кластере кампании
+    - `currency` — string<ISO 4217> **обязательный**. Валюта [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
 
 **400** — Неправильный запрос
 

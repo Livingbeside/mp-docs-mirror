@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 7f83d361fc7b4495
+content_sha: b92055a5f81e2eb5
 ---
 
 # Получить информацию о сборочных заданиях
@@ -48,38 +48,38 @@ content_sha: 7f83d361fc7b4495
 
 **200** — Успешно
 
-- `next` — integer<int64>. Параметр пагинации. Содержит значение, которое необходимо указать в запросе для получения следующего пакета данных
-- `orders` — array[object]
-  - `address` — object. Точный адрес покупателя для доставки, если применимо. Из-за особенностей адреса некоторые поля могут быть пустыми
-    - `fullAddress` — string. Адрес доставки
-    - `longitude` — number<float64>. Долгота
-    - `latitude` — number<float64>. Широта
-  - `scanPrice` — number<uint32>. Цена приёмки в копейках. Отображается после фактической приёмки заказа
-  - `deliveryType` — string (fbs). Тип доставки: - `fbs` — доставка на склад Wildberries (FBS)
-  - `supplyId` — string. ID поставки. Возвращается, если заказ закреплён за поставкой
-  - `orderUid` — string. ID транзакции для группировки сборочных заданий. Сборочные задания в одной корзине покупателя будут иметь одинаковый `orderUid`
-  - `article` — string. Артикул продавца
-  - `colorCode` — string. Код цвета (только для колеруемых товаров)
-  - `rid` — string. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчет о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
-  - `createdAt` — string<date-time>. Дата создания сборочного задания (RFC3339). Часовой пояс — UTC
-  - `offices` — array[string]. Список офисов, куда следует привезти товар
-  - `skus` — array[string]. Список баркодов
-  - `id` — integer<int64>. ID сборочного задания
-  - `warehouseId` — integer. ID склада продавца, на который поступило сборочное задание
-  - `officeId` — integer<int64>. ID склада WB, к которому привязан склад продавца
-  - `nmId` — integer. Артикул WB
-  - `chrtId` — integer<uint64>. ID размера товара в системе WB
-  - `price` — integer. Цена в валюте продажи с учётом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Код валюты продажи — в поле `currencyCode`. Предоставляется в информационных целях
-  - `convertedPrice` — integer. Цена в валюте страны продавца с учетом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Предоставляется в информационных целях
-  - `currencyCode` — integer<ISO 4217>. Код валюты продажи
-  - `convertedCurrencyCode` — integer<ISO 4217>. Код валюты страны продавца
-  - `cargoType` — integer (1, 2, 3). Тип товара: - `1` — малогабаритный товар (МГТ) - `2` — сверхгабаритный товар (СГТ) - `3` — крупногабаритный товар (КГТ+)
-  - `crossBorderType` — integer (0, 1). Тип сборочного задания: - `0` — внутренняя поставка - `1` — трансграничная поставка
-  - `comment` — string. Комментарий покупателя
-  - `isZeroOrder` — boolean. Признак заказа товара с нулевым остатком: - `false` — заказ сделан на товар с ненулевым остатком - `true` — заказ сделан на товар с нулевым остатком. Такой заказ можно отменить без штрафа за отмену
-  - `trackNumber` — string. Трек-номер для трансграничной поставки
-  - `options` — object. Опции заказа
-    - `isB2B` — boolean. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
+- `next` — integer<int64> **обязательный**. Параметр пагинации. Содержит значение, которое необходимо указать в запросе для получения следующего пакета данных
+- `orders` — array[object] **обязательный**
+  - `address` — object **обязательный**. Точный адрес покупателя для доставки, если применимо. Из-за особенностей адреса некоторые поля могут быть пустыми
+    - `fullAddress` — string **обязательный**. Адрес доставки
+    - `longitude` — number<float64> **обязательный**. Долгота
+    - `latitude` — number<float64> **обязательный**. Широта
+  - `scanPrice` — number<uint32> **обязательный**. Цена приёмки в копейках. Отображается после фактической приёмки заказа
+  - `deliveryType` — string (fbs) **обязательный**. Тип доставки: - `fbs` — доставка на склад Wildberries (FBS)
+  - `supplyId` — string **обязательный**. ID поставки. Возвращается, если заказ закреплён за поставкой
+  - `orderUid` — string **обязательный**. ID транзакции для группировки сборочных заданий. Сборочные задания в одной корзине покупателя будут иметь одинаковый `orderUid`
+  - `article` — string **обязательный**. Артикул продавца
+  - `colorCode` — string **обязательный**. Код цвета (только для колеруемых товаров)
+  - `rid` — string **обязательный**. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчет о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
+  - `createdAt` — string<date-time> **обязательный**. Дата создания сборочного задания (RFC3339). Часовой пояс — UTC
+  - `offices` — array[string] **обязательный**. Список офисов, куда следует привезти товар
+  - `skus` — array[string] **обязательный**. Список баркодов
+  - `id` — integer<int64> **обязательный**. ID сборочного задания
+  - `warehouseId` — integer **обязательный**. ID склада продавца, на который поступило сборочное задание
+  - `officeId` — integer<int64> **обязательный**. ID склада WB, к которому привязан склад продавца
+  - `nmId` — integer **обязательный**. Артикул WB
+  - `chrtId` — integer<uint64> **обязательный**. ID размера товара в системе WB
+  - `price` — integer **обязательный**. Цена в валюте продажи с учётом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Код валюты продажи — в поле `currencyCode`. Предоставляется в информационных целях
+  - `convertedPrice` — integer **обязательный**. Цена в валюте страны продавца с учетом всех скидок, кроме скидки по WB Кошельку, умноженная на 100. Предоставляется в информационных целях
+  - `currencyCode` — integer<ISO 4217> **обязательный**. Код валюты продажи
+  - `convertedCurrencyCode` — integer<ISO 4217> **обязательный**. Код валюты страны продавца
+  - `cargoType` — integer (1, 2, 3) **обязательный**. Тип товара: - `1` — малогабаритный товар (МГТ) - `2` — сверхгабаритный товар (СГТ) - `3` — крупногабаритный товар (КГТ+)
+  - `crossBorderType` — integer (0, 1) **обязательный**. Тип сборочного задания: - `0` — внутренняя поставка - `1` — трансграничная поставка
+  - `comment` — string **обязательный**. Комментарий покупателя
+  - `isZeroOrder` — boolean **обязательный**. Признак заказа товара с нулевым остатком: - `false` — заказ сделан на товар с ненулевым остатком - `true` — заказ сделан на товар с нулевым остатком. Такой заказ можно отменить без штрафа за отмену
+  - `trackNumber` — string **обязательный**. Трек-номер для трансграничной поставки
+  - `options` — object **обязательный**. Опции заказа
+    - `isB2B` — boolean **обязательный**. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
 
 **400** — Неправильный запрос
 

@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/customer-communication"
 deprecated: false
-content_sha: bad8bee4e822418c
+content_sha: 62debc7b63c5e67c
 ---
 
 # События чатов
@@ -49,18 +49,18 @@ content_sha: bad8bee4e822418c
   - `oldestEventTime` — string<date-time>. Время старейшего события в ответе
   - `totalEvents` — integer. Количество событий
   - `events` — array[object]
-    - `chatID` — string. ID чата
-    - `eventID` — string. ID события
-    - `eventType` — string (message). Тип события: - `message` — сообщение
+    - `chatID` — string **обязательный**. ID чата
+    - `eventID` — string **обязательный**. ID события
+    - `eventType` — string (message) **обязательный**. Тип события: - `message` — сообщение
     - `isNewChat` — boolean. Признак нового чата: - `false` — чат не новый - `true` — чат новый
     - `message` — object. Данные сообщения
       - `attachments` — object. Вложения
         - `goodCard` — object. Информация о заказе
-          - `nmID` — integer. Артикул WB
-          - `price` — integer. Фактическая цена с учетом всех скидок. Взимается с покупателя
-          - `priceCurrency` — string. Валюта
-          - `rid` — string. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчёт о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
-          - `size` — string. Размер товара, соответствует `wbSize` в [карточке товара](./item-management#tag/listings/operation/postV2GetCardsList)
+          - `nmID` — integer **обязательный**. Артикул WB
+          - `price` — integer **обязательный**. Фактическая цена с учетом всех скидок. Взимается с покупателя
+          - `priceCurrency` — string **обязательный**. Валюта
+          - `rid` — string **обязательный**. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчёт о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
+          - `size` — string **обязательный**. Размер товара, соответствует `wbSize` в [карточке товара](./item-management#tag/listings/operation/postV2GetCardsList)
         - `files` — array[object]. Файлы
           - `contentType` — string. Тип файла
           - `date` — string. Дата загрузки файла

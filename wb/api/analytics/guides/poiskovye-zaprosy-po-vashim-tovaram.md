@@ -5,7 +5,7 @@ tag: searchQueriesForYourItems
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
-content_sha: f6f73a8508032b43
+content_sha: 3dadd94cc89ef6e3
 ---
 
 # Поисковые запросы по вашим товарам
@@ -16,10 +16,10 @@ content_sha: f6f73a8508032b43
 
  Узнать больше об аналитике поисковых запросов можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/material/search-queries-report)
 
-Методы получения [отчёта по поисковым запросам по вашим товарам](https://seller.wildberries.ru/search-analytics/my-search-queries), в частности:
- 1. [Основной страницы](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportReport)
- 2. Дополнительных данных к основной странице с [пагинацией по группам](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportTableGroups) или [пагинацией по товарам в группе](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportTableDetails)
- 3. [Поисковых запросов по товару](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportProductSearchTexts)
- 4. [Заказов и позиций по поисковым запросам товара](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportProductOrders)
+С помощью методов этого подраздела вы можете получить [отчёт по поисковым запросам по вашим товарам](https://seller.wildberries.ru/search-analytics/my-search-queries):
+ - [основную страницу](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportReport)
+ - дополнительные данные к основной странице с [пагинацией по группам](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportTableGroups) или [пагинацией по товарам в группе](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportTableDetails)
+ - [поисковые запросы по товару](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportProductSearchTexts)
+ - [заказы и позиции по поисковым запросам товара](./analytics#tag/searchQueriesForYourItems/operation/postV2SearchReportProductOrders)
 
  Вы можете использовать эти методы только с подпиской Джем

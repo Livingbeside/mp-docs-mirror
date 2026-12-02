@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: 1e3dcb8cd937d4fa
+content_sha: c8d13f82db71014e
 ---
 
 # Рекомендуемые ставки для карточек товаров и поисковых кластеров
@@ -42,7 +42,7 @@ content_sha: 1e3dcb8cd937d4fa
 
 **200** — Успешно
 
-- `advertId` — integer<int64>. ID кампании
+- `advertId` — integer<int64> **обязательный**. ID кампании
 - `base` — object. Рекомендуемые ставки для карточек товаров
   - `competitiveBid` — object. Конкурентная ставка — расчётная средняя ставка других продавцов, продающих аналогичные товары по похожей цене. У половины продавцов из расчёта ставка выше конкурентной, а другой половины — ниже
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
@@ -50,9 +50,9 @@ content_sha: 1e3dcb8cd937d4fa
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
   - `top2` — object. Топ-ставка
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances). Если `0`, для данного предмета топ-ставка не используется
-- `nmId` — integer<int64>. Артикул WB
-- `normQueries` — array[object]. Рекомендуемые ставки для поисковых кластеров
-  - `normQuery` — string. Поисковый кластер
+- `nmId` — integer<int64> **обязательный**. Артикул WB
+- `normQueries` — array[object] **обязательный**. Рекомендуемые ставки для поисковых кластеров
+  - `normQuery` — string **обязательный**. Поисковый кластер
   - `reachMax` — object. Максимальный охват: 76-100%
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances).
     - `bidKopecksMin` — integer. Минимальная ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances).
@@ -62,17 +62,17 @@ content_sha: 1e3dcb8cd937d4fa
   - `reachMin` — object. Минимальный охват: 50-60%
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
     - `bidKopecksMin` — integer. Минимальная ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
-- `paymentType` — string (cpm). Тип оплаты: - `cpm` — за показы
-- `advertId` — integer<int64>. ID кампании
-- `levels` — array[object]. Рекомендуемые ставки для карточек товаров
+- `paymentType` — string (cpm) **обязательный**. Тип оплаты: - `cpm` — за показы
+- `advertId` — integer<int64> **обязательный**. ID кампании
+- `levels` — array[object] **обязательный**. Рекомендуемые ставки для карточек товаров
   - `range1To2` — object **обязательный**. Ставка для попадания в позиции 1-2
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances).
   - `range3To10` — object **обязательный**. Ставка для попадания в позиции 3-10
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances).
   - `range11To34` — object **обязательный**. Ставка для попадания в позиции 11-34
     - `bidKopecks` — integer. Рекомендуемая ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances).
-- `nmId` — integer<int64>. Артикул WB
-- `paymentType` — string (cpc). Тип оплаты: - `cpc` — за клики
+- `nmId` — integer<int64> **обязательный**. Артикул WB
+- `paymentType` — string (cpc) **обязательный**. Тип оплаты: - `cpc` — за клики
 
 **400** — Неправильный запрос
 

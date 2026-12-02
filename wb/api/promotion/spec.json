@@ -2881,6 +2881,9 @@
             "$ref": "#/components/schemas/V0BidRecommendationReachMin"
           }
         },
+        "required": [
+          "normQuery"
+        ],
         "type": "object"
       },
       "V0BidRecommendationReachMax": {
@@ -2952,6 +2955,12 @@
             "type": "string"
           }
         },
+        "required": [
+          "advertId",
+          "nmId",
+          "paymentType",
+          "levels"
+        ],
         "type": "object"
       },
       "V0BidsRecommendationsCpmResponse1": {
@@ -2984,6 +2993,12 @@
             "type": "string"
           }
         },
+        "required": [
+          "advertId",
+          "nmId",
+          "paymentType",
+          "normQueries"
+        ],
         "type": "object"
       },
       "V0DailyLimitAdvert": {
@@ -3246,6 +3261,11 @@
             "$ref": "#/components/schemas/V0GetNormQueryListResponseItemNormQueries"
           }
         },
+        "required": [
+          "advertId",
+          "nmId",
+          "normQueries"
+        ],
         "type": "object"
       },
       "V0GetNormQueryListResponseItemNormQueries": {
@@ -3264,7 +3284,7 @@
             "items": {
               "type": "string"
             },
-            "nullable": true,
+            "nullable": false,
             "type": "array"
           },
           "excluded": {
@@ -3272,10 +3292,15 @@
             "items": {
               "type": "string"
             },
-            "nullable": true,
+            "nullable": false,
             "type": "array"
           }
         },
+        "required": [
+          "active",
+          "excluded",
+          "archived"
+        ],
         "type": "object"
       },
       "V0GetNormQueryMinusRequest": {
@@ -3339,6 +3364,10 @@
             "type": "array"
           }
         },
+        "required": [
+          "advert_id",
+          "nm_id"
+        ],
         "type": "object"
       },
       "V0GetNormQueryStatsItem": {
@@ -3424,6 +3453,17 @@
             "type": "integer"
           }
         },
+        "required": [
+          "norm_query",
+          "clicks",
+          "atbs",
+          "orders",
+          "cpc",
+          "avg_pos",
+          "shks",
+          "spend",
+          "currency"
+        ],
         "type": "object"
       },
       "V0GetNormQueryStatsRequest": {
@@ -3955,6 +3995,16 @@
             "type": "integer"
           }
         },
+        "required": [
+          "normQuery",
+          "clicks",
+          "atbs",
+          "orders",
+          "cpc",
+          "avgPos",
+          "shks",
+          "spend"
+        ],
         "type": "object"
       },
       "V1SetNormQueryBidsRequest": {
@@ -4496,7 +4546,7 @@
     }
   },
   "info": {
-    "description": "<div class=\"description_important\">\n  Узнать больше о маркетинге и продвижении можно в <a href=\"https://seller.wildberries.ru/instructions/category/59d92bd3-6ea0-40f2-b762-ca8835d7d42e?goBackOption=prevRoute&categoryId=479385c6-de01-4b4d-ad4e-ed941e65582e\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nМетоды маркетинга и продвижения позволяют:\n  1. Получать информацию о кампаниях [продвижения](./promotion#tag/campaigns) и [медиакампаниях](./promotion#tag/media)\n  2. [Создавать](./promotion#tag/creatingCampaigns) и [управлять](./promotion#tag/campaignManagement) кампаниями\n  3. Управлять [финансами](./promotion#tag/finances) кампаний\n  4. Выгружать [статистику](./promotion#tag/statistics) кампаний продвижения и медиакампаний\n  5. Работать с [календарём акций](./promotion#tag/promoCalendar)\n\nДанные синхронизируются с базой раз в 3 минуты. Статусы кампаний меняются раз в минуту. Ставки кампаний меняются раз в 30 секунд.<br><br>\n\n\n</div>\n",
+    "description": "<div class=\"description_important\">\n  Узнать больше о маркетинге и продвижении можно в <a href=\"https://seller.wildberries.ru/instructions/category/59d92bd3-6ea0-40f2-b762-ca8835d7d42e?goBackOption=prevRoute&categoryId=479385c6-de01-4b4d-ad4e-ed941e65582e\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете:\n  - получать информацию о кампаниях [продвижения](./promotion#tag/campaigns) и [медиакампаниях](./promotion#tag/media)\n  - [создавать](./promotion#tag/creatingCampaigns) кампании\n  - [управлять](./promotion#tag/campaignManagement) кампаниями и [финансами](./promotion#tag/finances) кампаний\n  - настраивать [поисковые кластеры](./promotion#tag/searchClusters) кампаний\n  - выгружать [статистику](./promotion#tag/statistics) кампаний продвижения и медиакампаний\n  - работать с [календарём акций](./promotion#tag/promoCalendar)\n\nДанные синхронизируются с базой раз в 3 минуты. Статусы кампаний обновляются раз в минуту, ставки кампаний — раз в 30 секунд.\n\n</div>\n",
     "title": "Маркетинг и продвижение",
     "version": "promotion",
     "x-file-name": "promotion"
@@ -4597,6 +4647,7 @@
                   ]
                 },
                 "schema": {
+                  "nullable": true,
                   "properties": {
                     "nms": {
                       "description": "Результат отработки запроса",
@@ -4697,7 +4748,7 @@
     },
     "/adv/v0/auction/placements": {
       "put": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод меняет места размещения в кампаниях с ручной ставкой и моделью оплаты за показы — `cpm`.\n<br><br>\nДля кампаний в статусах `4`, `9` и `11`.\n\n <div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 1 запрос | 1 сек | 1 запрос |\n| Сервисный | 1 сек | 1 запрос | 1 сек | 1 запрос |\n| Базовый с секретом | 1 сек | 1 запрос | 1 сек | 1 запрос |\n| Базовый | 1 ч | 2 запроса | 30 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод меняет места размещения в кампаниях с ручной ставкой и моделями оплаты за показы — `cpm` и за клики — `cpc`.\n<br><br>\nДля кампаний в статусах `4`, `9` и `11`.\n\n <div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 1 запрос | 1 сек | 1 запрос |\n| Сервисный | 1 сек | 1 запрос | 1 сек | 1 запрос |\n| Базовый с секретом | 1 сек | 1 запрос | 1 сек | 1 запрос |\n| Базовый | 1 ч | 2 запроса | 30 мин | 1 запрос |\n</div>\n",
         "operationId": "putV0AuctionPlacements",
         "requestBody": {
           "content": {
@@ -5522,6 +5573,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 1",
                           "orders": 19,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1949
                         },
                         {
@@ -5534,6 +5587,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 2",
                           "orders": 19,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1949
                         },
                         {
@@ -5546,6 +5601,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 3",
                           "orders": 19,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1949
                         },
                         {
@@ -5558,6 +5615,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 4",
                           "orders": 28,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1916
                         },
                         {
@@ -5570,6 +5629,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 5",
                           "orders": 28,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1916
                         },
                         {
@@ -5582,6 +5643,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 6",
                           "orders": 14,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1702
                         },
                         {
@@ -5594,6 +5657,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 7",
                           "orders": 14,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1702
                         },
                         {
@@ -5606,6 +5671,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 8",
                           "orders": 26,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1658
                         },
                         {
@@ -5618,6 +5685,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 9",
                           "orders": 26,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1658
                         },
                         {
@@ -5630,6 +5699,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 10",
                           "orders": 23,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1570
                         },
                         {
@@ -5642,6 +5713,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 11",
                           "orders": 23,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1570
                         },
                         {
@@ -5654,6 +5727,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 12",
                           "orders": 13,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1493
                         },
                         {
@@ -5666,6 +5741,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 13",
                           "orders": 13,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1493
                         },
                         {
@@ -5678,6 +5755,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 14",
                           "orders": 27,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1401
                         },
                         {
@@ -5690,6 +5769,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 15",
                           "orders": 27,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1401
                         },
                         {
@@ -5699,8 +5780,11 @@
                           "cpc": 88,
                           "cpm": 459,
                           "ctr": 77.43,
+                          "currency": "RUB",
                           "norm_query": "Фраза 16",
                           "orders": 3,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1329
                         },
                         {
@@ -5713,6 +5797,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 17",
                           "orders": 3,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1329
                         },
                         {
@@ -5725,6 +5811,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 18",
                           "orders": 3,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1316
                         },
                         {
@@ -5737,6 +5825,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 19",
                           "orders": 3,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1316
                         },
                         {
@@ -5749,6 +5839,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 20",
                           "orders": 4,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1150
                         },
                         {
@@ -5761,6 +5853,8 @@
                           "currency": "RUB",
                           "norm_query": "Фраза 21",
                           "orders": 4,
+                          "shks": 2,
+                          "spend": 245.28,
                           "views": 1150
                         }
                       ]
@@ -6948,6 +7042,10 @@
                       "type": "integer"
                     }
                   },
+                  "required": [
+                    "adverts",
+                    "all"
+                  ],
                   "type": "object"
                 }
               }
@@ -7732,7 +7830,7 @@
     },
     "/adv/v2/seacat/save-ad": {
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод создаёт кампанию:\n  - с ручной ставкой для продвижения товаров в поиске и/или рекомендациях\n  - с единой ставкой для продвижения товаров одновременно в поиске и рекомендациях\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Сервисный | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Базовый с секретом | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод создаёт кампанию с оплатой за клики — `cpc`.\nМожно выбрать места размещения — поиск, рекомендации или оба.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Сервисный | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Базовый с секретом | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
         "operationId": "postV2SeacatSaveAd",
         "requestBody": {
           "content": {
@@ -10078,47 +10176,47 @@
   ],
   "tags": [
     {
-      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше о маркетинге и продвижении можно в <a href=\"https://seller.wildberries.ru/instructions/category/59d92bd3-6ea0-40f2-b762-ca8835d7d42e?goBackOption=prevRoute&categoryId=479385c6-de01-4b4d-ad4e-ed941e65582e\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nМетоды маркетинга и продвижения позволяют:\n  1. Получать информацию о кампаниях [продвижения](./promotion#tag/campaigns) и [медиакампаниях](./promotion#tag/media)\n  2. [Создавать](./promotion#tag/creatingCampaigns) и [управлять](./promotion#tag/campaignManagement) кампаниями\n  3. Управлять [финансами](./promotion#tag/finances) кампаний\n  4. Выгружать [статистику](./promotion#tag/statistics) кампаний продвижения и медиакампаний\n  5. Работать с [календарём акций](./promotion#tag/promoCalendar)\n\nДанные синхронизируются с базой раз в 3 минуты. Статусы кампаний меняются раз в минуту. Ставки кампаний меняются раз в 30 секунд.<br><br>\n\n\n</div>\n\n\n</div>",
+      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше о маркетинге и продвижении можно в <a href=\"https://seller.wildberries.ru/instructions/category/59d92bd3-6ea0-40f2-b762-ca8835d7d42e?goBackOption=prevRoute&categoryId=479385c6-de01-4b4d-ad4e-ed941e65582e\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете:\n  - получать информацию о кампаниях [продвижения](./promotion#tag/campaigns) и [медиакампаниях](./promotion#tag/media)\n  - [создавать](./promotion#tag/creatingCampaigns) кампании\n  - [управлять](./promotion#tag/campaignManagement) кампаниями и [финансами](./promotion#tag/finances) кампаний\n  - настраивать [поисковые кластеры](./promotion#tag/searchClusters) кампаний\n  - выгружать [статистику](./promotion#tag/statistics) кампаний продвижения и медиакампаний\n  - работать с [календарём акций](./promotion#tag/promoCalendar)\n\nДанные синхронизируются с базой раз в 3 минуты. Статусы кампаний обновляются раз в минуту, ставки кампаний — раз в 30 секунд.\n\n</div>\n\n\n</div>",
       "name": "Маркетинг и продвижение",
       "x-traitTag": true
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nМетоды получения:\n  - [списков рекламных кампаний](./promotion#tag/campaigns/operation/getV1PromotionCount)\n  - [информации о кампаниях](./promotion#tag/campaigns/operation/getV3Adverts)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого подраздела вы можете получить:\n  - [списки рекламных кампаний](./promotion#tag/campaigns/operation/getV1PromotionCount)\n  - [информацию о кампаниях](./promotion#tag/campaigns/operation/getV3Adverts)\n",
       "name": "campaigns",
       "x-displayName": "Кампании"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nМетод создания кампаний с [единой или ручной](./promotion#tag/creatingCampaigns/operation/postV2SeacatSaveAd) ставкой, а также получения:\n  1. [Минимальных ставок для карточек товаров](./promotion#tag/creatingCampaigns/operation/postV1BidsMin)\n  2. [Предметов для кампаний](./promotion#tag/creatingCampaigns/operation/getV1SupplierSubjects)\n  3. [Карточек товаров для кампаний](./promotion#tag/creatingCampaigns/operation/postV2SupplierNms)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого подраздела, вы можете [создать кампанию](./promotion#tag/creatingCampaigns/operation/postV2SeacatSaveAd) и получить:\n  - [минимальные ставки для карточек товаров](./promotion#tag/creatingCampaigns/operation/postV1BidsMin)\n  - [предметы для кампаний](./promotion#tag/creatingCampaigns/operation/getV1SupplierSubjects)\n  - [карточки товаров для кампаний](./promotion#tag/creatingCampaigns/operation/postV2SupplierNms)\n",
       "name": "creatingCampaigns",
       "x-displayName": "Создание кампаний"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов управления кампаниями вы можете:\n  1. [Удалить](./promotion#tag/campaignManagement/operation/getV0Delete) кампанию\n  2. [Переименовать](./promotion#tag/campaignManagement/operation/getV0Delete) кампанию\n  3. [Запустить](./promotion#tag/campaignManagement/operation/getV0Start) кампанию\n  4. [Поставить кампанию на паузу](./promotion#tag/campaignManagement/operation/getV0Pause)\n  5. [Завершить](./promotion#tag/campaignManagement/operation/getV0Stop) кампанию\n  6. Получить [список рекомендуемых ставок](./promotion#tag/campaignManagement/operation/getV0BidsRecommendations)\n  7. Получить [конфигурационные значения продвижения](./promotion#tag/campaignManagement/operation/getV1Config)\n  8. Изменить [ставки в кампаниях](./promotion#tag/campaignManagement/operation/patchV1Bids)\n  9. Изменить [список карточек товаров в кампаниях](./promotion#tag/campaignManagement/operation/patchV0AuctionNms)\n  10. Изменить [места размещения в кампаниях с ручной ставкой](./promotion#tag/campaignManagement/operation/putV0AuctionPlacements)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов управления кампаниями вы можете:\n  - [удалять](./promotion#tag/campaignManagement/operation/getV0Delete) кампанию\n  - [изменять название](./promotion#tag/campaignManagement/operation/getV0Delete) кампании\n  - [запускать](./promotion#tag/campaignManagement/operation/getV0Start) кампанию\n  - [ставить кампанию на паузу](./promotion#tag/campaignManagement/operation/getV0Pause)\n  - [завершать](./promotion#tag/campaignManagement/operation/getV0Stop) кампанию\n  - изменять [список карточек товаров в кампаниях](./promotion#tag/campaignManagement/operation/patchV0AuctionNms)\n  - получать [конфигурационные значения продвижения](./promotion#tag/campaignManagement/operation/getV1Config)\n  - получать [список рекомендуемых ставок](./promotion#tag/campaignManagement/operation/getV0BidsRecommendations)\n  - менять [ставки в кампаниях](./promotion#tag/campaignManagement/operation/patchV1Bids)\n  - настраивать [места размещения в кампаниях с ручной ставкой](./promotion#tag/campaignManagement/operation/putV0AuctionPlacements)\n  - получать [настройки дневных лимитов](./promotion#tag/campaignManagement/operation/getV0DailyLimits) кампаний\n  - настраивать [дневные лимиты](./promotion#tag/campaignManagement/operation/putV0DailyLimits) кампаний\n",
       "name": "campaignManagement",
       "x-displayName": "Управление кампаниями"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\n**Поисковые кластеры**<br><br>\n\n**Кластер запросов** — это сгруппированный список запросов, по которым покупатели ищут товары на WB. В кластер входят:\n  - синонимы\n  - запросы в разном роде: мужской, женский, средний\n  - запросы с опечатками\n  - разные формы слова\n  - близкие по смыслу словосочетания\n\nНапример, в кластер `футболка мужская` войдут также запросы `футболка мужкая`, `футболки мужские с рукавом`, `футболки мужские` и другие похожие словосочетания.<br><br>\n\nЧтобы получить кластеры, по которым уже были показы, используйте метод [статистики поисковых запросов](./promotion#tag/statistics/operation/postV0NormqueryStats).<br><br>\n\nДля кампаний с ручной ставкой можно [установить](./promotion#tag/searchClusters/operation/postV1NormqueryBids) или [удалить](./promotion#tag/searchClusters/operation/deleteV0NormqueryBids) ставки в валюте [профиля продавца](https://cmp.wildberries.ru/campaigns/finances). Валюту профиля продавца и шаги ставок можно уточнить в ответе метода получения [конфигурационных значений продвижения](./promotion#tag/campaignManagement/operation/getV1Config). Ставки индивидуальны для каждого поискового кластера.<br><br>\n\n**Исключения**<br><br>\n\n[Установите минус-фразы](./promotion#tag/searchClusters/operation/postV0NormquerySetMinus), чтобы исключить кластеры запросов из кампаний. Товар не будет продвигаться по минус-фразам.\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\n**Поисковый кластер** — это сгруппированный список запросов, по которым покупатели ищут товары на WB. В кластер входят:\n  - синонимы\n  - запросы в разном роде: мужской, женский, средний\n  - запросы с опечатками\n  - разные формы слова\n  - близкие по смыслу словосочетания\n\nНапример, в кластер `футболка мужская` войдут также запросы `футболка мужкая`, `футболки мужские с рукавом`, `футболки мужские` и другие похожие словосочетания.<br><br>\n\nС помощью методов этого подраздела вы можете:\n  - получить [статистику поисковых запросов](./promotion#tag/statistics/operation/postV0NormqueryStats), по которым уже были показы\n  - проверить [списки активных и неактивных поисковых кластеров](./promotion#tag/searchClusters/operation/postV0NormqueryList)\n  - установить [ставки](./promotion#tag/searchClusters/operation/postV1NormqueryBids) для кампаний с ручной ставкой\n  - установить [ставки в валюте профиля продавца](./promotion#tag/searchClusters/operation/postV1NormqueryBids) для кампаний с ручной ставкой\n  - [удалить](./promotion#tag/searchClusters/operation/deleteV0NormqueryBids) ставки для кампаний\n\nЧтобы проверить валюту профиля продавца и шаги ставок, используйте метод [конфигурационных значений продвижения](./promotion#tag/campaignManagement/operation/getV1Config). Для каждого поискового кластера можно установить одну ставку.\n\n<div class=\"description_important\">\n  <a href=\"./promotion#tag/searchClusters/operation/postV0NormquerySetMinus\">Установите минус-фразы</a>, чтобы исключить кластеры запросов из кампаний. Товар не будет продвигаться по минус-фразам. Вы можете <a href=\"./promotion#tag/searchClusters/operation/postV0NormqueryGetMinus\">проверять</a> установленные минус-фразы.\n</div>\n",
       "name": "searchClusters",
       "x-displayName": "Поисковые кластеры"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого раздела вы можете:\n  - получить информацию о [балансе и счёте](./promotion#tag/finances/operation/getV1Balance)\n  - получить информацию об [остатках бюджетов кампаний](./promotion#tag/finances/operation/postV2Budget)\n  - получить историю ваших [затрат](./promotion#tag/finances/operation/getV1Upd)\n  - получить историю [пополнений счёта](./promotion#tag/finances/operation/getV1Payments)\n  - [пополнить бюджет](./promotion#tag/finances/operation/postV1BudgetDeposit)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого подраздела вы можете:\n  - получить информацию о [балансе и счёте](./promotion#tag/finances/operation/getV1Balance)\n  - получить информацию об [остатках бюджетов кампаний](./promotion#tag/finances/operation/postV2Budget)\n  - получить историю ваших [затрат](./promotion#tag/finances/operation/getV1Upd)\n  - получить историю [пополнений счёта](./promotion#tag/finances/operation/getV1Payments)\n  - [пополнить бюджет](./promotion#tag/finances/operation/postV1BudgetDeposit)\n",
       "name": "finances",
       "x-displayName": "Финансы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о WB Медиа можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/subcategory/wb-media\">справочном центре</a>\n</div>\n\nМетоды для получения данных кампаний [WB Медиа](https://cmp.wildberries.ru/cmpf/list):\n  1. [Количество медиакампаний](./promotion#tag/media/operation/getV1Count)\n  2. [Список медиакампаний](./promotion#tag/media/operation/getV1Adverts)\n  3. [Информация о медиакампании](./promotion#tag/media/operation/getV1Advert)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о WB Медиа можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/subcategory/wb-media\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить данные кампаний [WB Медиа](https://cmp.wildberries.ru/cmpf/list):\n  - [количество медиакампаний](./promotion#tag/media/operation/getV1Count)\n  - [список медиакампаний](./promotion#tag/media/operation/getV1Adverts)\n  - [информация о медиакампании](./promotion#tag/media/operation/getV1Advert)\n",
       "name": "media",
       "x-displayName": "Медиа"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nМетоды получения статистики, в частности:\n  1. [Поисковых кластеров](./promotion#tag/statistics/operation/postV0NormqueryStats)\n  2. [Кампаний WB Продвижение](./promotion#tag/statistics/operation/getV3Fullstats)\n  3. [Кампаний WB Медиа](./promotion#tag/statistics/operation/postV1Stats)\n  4. [Поисковых кластеров с детализацией по дням](./promotion#tag/statistics/operation/postV1NormqueryStats)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого подраздела вы можете получить статистику:\n  - [поисковых кластеров](./promotion#tag/statistics/operation/postV0NormqueryStats)\n  - [кампаний WB Продвижение](./promotion#tag/statistics/operation/getV3Fullstats)\n  - [кампаний WB Медиа](./promotion#tag/statistics/operation/postV1Stats)\n  - [поисковых кластеров с детализацией по дням](./promotion#tag/statistics/operation/postV1NormqueryStats)\n  - [плоскую статистику кампаний](./promotion#tag/statistics/operation/getV4Fullstats)\n  - [позиций карточек товаров в поисковой выдаче](./promotion#tag/statistics/operation/getV0Positions)\n",
       "name": "statistics",
       "x-displayName": "Статистика"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Цены и скидки</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о календаре акций можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-259?goBackOption=prevRoute&categoryId=cddf8f00-821e-4a42-8d6d-80f2601bb7b3\">справочном центре</a>\n</div>\n\nС помощью этих методов можно получить:\n  1. [Список акций](./promotion#tag/promoCalendar/operation/getV1CalendarPromotions)\n  2. [Детальную информацию об акциях](./promotion#tag/promoCalendar/operation/getV1CalendarPromotionsDetails)\n  3. [Список товаров для участия в акциях](./promotion#tag/promoCalendar/operation/getV1CalendarPromotionsNomenclatures)\n\nТакже можно [добавить товар для участия в акции](./promotion#tag/promoCalendar/operation/postV1CalendarPromotionsUpload).\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Цены и скидки</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о календаре акций можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-259?goBackOption=prevRoute&categoryId=cddf8f00-821e-4a42-8d6d-80f2601bb7b3\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить:\n  - [список акций](./promotion#tag/promoCalendar/operation/getV1CalendarPromotions)\n  - [детальную информацию об акциях](./promotion#tag/promoCalendar/operation/getV1CalendarPromotionsDetails)\n  - [список товаров для участия в акциях](./promotion#tag/promoCalendar/operation/getV1CalendarPromotionsNomenclatures)\n\nТакже можно [добавить товар для участия в акции](./promotion#tag/promoCalendar/operation/postV1CalendarPromotionsUpload).\n",
       "name": "promoCalendar",
       "x-displayName": "Календарь акций"
     }

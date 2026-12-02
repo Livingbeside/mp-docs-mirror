@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /charity/zagruzka/kak-sozdat-kabinet-uslug-dlya-blagotvoritelnyh-sertifikatov
 source: "https://seller-edu.ozon.ru/libra/charity/zagruzka/kak-sozdat-kabinet-uslug-dlya-blagotvoritelnyh-sertifikatov"
-updated: "2026-11-19 11:12:52"
+updated: "2026-12-01 09:19:49"
 doc_id: 101366
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: e28fed4b1df2c191
+fetched_at: "2026-12-02T02:48:41Z"
+content_sha: c4b92df2c3cff402
 ---
 
 # Как создать кабинет услуг для благотворительных сертификатов
@@ -41,7 +41,7 @@ _Главная / Благотворительность / Для НКО — д�
 4. Создайте и опубликуйте благотворительные сертификаты. [Подробнее о том, как добавить благотворительные сертификаты](https://seller-edu.ozon.ru/libra/charity/zagruzka/sertifikaty-lk)
 5. Перейдите в раздел **[Услуги → Витрины → Оформление магазина](https://seller.ozon.ru/app/showcase/constructor/seller/)** и добавьте логотип НКО.
 
-# Какое агентское вознограждение берём за пожертвование
+# Какое агентское вознаграждение берём за пожертвование
 
 Согласно [договору](https://seller-edu.ozon.ru/contract-for-sellers/contract-certificates/contract-for-sellers-of-certificates-for-services) плата за использование площадки при размещении благотворительных сертификатов — 2% от их стоимости. Используем их для обработки платежей и поддержки проектов Ozon Заботы.
 

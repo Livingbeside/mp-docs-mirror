@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: d2a16c8f634def84
+content_sha: 4766efadf81235c1
 ---
 
 # Получить стикеры сборочных заданий
@@ -56,18 +56,18 @@ content_sha: d2a16c8f634def84
 
 **Тело запроса** (`application/json`):
 
-- `orders` — array[integer<int64>]. Список ID сборочных заданий
+- `orders` — array[integer<int64>] **обязательный**. Список ID сборочных заданий
 
 ## Ответы
 
 **200** — Успешно
 
-- `stickers` — array[object]
-  - `orderId` — integer<int64>. ID сборочного задания
-  - `partA` — string. Первая часть ID стикера для печати подписи
-  - `partB` — string. Вторая часть ID стикера для печати подписи
-  - `barcode` — string. Закодированное значение стикера
-  - `file` — string. Полное представление стикера в заданном формате
+- `stickers` — array[object] **обязательный**
+  - `orderId` — integer<int64> **обязательный**. ID сборочного задания
+  - `partA` — string **обязательный**. Первая часть ID стикера для печати подписи
+  - `partB` — string **обязательный**. Вторая часть ID стикера для печати подписи
+  - `barcode` — string **обязательный**. Закодированное значение стикера
+  - `file` — string **обязательный**. Полное представление стикера в заданном формате
 
 **400** — Неправильный запрос
 

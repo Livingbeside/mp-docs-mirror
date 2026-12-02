@@ -5,7 +5,7 @@ tag: returnCostToSeller
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/rates"
-content_sha: 5280943e0f55d129
+content_sha: a64af92857bb0054
 ---
 
 # Стоимость возврата продавцу
@@ -13,5 +13,3 @@ content_sha: 5280943e0f55d129
 Стоимость возврата продавцу можно получить с токеном любой [категории](./api-information#tag/authorization/Kategorii-tokenov)
 
  Узнать больше о возвратах продавцу можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/material/item-returns-to-seller-from-wb-warehouse)
-
-Метод получения [тарифов на возврат](./rates#tag/returnCostToSeller/operation/getV1TariffsReturn).

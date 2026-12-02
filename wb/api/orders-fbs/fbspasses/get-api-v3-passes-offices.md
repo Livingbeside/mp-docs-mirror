@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 17554f19166b67f6
+content_sha: 25876ae4bca8f6da
 ---
 
 # Получить список складов, для которых требуется пропуск
@@ -36,9 +36,9 @@ content_sha: 17554f19166b67f6
 
 **200** — Успешно
 
-- `name` — string. Название
-- `address` — string. Адрес
-- `id` — integer<int64>. ID
+- `name` — string **обязательный**. Название
+- `address` — string **обязательный**. Адрес
+- `id` — integer<int64> **обязательный**. ID
 
 **401** — Не авторизован
 

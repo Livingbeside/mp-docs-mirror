@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: e77d42cf99f396e8
+content_sha: 1ea78b909457bb45
 ---
 
 # Получить QR-код поставки{{ /api/v3/supplies/{supplyId}/barcode }}
@@ -49,8 +49,8 @@ QR-код поставки можно получить, только если п
 
 **200** — Успешно
 
-- `barcode` — string. Закодированное значение стикера (ID поставки)
-- `file` — string<byte>. Полное представление стикера в заданном формате (кодировка base64)
+- `barcode` — string **обязательный**. Закодированное значение стикера (ID поставки)
+- `file` — string<byte> **обязательный**. Полное представление стикера в заданном формате (кодировка base64)
 
 **400** — Неправильный запрос
 

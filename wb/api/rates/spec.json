@@ -881,7 +881,7 @@
     }
   },
   "info": {
-    "description": "<div class=\"description_important\">\n  Узнать больше о тарифах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/fees-site-section\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nВ разделе описаны методы получения:\n  1. [Комиссий](./rates#tag/fees)\n  2. [Тарифов на поставку](./rates#tag/supplyRates)\n  3. [Тарифов на остаток](./rates#tag/stockRates)\n  4. [Тарифов на возврат товаров продавцу](./rates#tag/returnCostToSeller)\n\n</div>\n",
+    "description": "<div class=\"description_important\">\n  Узнать больше о тарифах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/fees-site-section\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете получить:\n  - [комиссии](./rates#tag/fees)\n  - [тарифы на поставку](./rates#tag/supplyRates)\n  - [тарифы на остаток](./rates#tag/stockRates)\n  - [тарифы на возврат товаров продавцу](./rates#tag/returnCostToSeller)\n\n</div>\n",
     "title": "Тарифы",
     "version": "rates",
     "x-file-name": "rates"
@@ -1248,27 +1248,27 @@
   ],
   "tags": [
     {
-      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше о тарифах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/fees-site-section\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nВ разделе описаны методы получения:\n  1. [Комиссий](./rates#tag/fees)\n  2. [Тарифов на поставку](./rates#tag/supplyRates)\n  3. [Тарифов на остаток](./rates#tag/stockRates)\n  4. [Тарифов на возврат товаров продавцу](./rates#tag/returnCostToSeller)\n\n</div>\n\n\n</div>",
+      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше о тарифах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/fees-site-section\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете получить:\n  - [комиссии](./rates#tag/fees)\n  - [тарифы на поставку](./rates#tag/supplyRates)\n  - [тарифы на остаток](./rates#tag/stockRates)\n  - [тарифы на возврат товаров продавцу](./rates#tag/returnCostToSeller)\n\n</div>\n\n\n</div>",
       "name": "Тарифы",
       "x-traitTag": true
     },
     {
-      "description": "<div class=\"description_auth\">\n  Комиссии можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о комиссиях можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/wildberries-reward-ratio\">справочном центре</a>\n</div>\n\nМетод получения [комиссии по категориям товаров](./rates#tag/fees/operation/getV1TariffsCommission).\n",
+      "description": "<div class=\"description_auth\">\n  Комиссии можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о комиссиях можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/wildberries-reward-ratio\">справочном центре</a>\n</div>\n",
       "name": "fees",
       "x-displayName": "Комиссии"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Тарифы на поставку можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\nДанные о фиксированных коэффициентах [тарифов на поставку](./rates#tag/supplyRates/operation/getV1AcceptanceCoefficients)\n",
+      "description": "<div class=\"description_auth\">\n  Тарифы на поставку можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n",
       "name": "supplyRates",
       "x-displayName": "Тарифы на поставку"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Тарифы на остаток можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\nДанные по текущим и архивным тарифам для:\n  - [коробов](./rates#tag/stockRates/operation/getV1TariffsBox)\n  - [монопаллет](./rates#tag/stockRates/operation/getV1TariffsPallet)\n\nМетоды возвращают коэффициенты тарифов без фиксации на поставку\n",
+      "description": "<div class=\"description_auth\">\n  Тарифы на остаток можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить данные по текущим и архивным тарифам:\n  - для [коробов](./rates#tag/stockRates/operation/getV1TariffsBox)\n  - для [монопаллет](./rates#tag/stockRates/operation/getV1TariffsPallet)\n\nМетоды возвращают коэффициенты тарифов без фиксации на поставку.\n",
       "name": "stockRates",
       "x-displayName": "Тарифы на остаток"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Стоимость возврата продавцу можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о возвратах продавцу можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/item-returns-to-seller-from-wb-warehouse\">справочном центре</a>\n</div>\n\nМетод получения [тарифов на возврат](./rates#tag/returnCostToSeller/operation/getV1TariffsReturn).\n",
+      "description": "<div class=\"description_auth\">\n  Стоимость возврата продавцу можно получить с токеном любой <a href=\"./api-information#tag/authorization/Kategorii-tokenov\">категории</a>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о возвратах продавцу можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/item-returns-to-seller-from-wb-warehouse\">справочном центре</a>\n</div>\n",
       "name": "returnCostToSeller",
       "x-displayName": "Стоимость возврата продавцу"
     }

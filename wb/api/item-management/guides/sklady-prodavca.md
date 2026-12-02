@@ -5,7 +5,7 @@ tag: sellerWarehouses
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: 2973bd8c71bd2518
+content_sha: 70155b14af4fc614
 ---
 
 # Склады продавца
@@ -18,10 +18,10 @@ content_sha: 2973bd8c71bd2518
 
 На складах продавца доступно управление [остатками товаров](./item-management#tag/sellerWarehousesInventory).
 
-Чтобы работать со складами продавца, вы можете:
- 1. Получать [список складов WB](./item-management#tag/sellerWarehouses/operation/getV3Offices), чтобы связывать склады WB и склады продавца при [создании](./item-management#tag/sellerWarehouses/operation/postV3Warehouses) и [редактировании](./item-management#tag/sellerWarehouses/operation/putV3WarehousesWarehouseId) склада.
- 2. Получать [список складов продавца](./item-management#tag/sellerWarehouses/operation/getV3Warehouses).
- 3. [Получать](./item-management#tag/sellerWarehouses/operation/getV3DbwWarehousesWarehouseIdContacts) и [обновлять](./item-management#tag/sellerWarehouses/operation/putV3DbwWarehousesWarehouseIdContacts) список контактов складов модели DBW.
- 4. [Создавать](./item-management#tag/sellerWarehouses/operation/postV3Warehouses) склады модели FBS.
- 5. [Обновлять](./item-management#tag/sellerWarehouses/operation/putV3WarehousesWarehouseId) склады продавца.
- 6. [Удалять](./item-management#tag/sellerWarehouses/operation/deleteV3WarehousesWarehouseId) склады продавца.
+С помощью методов этого подраздела вы можете:
+ - получать [список складов WB](./item-management#tag/sellerWarehouses/operation/getV3Offices), чтобы связывать склады WB и склады продавца при [создании](./item-management#tag/sellerWarehouses/operation/postV3Warehouses) и [редактировании](./item-management#tag/sellerWarehouses/operation/putV3WarehousesWarehouseId) склада
+ - получать [список складов продавца](./item-management#tag/sellerWarehouses/operation/getV3Warehouses)
+ - [получать](./item-management#tag/sellerWarehouses/operation/getV3DbwWarehousesWarehouseIdContacts) и [обновлять](./item-management#tag/sellerWarehouses/operation/putV3DbwWarehousesWarehouseIdContacts) список контактов складов модели DBW
+ - [создавать](./item-management#tag/sellerWarehouses/operation/postV3Warehouses) склады модели FBS
+ - [обновлять](./item-management#tag/sellerWarehouses/operation/putV3WarehousesWarehouseId) склады продавца
+ - [удалять](./item-management#tag/sellerWarehouses/operation/deleteV3WarehousesWarehouseId) склады продавца

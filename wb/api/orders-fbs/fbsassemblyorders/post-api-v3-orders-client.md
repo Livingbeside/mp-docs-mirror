@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 86866b8bc45683d0
+content_sha: 667d91c452d304cb
 ---
 
 # Заказы с информацией по клиенту
@@ -42,14 +42,12 @@ content_sha: 86866b8bc45683d0
 
 **200** — Успешно
 
-- `orders` — array[object]. Информация по клиенту для трансграничных поставок из Турции
-  - `firstName` — string. Имя клиента
-  - `fullName` — string. Фамилия, Имя, Отчество
-  - `lastName` — string. Фамилия клиента
-  - `middleName` — string. Отчество клиента
-  - `orderID` — integer. Номер заказа
-  - `phone` — string. Телефон для связи с клиентом
-  - `phoneCode` — string. Не используется
+- `orders` — array[object] **обязательный**. Информация по клиенту для трансграничных поставок из Турции
+  - `firstName` — string **обязательный**. Имя клиента
+  - `fullName` — string **обязательный**. Фамилия, Имя, Отчество
+  - `lastName` — string **обязательный**. Фамилия клиента
+  - `middleName` — string **обязательный**. Отчество клиента
+  - `orderID` — integer **обязательный**. Номер заказа
 
 **400** — Неправильный запрос
 

@@ -4,22 +4,23 @@ api: wb-reports
 spec_version: reports
 operations: 22
 source: "https://dev.wildberries.ru/docs/openapi/reports"
-content_sha: 6c0718a1af2ff759
+content_sha: 94e3f8745158a5c7
 ---
 
 # Отчёты
 
 Узнать больше об отчётах можно в [справочном центре](https://seller.wildberries.ru/instructions/subcategory/5f2162c5-069b-416d-a4e1-48da2a76e6b0)
 
-С помощью этих методов вы можете получать [основные отчёты](./reports#tag/mainReports) и отчёты о:
- 1. [Остатках на складах](./reports#tag/warehousesInventoryReport)
- 2. [Товарах с обязательной маркировкой](./reports#tag/reportOnItemsWithMandatoryLabeling)
- 3. [Удержаниях](./reports#tag/retentionReports)
- 4. [Операциях при приёмке](./reports#tag/acceptanceExpenses)
- 5. [Платном хранении](./reports#tag/paidStorage)
- 6. [Доле бренда в продажах](./reports#tag/shareOfBrandInSales)
- 7. [Заблокированных карточках](./reports#tag/blockedItems)
- 8. [Возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport)
+С помощью методов этого раздела вы можете получать:
+ - [основные отчёты](./reports#tag/mainReports)
+ - отчёты об [остатках на складах](./reports#tag/warehousesInventoryReport)
+ - отчёты о [товарах с обязательной маркировкой](./reports#tag/reportOnItemsWithMandatoryLabeling)
+ - отчёты об [удержаниях](./reports#tag/retentionReports)
+ - отчёты о [операциях при приёмке](./reports#tag/acceptanceExpenses)
+ - отчёты о [платном хранении](./reports#tag/paidStorage)
+ - отчёты о [доле бренда в продажах](./reports#tag/shareOfBrandInSales)
+ - отчёты о [заблокированных карточках](./reports#tag/blockedItems)
+ - отчёты о [возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport)
 
 Версия спеки: `reports` · методов: **22** · разделов справки: **10**
 

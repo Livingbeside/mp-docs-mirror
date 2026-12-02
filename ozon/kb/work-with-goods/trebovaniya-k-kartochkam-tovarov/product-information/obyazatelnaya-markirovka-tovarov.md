@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/obyazatelnaya-markirovka-tovarov
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/obyazatelnaya-markirovka-tovarov"
-updated: "2026-11-26 09:53:00"
+updated: "2026-12-01 10:53:50"
 doc_id: 716
-fetched_at: "2026-11-27T02:44:48Z"
-content_sha: 03ff81d133ba445a
+fetched_at: "2026-12-02T02:48:41Z"
+content_sha: cdb278f09230773a
 ---
 
 # Обязательная маркировка товаров
@@ -304,7 +304,7 @@ Ozon самостоятельно выводит коды маркировки �
 Если ваш ИНН и GTIN товара найден в системе, то проверка считается успешной.
 
 Результаты проверки отобразятся:
-В отчёте в разделе **[Товары → Обновить штрихкоды](https://seller.ozon.ru/app/products/bulk-upload-barcodes)**. Как посмотреть результаты проверки (ссылка на новый блок в статье ШК);
+В отчёте в разделе **[Товары → Обновить штрихкоды](https://seller.ozon.ru/app/products/bulk-upload-barcodes)**. [Как посмотреть результаты проверки](https://seller-edu.ozon.ru/work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/rabota-so-shtrihkodami#как-добавить-и-проверить-штрихкоды);
 
 В карточке товара — блок **Товар зарегистрирован**;
 

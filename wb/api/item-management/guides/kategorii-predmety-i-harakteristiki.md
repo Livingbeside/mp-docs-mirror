@@ -5,7 +5,7 @@ tag: categoriesSubcategoriesAndCharacteristics
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: 2274e5c561b78b76
+content_sha: e36d3b565224d733
 ---
 
 # Категории, предметы и характеристики
@@ -19,5 +19,5 @@ content_sha: 2274e5c561b78b76
 Для [создания карточек товаров](./item-management#tag/listingItems) необходимо:
  1. Определить [родительскую категорию](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectParentAll), к которой будет относиться товар.
  2. Внутри категории выбрать [предмет](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectAll).
- 3. Подобрать для каждого предмета [характеристики](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectCharcsSubjectId) товара. Характеристики [Цвет](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryColors), [Пол](item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryKinds), [Страна производства](item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryCountries), [Сезон](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectorySeasons), [Ставка НДС](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryVat) и [ТНВЭД-код](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryTnved) можно получить с помощью отдельных методов.
+ 3. Подобрать для каждого предмета [характеристики](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectCharcsSubjectId) товара. Отдельно получите характеристики [Цвет](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryColors), [Пол](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryKinds), [Страна производства](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryCountries), [Сезон](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectorySeasons), [Ставка НДС](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryVat) и [ТНВЭД-код](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2DirectoryTnved).
  4. Выбрать [бренд](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV1Brands) товара.

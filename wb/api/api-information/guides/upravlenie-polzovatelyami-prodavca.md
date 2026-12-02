@@ -5,14 +5,14 @@ tag: sellerUserManagement
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/api-information"
-content_sha: a5215a6124436457
+content_sha: 3dd546283b498c28
 ---
 
 # Управление пользователями продавца
 
 Для доступа к методам используйте [токен](./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token) для категории Пользователи
 
-С помощью этих методов вы можете:
+С помощью методов этого подраздела вы можете:
  - [Создать приглашение для пользователя](./api-information#tag/sellerUserManagement/operation/postV1Invite) с доступом к профилю продавца
  - [Получить список активных или приглашённых пользователей продавца](./api-information#tag/sellerUserManagement/operation/getV1Users)
  - [Изменить права доступа пользователей](./api-information#tag/sellerUserManagement/operation/putV1UsersAccess) к профилю продавца

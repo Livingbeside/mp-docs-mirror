@@ -2,8 +2,8 @@
 title: Получение файла со штрихкодами
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBarcodesReport.md"
-fetched_at: "2026-12-01T02:56:13Z"
-content_sha: 572fe8cc5c965039
+fetched_at: "2026-12-02T02:51:51Z"
+content_sha: e2b1b2303d70a5e2
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBarcodesReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
 
 <!-- source: ru/api/reports/generateBarcodesReport.md -->
 <div class="openapi">
@@ -129,7 +129,7 @@ alternate:
   
   _campaignId_{.json-schema-reset .json-schema-property .json-schema-required}
   {.table-cell}|
-  **Type**: [CampaignId](#entity-CampaignId)
+  **Type**: [AuthorizationCampaignId](#entity-AuthorizationCampaignId)
   
   Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
   
@@ -214,7 +214,7 @@ alternate:
   
   <div class="openapi-entity">
   
-  ### CampaignId {#entity-CampaignId}
+  ### AuthorizationCampaignId {#entity-AuthorizationCampaignId}
   
   Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
   
@@ -1010,6 +1010,7 @@ alternate:
         type: integer
         format: int64
         minimum: 1
+        x-campaign-id: true
       barcodeFormat:
         description: "Формат страницы и размер штрихкодов:\n\n* `F_30_20` — А4, штрихкоды размера 30\_×\_20\_мм.\n* `F_43_25` — А4, штрихкоды размера 43\_×\_25\_мм.\n* `F_58_40` — А4, штрихкоды размера 58\_×\_40\_мм.\n* `F_43_25_SINGLE` — для печати этикеток.\n"
         type: string
@@ -1072,7 +1073,7 @@ alternate:
           `supplyRequestId`, но не оба сразу.
         $ref: '#/$defs/SupplyRequestId'
     $defs:
-      /home/sandbox/.ya/build/build_root/3m1v/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/supply-requests/schemas.yaml#/SupplyRequestId:
+      /home/sandbox/.ya/build/build_root/8zab/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/supply-requests/schemas.yaml#/SupplyRequestId:
         type: integer
         format: int64
         minimum: 1

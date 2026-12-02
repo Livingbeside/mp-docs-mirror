@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/customer-communication"
 deprecated: false
-content_sha: 3d45b27d68f595a0
+content_sha: 3d2b908c9b29862c
 ---
 
 # Отправить сообщение
@@ -43,9 +43,9 @@ content_sha: 3d45b27d68f595a0
 
 - `errors` — array[string]. Ошибки загрузки файлов, если есть
 - `result` — object
-  - `addTime` — integer<Unix Timestamp в миллисекундах>. Дата и время создания чата
-  - `chatID` — string. ID чата
-  - `sign` — string. Подпись чата
+  - `addTime` — integer<Unix Timestamp в миллисекундах> **обязательный**. Дата и время создания чата
+  - `chatID` — string **обязательный**. ID чата
+  - `sign` — string **обязательный**. Подпись чата
 
 **400** — Неправильный запрос
 

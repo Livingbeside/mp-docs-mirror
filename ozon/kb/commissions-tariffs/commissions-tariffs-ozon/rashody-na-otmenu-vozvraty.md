@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty"
-updated: "2026-11-30 16:18:16"
+updated: "2026-12-01 16:46:27"
 doc_id: 696
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: 82df5b046b2c796b
+fetched_at: "2026-12-02T02:48:40Z"
+content_sha: bdb0273a7dddb337
 ---
 
 # Расходы при возвратах, невыкупах, отменах
@@ -16,7 +16,7 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 Как устроен возврат товара от покупателя на разных схемах и сколько это стоит
 
-| **[Вознаграждение за продажу](/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)** | **[Доставка до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)** | **Возвраты, невыкупы, отмены** | **[Другие услуги](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)** |
+| **[Продажа товаров](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)** | **[Доставка до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)** | **Возвраты, невыкупы, отмены** | **[Другие услуги](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)** |
 | --- | --- | --- | --- |
 
 С 1 декабря 2026 года стоимость услуг Ozon определяется по формуле. [Подробнее](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/full-actual-commissions)

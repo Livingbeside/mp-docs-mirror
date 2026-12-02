@@ -5,7 +5,7 @@ tag: labels
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: c8c038187abefa5d
+content_sha: 13d2e1e0bad8aab0
 ---
 
 # Ярлыки
@@ -17,8 +17,8 @@ content_sha: c8c038187abefa5d
  Узнать больше о ярлыках можно в [справочном центре](https://seller.wildberries.ru/instructions/material/A-166?categoryId=3a795fe1-d5cb-4120-be1a-387eed6494e5)
 
 Ярлыки позволяют быстро фильтровать и искать карточки товаров в личном кабинете. В разделе вам доступны методы:
- 1. [Получения списка ярлыков продавца](./item-management#tag/labels/operation/getV2Tags). Эти ярлыки можно использовать в карточках товаров.
- 2. [Добавления новых ярлыков](./item-management#tag/labels/operation/postV2Tag).
- 3. [Изменения существующих ярлыков](./item-management#tag/labels/operation/patchV2TagId).
- 4. [Удаления ярлыков](./item-management#tag/labels/operation/deleteV2TagId).
- 5. [Управления ярлыками в карточке товара](./item-management#tag/labels/operation/postV2TagNomenclatureLink): добавления или удаления ярлыка.
+ - [получения списка ярлыков продавца](./item-management#tag/labels/operation/getV2Tags)
+ - [добавления новых ярлыков](./item-management#tag/labels/operation/postV2Tag)
+ - [изменения существующих ярлыков](./item-management#tag/labels/operation/patchV2TagId)
+ - [удаления ярлыков](./item-management#tag/labels/operation/deleteV2TagId)
+ - [управления ярлыками в карточке товара](./item-management#tag/labels/operation/postV2TagNomenclatureLink): добавления или удаления ярлыка

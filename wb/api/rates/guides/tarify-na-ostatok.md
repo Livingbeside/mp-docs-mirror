@@ -5,15 +5,15 @@ tag: stockRates
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/rates"
-content_sha: 9dfa9669ef15cccf
+content_sha: b9abf6b7827f761f
 ---
 
 # Тарифы на остаток
 
 Тарифы на остаток можно получить с токеном любой [категории](./api-information#tag/authorization/Kategorii-tokenov)
 
-Данные по текущим и архивным тарифам для:
- - [коробов](./rates#tag/stockRates/operation/getV1TariffsBox)
- - [монопаллет](./rates#tag/stockRates/operation/getV1TariffsPallet)
+С помощью методов этого подраздела вы можете получить данные по текущим и архивным тарифам:
+ - для [коробов](./rates#tag/stockRates/operation/getV1TariffsBox)
+ - для [монопаллет](./rates#tag/stockRates/operation/getV1TariffsPallet)
 
-Методы возвращают коэффициенты тарифов без фиксации на поставку
+Методы возвращают коэффициенты тарифов без фиксации на поставку.

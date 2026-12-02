@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: ca6d6b06e226b938
+content_sha: 2ed67413679eab4a
 ---
 
 # Получить все сборочные задания для повторной отгрузки
@@ -36,9 +36,9 @@ content_sha: ca6d6b06e226b938
 
 **200** — Успешно
 
-- `orders` — array[object]. Список сборочных заданий
-  - `supplyID` — ?. ID поставки
-  - `orderID` — ?. ID сборочного задания
+- `orders` — array[object] **обязательный**. Список сборочных заданий
+  - `supplyID` — ? **обязательный**. ID поставки
+  - `orderID` — ? **обязательный**. ID сборочного задания
 
 **400** — Неправильный запрос
 

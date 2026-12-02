@@ -9,7 +9,7 @@ tags:
 spec_version: ordersfbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbw"
 deprecated: false
-content_sha: f6f0c9e6af9a8848
+content_sha: 2caaa8a3a50a5afa
 ---
 
 # Транзитные направления
@@ -33,14 +33,14 @@ content_sha: f6f0c9e6af9a8848
 
 **200** — Успешно
 
-- `transitWarehouseName` — string. Транзитный склад
-- `destinationWarehouseName` — string. Склад назначения
+- `transitWarehouseName` — string **обязательный**. Транзитный склад
+- `destinationWarehouseName` — string **обязательный**. Склад назначения
 - `activeFrom` — string<date-time>. С какого числа доступно транзитное направление
-- `boxTariff` — array[object]. Тариф за транзит коробов. Если `null`, транзит для коробов недоступен
-  - `from` — integer. Объём поставки от, литры
-  - `to` — integer. Объём поставки до, литры
-  - `value` — number. Тариф, ₽ за литр
-- `palletTariff` — integer. Тариф за паллету, ₽
+- `boxTariff` — array[object] **обязательный**. Тариф за транзит коробов. Если `null`, транзит для коробов недоступен
+  - `from` — integer **обязательный**. Объём поставки от, литры
+  - `to` — integer **обязательный**. Объём поставки до, литры
+  - `value` — number **обязательный**. Тариф, ₽ за литр
+- `palletTariff` — integer **обязательный**. Тариф за паллету, ₽
 
 **401** — Не авторизован
 

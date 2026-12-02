@@ -5,7 +5,7 @@ tag: listings
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: f338668e5e0f761a
+content_sha: 89646abac9a002a4
 ---
 
 # Карточки товаров
@@ -16,9 +16,10 @@ content_sha: f338668e5e0f761a
 
  Узнать больше о карточках товаров можно в [справочном центре](https://seller.wildberries.ru/instructions/material/A-165?categoryId=3a795fe1-d5cb-4120-be1a-387eed6494e5)
 
-После [создания карточек товаров](./item-management#tag/listingItems) вы можете:
- 1. Получать [списки с подробной информацией](./item-management#tag/listings/operation/postV2GetCardsList) об уже созданных карточках. Если вы не увидели карточку товара в списке после её создания, [произошла ошибка](./item-management#tag/listings/operation/postV2CardsErrorList).
- 2. [Объединять и разъединять созданные карточки](./item-management#tag/listings/operation/postV2CardsMoveNm).
- 3. [Редактировать данные карточки товара](./item-management#tag/listings/operation/postV2CardsUpdate).
- 4. Работать с корзиной: можно [переносить карточки товаров](./item-management#tag/listings/operation/postV2CardsDeleteTrash) в корзину и [восстанавливать их](./item-management#tag/listings/operation/postV2CardsRecover).
- 5. Получать [списки карточек товаров в корзине](./item-management#tag/listings/operation/postV2GetCardsTrash).
+С помощью методов этого подраздела вы можете:
+ - получать [списки с подробной информацией](./item-management#tag/listings/operation/postV2GetCardsList) об уже созданных карточках
+ - получать карточки, при создании или редактировании которых [произошли ошибки](./item-management#tag/listings/operation/postV2CardsErrorList)
+ - [объединять и разъединять созданные карточки](./item-management#tag/listings/operation/postV2CardsMoveNm)
+ - [редактировать данные карточки товара](./item-management#tag/listings/operation/postV2CardsUpdate)
+ - работать с корзиной: можно [переносить карточки товаров](./item-management#tag/listings/operation/postV2CardsDeleteTrash) в корзину и [восстанавливать их](./item-management#tag/listings/operation/postV2CardsRecover) оттуда
+ - получать [списки карточек товаров в корзине](./item-management#tag/listings/operation/postV2GetCardsTrash)

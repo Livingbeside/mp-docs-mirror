@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 72b78d4bd220247f
+content_sha: f2da7861190f8887
 ---
 
 # Обновить настройки автовозврата продавца
@@ -37,7 +37,7 @@ content_sha: 72b78d4bd220247f
 
 **Тело запроса** (`application/json`):
 
-- `type` — string (allToWarehouse, allToPickupPoint, manual) **обязательный**. Тип автовозврата малогабаритных товаров: - `allToWarehouse` — отправлять все товары на склад WB, кроме товаров тех [предметов](/openapi/orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ - `allToPickupPoint` — отправлять все товары на пункт выдачи заказов - `manual` — использовать ручные настройки
+- `type` — string (allToWarehouse, allToPickupPoint, manual) **обязательный**. Тип автовозврата малогабаритных товаров: - `allToWarehouse` — отправлять все товары на склад WB, кроме товаров тех [предметов](./orders-fbs#tag/autoreturnSettings/operation/getV3FbsSettingsAutoreturnsSubcategoriesRestricted), которые автоматически возвращаются в ПВЗ - `allToPickupPoint` — отправлять все товары на пункт выдачи заказов - `manual` — использовать ручные настройки
 
 ## Ответы
 

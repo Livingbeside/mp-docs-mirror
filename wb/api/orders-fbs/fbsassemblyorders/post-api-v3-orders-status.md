@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: f7ffd0b981d1e460
+content_sha: 8f4a67be77d42989
 ---
 
 # Получить статусы сборочных заданий
@@ -71,12 +71,12 @@ content_sha: f7ffd0b981d1e460
 
 **200** — Успешно
 
-- `orders` — array[object]
-  - `id` — integer<int64>. ID сборочного задания
-  - `isCancellable` — boolean. Доступна ли [отмена](./orders-fbs#tag/fbsAssemblyOrders/operation/patchV3OrdersOrderIdCancel) сборочного задания: - `false` — недоступна - `true` — доступна
-  - `isTransferable` — boolean. Можно ли [перевести сборочное задание](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesSupplyIdOrdersTransfer) из доставки на сборку: - `false` — нет - `true` — да Сборочное задание можно перенести из доставки на сборку, если выполняются все условия: - сборочное задание находится в статусе `complete` — в доставке - поставка, в которую нужно перенести сборочное задание, не [передана в доставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver) - сборочное задание ранее не переносили
-  - `supplierStatus` — string (new, confirm, complete, cancel). Статус сборочного задания, установленный продавцом
-  - `wbStatus` — string (waiting, sorted, sold, canceled, canceled_by_client, declined_by_client, defect, ready_for_pickup, postponed_delivery, accepted_by_carrier, sent_to_carrier, delivering_by_carrier). Статус сборочного задания в системе Wildberries
+- `orders` — array[object] **обязательный**
+  - `id` — integer<int64> **обязательный**. ID сборочного задания
+  - `isCancellable` — boolean **обязательный**. Доступна ли [отмена](./orders-fbs#tag/fbsAssemblyOrders/operation/patchV3OrdersOrderIdCancel) сборочного задания: - `false` — недоступна - `true` — доступна
+  - `isTransferable` — boolean **обязательный**. Можно ли [перевести сборочное задание](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesSupplyIdOrdersTransfer) из доставки на сборку: - `false` — нет - `true` — да Сборочное задание можно перенести из доставки на сборку, если выполняются все условия: - сборочное задание находится в статусе `complete` — в доставке - поставка, в которую нужно перенести сборочное задание, не [передана в доставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver) - сборочное задание ранее не переносили
+  - `supplierStatus` — string (new, confirm, complete, cancel) **обязательный**. Статус сборочного задания, установленный продавцом
+  - `wbStatus` — string (waiting, sorted, sold, canceled, canceled_by_client, declined_by_client, defect, ready_for_pickup, postponed_delivery, accepted_by_carrier, sent_to_carrier, delivering_by_carrier) **обязательный**. Статус сборочного задания в системе Wildberries
 
 **400** — Неправильный запрос
 

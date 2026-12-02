@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 7cf45da73a227440
+content_sha: 30e2fb335f3e2d5a
 ---
 
 # Добавить сборочные задания к поставке{{ /api/marketplace/v3/supplies/{supplyId}/orders }}
@@ -26,7 +26,7 @@ content_sha: 7cf45da73a227440
 
  В пустую поставку можно добавить любые сборочные задания, поступившие на один и тот же склад.
 
- Поставка приобретает признаки первого добавленного в неё сборочного задания из [полей](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId):
+ Поставка приобретает признаки первого добавленного в неё сборочного задания из [полей](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId):
  crossBorderType — трансграничная или внутренняя поставка
 
  cargoType — габаритный тип

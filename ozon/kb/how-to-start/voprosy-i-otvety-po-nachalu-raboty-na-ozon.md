@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-start/voprosy-i-otvety-po-nachalu-raboty-na-ozon
 source: "https://seller-edu.ozon.ru/libra/how-to-start/voprosy-i-otvety-po-nachalu-raboty-na-ozon"
-updated: "2026-02-17 09:39:38"
+updated: "2026-12-01 13:01:01"
 doc_id: 29040
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: 217b180ebbadd029
+fetched_at: "2026-12-02T02:48:40Z"
+content_sha: 3f10a7b68c435dba
 ---
 
 # Вопросы и ответы по началу работы на Ozon
@@ -97,5 +97,3 @@ _Главная / Начало работы на Ozon_
 Отправляя письмо, вы принимаете [политику обработки персональных данных](https://docs.ozon.ru/common/pravila-prodayoi-i-rekvizity/politika-v-otnoshenii-obrabotki-personal-nyh-dannyh/). После проверки отправим ссылку для восстановления на почту, которую вы укажете в письме.
 
 2. Проверьте почту и перейдите по ссылке для восстановления.
-
-3. Чтобы привязать личный кабинет к новой почте и использовать её для входа, напишите в [поддержку](https://seller.ozon.ru/app/messenger?channel=SCRM): **Финансы и Ozon Invest → Финансы → Изменить реквизиты → Личные данные и налогообложение**.

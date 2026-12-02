@@ -5,7 +5,7 @@ tag: recommendations
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: caae9f20ea5aac62
+content_sha: b2ce7f828cb42b24
 ---
 
 # Рекомендации
@@ -14,8 +14,8 @@ content_sha: caae9f20ea5aac62
 
  Узнать больше о рекомендациях можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/material/sellers-recomendation-module-in-card)
 
-С помощью этих методов можно:
- 1. [Получить](./item-management#tag/recommendations/operation/postV1RecommendationsList) список рекомендаций в карточках товаров
- 2. [Установить](./item-management#tag/recommendations/operation/postV1RecommendationsSet) рекомендации для товаров
+С помощью методов этого подраздела можно:
+ 1. [Получить](./item-management#tag/recommendations/operation/postV1RecommendationsList) список рекомендаций в карточках товаров.
+ 2. [Установить](./item-management#tag/recommendations/operation/postV1RecommendationsSet) рекомендации для товаров.
 
  Вы можете использовать эти методы только с тарифом Продвинутый или Премиальный в подписке Джем либо с опцией Блок «Продавец рекомендует» в карточке товара в Конструкторе тарифов

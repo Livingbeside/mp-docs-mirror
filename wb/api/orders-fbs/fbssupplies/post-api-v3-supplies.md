@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 363b65ff1ce982e4
+content_sha: 3a0fad4f3cd18f4d
 ---
 
 # Создать новую поставку
@@ -46,7 +46,7 @@ content_sha: 363b65ff1ce982e4
 
 **201** — Создано
 
-- `id` — string. ID поставки
+- `id` — string **обязательный**. ID поставки
 
 **400** — Неправильный запрос
 

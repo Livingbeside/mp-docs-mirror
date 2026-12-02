@@ -2,9 +2,9 @@
 title: Документация Ozon Seller API — все методы
 api: ozon-seller
 spec_version: 2.1
-operations: 497
+operations: 500
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 5b8421e9b95a50b6
+content_sha: 505dc621ea606b6f
 ---
 
 # Документация Ozon Seller API
@@ -20,7 +20,7 @@ content_sha: 5b8421e9b95a50b6
 
 [](https://seller-edu.ozon.ru/webinars/5940/)
 
-Версия спеки: `2.1` · методов: **497** · разделов справки: **29**
+Версия спеки: `2.1` · методов: **500** · разделов справки: **29**
 
 Источник: https://docs.ozon.ru/api/seller/
 
@@ -268,6 +268,9 @@ content_sha: 5b8421e9b95a50b6
 | `POST` | `/v1/product/info/subscription` | ProductAPI | [Количество подписавшихся на товар пользователей](productapi/post-v1-product-info-subscription.md) |
 | `POST` | `/v1/product/info/warehouse/stocks` | Prices&StocksAPI | [Получить информацию по остаткам на складе FBS и rFBS](prices-stocksapi/post-v1-product-info-warehouse-stocks.md) |
 | `POST` | `/v1/product/info/wrong-volume` | ProductAPI | [Список товаров с некорректными ОВХ](productapi/post-v1-product-info-wrong-volume.md) |
+| `POST` | `/v1/product/marking/gtin/add` | ProductMarking | [Добавить GTIN](productmarking/post-v1-product-marking-gtin-add.md) |
+| `POST` | `/v1/product/marking/gtin/delete` | ProductMarking | [Удалить GTIN](productmarking/post-v1-product-marking-gtin-delete.md) |
+| `POST` | `/v1/product/marking/info/list` | ProductMarking | [Получить информацию о маркировке товаров](productmarking/post-v1-product-marking-info-list.md) |
 | `POST` | `/v1/product/mismatches/list` | BetaMethod | [Получить несоответствия характеристик товаров](betamethod/post-v1-product-mismatches-list.md) |
 | `POST` | `/v1/product/pictures/import` | ProductAPI | [Загрузить или обновить изображения товара](productapi/post-v1-product-pictures-import.md) |
 | `POST` | `/v1/product/placement-zone/info` | CategoryAPI | [Получить зоны размещения товаров по SKU перед поставкой](categoryapi/post-v1-product-placement-zone-info.md) |

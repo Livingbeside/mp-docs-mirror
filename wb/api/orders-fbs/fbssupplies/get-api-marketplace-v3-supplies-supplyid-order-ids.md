@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 609f9e82d3c2c409
+content_sha: b350b28c49fcaad1
 ---
 
 # Получить ID сборочных заданий поставки{{ /api/marketplace/v3/supplies/{supplyId}/order-ids }}
@@ -40,7 +40,7 @@ content_sha: 609f9e82d3c2c409
 
 **200** — Успешно
 
-- `orderIds` — array[integer]. ID сборочных заданий
+- `orderIds` — array[integer] **обязательный**. ID сборочных заданий
 
 **400** — Неправильный запрос
 

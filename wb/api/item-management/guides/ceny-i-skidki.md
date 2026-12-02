@@ -5,7 +5,7 @@ tag: pricesAndDiscounts
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: 9df67d72457597df
+content_sha: ed1b59c1368e4dd1
 ---
 
 # Цены и скидки
@@ -16,7 +16,7 @@ content_sha: 9df67d72457597df
 
  Узнать больше о ценах и скидках можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/subcategory/85fc88fa-a455-4df8-b530-bc67761edf84)
 
-С помощью этих методов можно устанавливать [цены и скидки](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTask), в том числе [цены для размеров одного товара](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTaskSize), [скидки WB Клуба](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTaskClubDiscount) и [оптовые скидки для B2B-продаж](./item-management#tag/pricesAndDiscounts/operation/postV1UploadTaskB2bWholesale).
+С помощью методов этого подраздела можно устанавливать [цены и скидки](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTask), в том числе [цены для размеров одного товара](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTaskSize), [скидки WB Клуба](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTaskClubDiscount) и [оптовые скидки для B2B-продаж](./item-management#tag/pricesAndDiscounts/operation/postV1UploadTaskB2bWholesale).
 
 Когда вы обновляете цены или скидки, данные по каким-то товарам могут не обновиться. Например, если вы передали неправильную цену или скидку. Проверяйте статус загрузки с помощью метода [состояния обработанной загрузки](./item-management#tag/pricesAndDiscounts/operation/getV2HistoryTasks).
 

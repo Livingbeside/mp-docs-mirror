@@ -2,8 +2,8 @@
 title: Отчет по остаткам на складах
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateStocksOnWarehousesReport.md"
-fetched_at: "2026-12-01T02:57:00Z"
-content_sha: 9be332428e173cfb
+fetched_at: "2026-12-02T02:52:33Z"
+content_sha: b12ecac463cbda96
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateStocksOnWarehousesReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22374887
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -259,7 +259,7 @@ alternate:
     ],
     "hasStocks": true,
     "campaignIds": [
-      null
+      1
     ]
   }
   ```
@@ -272,7 +272,7 @@ alternate:
   
   _businessId_{.json-schema-reset .json-schema-property}
   {.table-cell}|
-  **Type**: [BusinessId](#entity-BusinessId)
+  **Type**: [AuthorizationBusinessId](#entity-AuthorizationBusinessId)
   
   **Только для моделей DBS, FBS и Экспресс**
   
@@ -293,7 +293,7 @@ alternate:
   
   _campaignId_{.json-schema-reset .json-schema-property}
   {.table-cell}|
-  **Type**: [CampaignId](#entity-CampaignId)
+  **Type**: [AuthorizationCampaignId](#entity-AuthorizationCampaignId)
   
   {% note warning "Для моделей DBS, FBS и Экспресс параметр скоро станет недоступен" %}
   
@@ -420,7 +420,7 @@ alternate:
   
   <div class="openapi-entity">
   
-  ### CampaignId {#entity-CampaignId}
+  ### AuthorizationCampaignId {#entity-AuthorizationCampaignId}
   
   Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
   
@@ -442,7 +442,7 @@ alternate:
   
   <div class="openapi-entity">
   
-  ### BusinessId {#entity-BusinessId}
+  ### AuthorizationBusinessId {#entity-AuthorizationBusinessId}
   
   Идентификатор кабинета. Чтобы его узнать, воспользуйтесь запросом [GET v2/campaigns](https://yandex.ru/dev/market/partner-api/doc/ru/reference/campaigns/getCampaigns.md).
   
@@ -1124,7 +1124,7 @@ alternate:
       required: false
       schema:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/3m1v/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+          /home/sandbox/.ya/build/build_root/8zab/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
   headers: []
   body: |-
     {
@@ -1139,7 +1139,7 @@ alternate:
       ],
       "hasStocks": true,
       "campaignIds": [
-        null
+        1
       ]
     }
   schema:
@@ -1159,7 +1159,7 @@ alternate:
   
   
           {% endnote %}
-        $ref: '#/$defs/CampaignId'
+        $ref: '#/$defs/AuthorizationCampaignId'
       businessId:
         description: >
           **Только для моделей DBS, FBS и Экспресс**
@@ -1167,7 +1167,7 @@ alternate:
   
           Идентификатор кабинета, по магазинам которого нужно сформировать отчет
           (кроме моделей FBY и LaaS).
-        $ref: '#/$defs/BusinessId'
+        $ref: '#/$defs/AuthorizationBusinessId'
       warehouseIds:
         description: "Фильтр по идентификаторам складов (только модели FBY и LaaS). Чтобы узнать идентификатор, воспользуйтесь запросом [GET\_v2/warehouses](../../reference/warehouses/getFulfillmentWarehouses.md)."
         type: array
@@ -1215,16 +1215,18 @@ alternate:
           format: int64
           minimum: 1
     $defs:
-      /home/sandbox/.ya/build/build_root/3m1v/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CampaignId:
+      /home/sandbox/.ya/build/build_root/8zab/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/AuthorizationCampaignId:
         description: "Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.\n\nЕго можно узнать с помощью запроса [GET\_v2/campaigns](../../reference/campaigns/getCampaigns.md) или найти в кабинете продавца на Маркете. Нажмите на иконку вашего аккаунта → **Настройки** и в меню слева выберите **API и модули**:\n\n* блок **Идентификатор кампании**;\n* вкладка **Лог запросов** → выпадающий список в блоке **Показывать логи**.\n\n⚠️ Не путайте его с:\n- идентификатором магазина, который отображается в личном кабинете продавца;\n- рекламными кампаниями.\n"
         type: integer
         format: int64
         minimum: 1
-      /home/sandbox/.ya/build/build_root/3m1v/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/BusinessId:
+        x-campaign-id: true
+      /home/sandbox/.ya/build/build_root/8zab/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/AuthorizationBusinessId:
         description: "Идентификатор кабинета. {% if audience == \"partner\" %}Чтобы его узнать, воспользуйтесь запросом [GET\_v2/campaigns](../../reference/campaigns/getCampaigns.md).\n\nℹ️ [Что такое кабинет и магазин на Маркете](https://yandex.ru/support/marketplace/account/introduction.html)\n{% endif %}\n"
         type: integer
         format: int64
         minimum: 1
+        x-business-id: true
   bodyType: application/json
   method: post
   security:

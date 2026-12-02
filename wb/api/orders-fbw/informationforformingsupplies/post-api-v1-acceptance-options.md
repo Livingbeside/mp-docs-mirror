@@ -9,7 +9,7 @@ tags:
 spec_version: ordersfbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbw"
 deprecated: false
-content_sha: b774016bcef509d0
+content_sha: bfa9e2afda0a34d3
 ---
 
 # Опции приёмки
@@ -46,18 +46,18 @@ content_sha: b774016bcef509d0
 
 **200** — Успешно
 
-- `result` — array[object]
-  - `barcode` — string. Баркод из карточки товара
+- `result` — array[object] **обязательный**
+  - `barcode` — string **обязательный**. Баркод из карточки товара
   - `error` — object. Данные ошибки. При наличии
-    - `title` — string. ID ошибки
-    - `detail` — string. Описание ошибки
+    - `title` — string **обязательный**. ID ошибки
+    - `detail` — string **обязательный**. Описание ошибки
   - `isError` — boolean. Наличие ошибки: - `true` — ошибка есть - Поля нет — ошибка отсутствует
-  - `warehouses` — array[object]. Список складов. При наличии ошибки будет `null`
-    - `warehouseID` — integer. ID склада. По нему можно получить [информацию о складе](./orders-fbw#tag/informationForFormingSupplies/operation/getV1Warehouses)
-    - `canBox` — boolean. Тип упаковки **Короб**: - `true` — доступен - `false` — недоступен
-    - `canMonopallet` — boolean. Тип упаковки **Монопаллета**: - `true` — доступен - `false` — недоступен
-    - `canSupersafe` — boolean. Тип упаковки **Суперсейф**: - `true` — доступен - `false` — недоступен
-    - `isBoxOnPallet` — boolean. Тип поставки **Поштучная палета**: - `true` — доступен - `false` — недоступен
+  - `warehouses` — array[object] **обязательный**. Список складов. При наличии ошибки будет `null`
+    - `warehouseID` — integer **обязательный**. ID склада. По нему можно получить [информацию о складе](./orders-fbw#tag/informationForFormingSupplies/operation/getV1Warehouses)
+    - `canBox` — boolean **обязательный**. Тип упаковки **Короб**: - `true` — доступен - `false` — недоступен
+    - `canMonopallet` — boolean **обязательный**. Тип упаковки **Монопаллета**: - `true` — доступен - `false` — недоступен
+    - `canSupersafe` — boolean **обязательный**. Тип упаковки **Суперсейф**: - `true` — доступен - `false` — недоступен
+    - `isBoxOnPallet` — boolean **обязательный**. Тип поставки **Поштучная палета**: - `true` — доступен - `false` — недоступен
 - `requestId` — string. ID запроса при наличии ошибок
 
 **400** — Некорректный запрос

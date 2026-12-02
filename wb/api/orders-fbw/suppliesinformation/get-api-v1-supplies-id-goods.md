@@ -9,7 +9,7 @@ tags:
 spec_version: ordersfbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbw"
 deprecated: false
-content_sha: 380f8028fb636344
+content_sha: 414f85477b172502
 ---
 
 # Товары поставки{{ /api/v1/supplies/{ID}/goods }}
@@ -42,18 +42,18 @@ content_sha: 380f8028fb636344
 
 **200** — Успешно
 
-- `barcode` — string. Баркод товара
-- `vendorCode` — string. Артикул продавца
-- `nmID` — integer. Артикул WB
-- `needKiz` — boolean. Нужен ли [код маркировки Честного знака](https://честныйзнак.рф/) для этого товара: - `false` — не нужен - `true` — нужен
+- `barcode` — string **обязательный**. Баркод товара
+- `vendorCode` — string **обязательный**. Артикул продавца
+- `nmID` — integer **обязательный**. Артикул WB
+- `needKiz` — boolean **обязательный**. Нужен ли [код маркировки Честного знака](https://честныйзнак.рф/) для этого товара: - `false` — не нужен - `true` — нужен
 - `tnved` — string. Код ТНВЭД. Если `"needKiz":true`, а `"tnved":null`, нужно заполнить характеристику товара **ТН ВЭД** в [личном кабинете](https://seller.wildberries.ru/new-goods) или по [API](./item-management#tag/listings/operation/postV2CardsUpdate)
-- `techSize` — string. Размер товара, указанный продавцом
+- `techSize` — string **обязательный**. Размер товара, указанный продавцом
 - `color` — string. Цвет товара
 - `supplierBoxAmount` — integer. Указано в упаковке, шт
-- `quantity` — integer. Указано в поставке/заказе, шт
-- `readyForSaleQuantity` — integer. Поступило в продажу, шт
-- `acceptedQuantity` — integer. Принято, шт
-- `unloadingQuantity` — integer. Количество товара на раскладке, шт
+- `quantity` — integer **обязательный**. Указано в поставке/заказе, шт
+- `readyForSaleQuantity` — integer **обязательный**. Поступило в продажу, шт
+- `acceptedQuantity` — integer **обязательный**. Принято, шт
+- `unloadingQuantity` — integer **обязательный**. Количество товара на раскладке, шт
 - `correctedQuantity` — integer. Количество товара по Акту корректировки, которое не входит в `acceptedQuantity`. Возвращается, если по товару есть расхождения, зафиксированные при приёмке
 
 **400** — Неправильный запрос

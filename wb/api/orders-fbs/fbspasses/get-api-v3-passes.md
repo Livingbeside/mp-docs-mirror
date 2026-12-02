@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 5f376a17eae6aed2
+content_sha: 62aeecd35506a24d
 ---
 
 # Получить список пропусков
@@ -34,15 +34,15 @@ content_sha: 5f376a17eae6aed2
 
 **200** — Успешно
 
-- `firstName` — string. Имя водителя
-- `dateEnd` — string. Дата окончания действия пропуска
-- `lastName` — string. Фамилия водителя
-- `carModel` — string. Марка машины
-- `carNumber` — string. Номер машины
-- `officeName` — string. Название склада
-- `officeAddress` — string. Адрес склада
-- `officeId` — integer<int64>. ID склада
-- `id` — integer<int64>. ID пропуска
+- `firstName` — string **обязательный**. Имя водителя
+- `dateEnd` — string **обязательный**. Дата окончания действия пропуска
+- `lastName` — string **обязательный**. Фамилия водителя
+- `carModel` — string **обязательный**. Марка машины
+- `carNumber` — string **обязательный**. Номер машины
+- `officeName` — string **обязательный**. Название склада
+- `officeAddress` — string **обязательный**. Адрес склада
+- `officeId` — integer<int64> **обязательный**. ID склада
+- `id` — integer<int64> **обязательный**. ID пропуска
 
 **401** — Не авторизован
 

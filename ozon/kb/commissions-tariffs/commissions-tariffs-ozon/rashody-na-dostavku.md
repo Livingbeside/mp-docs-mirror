@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku"
-updated: "2026-11-30 16:10:15"
+updated: "2026-12-01 16:45:54"
 doc_id: 8947
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: 28e9846cc96d0718
+fetched_at: "2026-12-02T02:48:40Z"
+content_sha: b4b278d86a3627d2
 ---
 
 # Расходы на доставку до покупателя
@@ -16,7 +16,7 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 Сколько стоит доставить товар по каждой схеме работы (в т.ч. Ozon Fresh) и из чего складывается итоговая стоимость доставки
 
-| **[Вознаграждение за продажу](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)** | **Доставка до покупателя** | **[Возвраты, невыкупы, отмены](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)** | **[Другие услуги](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)** |
+| **[Продажа товаров](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)** | **Доставка до покупателя** | **[Возвраты, невыкупы, отмены](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)** | **[Другие услуги](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)** |
 | --- | --- | --- | --- |
 
 Используйте [калькуляторы](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/online-calculyator), чтобы быстро рассчитать затраты и прибыль с продажи товаров на Ozon.

@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: ae03e91e456ee79f
+content_sha: 12a6fe727e33b55d
 ---
 
 # Список минус-фраз кампаний
@@ -44,8 +44,8 @@ content_sha: ae03e91e456ee79f
 **200** — Успешно
 
 - `items` — array[object]
-  - `advert_id` — integer. ID кампании
-  - `nm_id` — integer. Артикул WB
+  - `advert_id` — integer **обязательный**. ID кампании
+  - `nm_id` — integer **обязательный**. Артикул WB
   - `norm_queries` — array[string]. Список минус-фраз
 
 **400** — Неправильный запрос

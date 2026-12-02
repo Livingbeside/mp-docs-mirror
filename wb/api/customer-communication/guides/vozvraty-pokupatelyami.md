@@ -5,7 +5,7 @@ tag: buyersReturns
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/customer-communication"
-content_sha: 968ae33e7328cd95
+content_sha: 22611ea7415228f7
 ---
 
 # Возвраты покупателями
@@ -14,6 +14,6 @@ content_sha: 968ae33e7328cd95
 
  Узнать больше о возвратах покупателями можно в [справочном центре](https://seller.wildberries.ru/instructions/material/A-102?categoryId=8499952e-79d5-4be4-9c75-4aa29e0eb146&goBackOption=prevRoute)
 
-С помощью этих методов вы можете:
- 1. Отслеживать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims)
- 2. [Отвечать на заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim)
+С помощью методов этого подраздела вы можете:
+ - отслеживать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims)
+ - [отвечать на заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim)

@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 35e1c72c69d42da7
+content_sha: e02e936b4c163972
 ---
 
 # Добавить грузоместа к поставке{{ /api/v3/supplies/{supplyId}/trbx }}
@@ -50,7 +50,7 @@ content_sha: 35e1c72c69d42da7
 
 **201** — Создано
 
-- `trbxIds` — array[string]. Список ID грузомест, которые были созданы
+- `trbxIds` — array[string] **обязательный**. Список ID грузомест, которые были созданы
 
 **400** — Неправильный запрос
 

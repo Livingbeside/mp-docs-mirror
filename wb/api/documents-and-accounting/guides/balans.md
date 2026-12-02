@@ -5,7 +5,7 @@ tag: balance
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/documents-and-accounting"
-content_sha: b312f2567657bf22
+content_sha: 6c861ae9def9750c
 ---
 
 # Баланс
@@ -13,5 +13,3 @@ content_sha: b312f2567657bf22
 Для доступа к методам используйте [токен](./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token) для категории Финансы
 
  Узнать больше о балансе продавца можно в [справочном центре](https://seller.wildberries.ru/help-center/article/A-225)
-
-Чтобы получить [текущий баланс](https://seller.wildberries.ru), воспользуйтесь [методом загрузки](./documents-and-accounting#tag/balance/operation/getV1AccountBalance).

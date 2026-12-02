@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi"
-updated: "2026-11-30 16:27:34"
+updated: "2026-12-01 16:47:55"
 doc_id: 694
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: d5d0b9df749c0071
+fetched_at: "2026-12-02T02:48:40Z"
+content_sha: 938fa107d81a8f6e
 ---
 
 # Расходы на другие услуги и штрафы
@@ -16,7 +16,7 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 Сколько стоит размещение на складах Ozon, кросс-докинг, эквайринг, утилизация товаров, Premium-программа, штрафы и др.
 
-| **[Вознаграждение за продажу](/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)** | **[Доставка до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)** | **[Возвраты, невыкупы, отмены](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)** | **Другие услуги и штрафы** |
+| **[Продажа товаров](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)** | **[Доставка до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)** | **[Возвраты, невыкупы, отмены](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)** | **Другие услуги и штрафы** |
 | --- | --- | --- | --- |
 
 Указываем предельную стоимость услуг Ozon и включаем в неё применимый НДС.

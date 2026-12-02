@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi"
-updated: "2026-11-30 15:47:47"
+updated: "2026-12-01 16:40:03"
 doc_id: 692
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: 940762bd53b192b5
+fetched_at: "2026-12-02T02:48:40Z"
+content_sha: ee1f683d7e8bec16
 ---
 
 # Продажа товаров
@@ -16,7 +16,7 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 Сколько нужно платить за продажу товаров и как рассчитывается вознаграждение во время скидок
 
-| **Вознаграждение за продажу** | **[Доставка до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)** | **[Возвраты, невыкупы, отмены](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)** | **[Другие услуги](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)** |
+| **Продажа товаров** | **[Доставка до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)** | **[Возвраты, невыкупы, отмены](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)** | **[Другие услуги](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)** |
 | --- | --- | --- | --- |
 
 Стоимость услуг Ozon включает применимый НДС. Плата за услуги сторонних подрядчиков может не облагаться НДС и зависит от системы налогообложения партнёра.
@@ -85,7 +85,7 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 ### Специальные условия для продавцов, торгующих Fashion-товарами
 
-Предельная процентная ставка (ПП) за продажу Fashion-товаров по всем схемам составит 27% до 31 марта 2027 года включительно. [Скачать список товаров, относящихся к Fashion](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/commissions-tariffs/commissions/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%B8-%D1%82%D0%B8%D0%BF%D1%8B-Fashion_1789628774.xlsx)
+Предельная процентная ставка (ПП) за продажу Fashion-товаров по всем схемам составит 27% до 31 января 2028 года включительно. [Скачать список товаров, относящихся к Fashion](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/commissions-tariffs/commissions/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%B8-%D1%82%D0%B8%D0%BF%D1%8B-Fashion_1789628774.xlsx)
 
 Условия действуют для продавцов, которые:
 
@@ -99,7 +99,7 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 Считаем, что товар относится к Fashion, если на 22 октября 2026 года его категория и тип совпадали с теми, что указаны таблице. Вознаграждение 27% применяется с даты подключения к программе. До этой даты действуют стандартные ставки, вознаграждение за предыдущие продажи не пересчитываем.
 
-До 1 декабря 2026 года действует скидка 3% на тарифы для [FBO ПВЗ](https://seller-edu.ozon.ru/pvz/sozdanie-zayavki-na-postavku-v-pvz).
+До 31 января 2027 года действует скидка 3% на тарифы для [FBO ПВЗ](https://seller-edu.ozon.ru/pvz/sozdanie-zayavki-na-postavku-v-pvz).
 
 # Как рассчитываются услуги Ozon
 

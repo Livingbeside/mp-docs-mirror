@@ -5,7 +5,7 @@ tag: stocksReport
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
-content_sha: 58620033a36bca1a
+content_sha: dd6a7afc31f81560
 ---
 
 # История остатков
@@ -16,13 +16,13 @@ content_sha: 58620033a36bca1a
 
  Узнать больше об аналитике остатков можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/material/stock-history-report)
 
-Это информация из детализированной таблицы товаров и виджета детализации по регионам.
+Отчёт об [истории остатков](https://seller.wildberries.ru/remains-analytics/history-remains) состоит из данных детализированной таблицы товаров и данных виджета детализации по регионам.
 
-Остатки в ответах данных методов — на текущий день.
+С помощью методов этого подраздела вы можете получить [отчёт о статистике остатков](https://seller.wildberries.ru/content-analytics/history-remains):
+ - текущие остатки на складах [WB](./analytics#tag/stocksReport/operation/postV1StocksReportWbWarehouses) и [продавца](./analytics#tag/stocksReport/operation/postV1StocksReportSellerWarehouses) по размерам
+ - данные по таблице товаров с агрегацией по [группам](./analytics#tag/stocksReport/operation/postV2StocksReportProductsGroups), [товарам](./analytics#tag/stocksReport/operation/postV2StocksReportProductsProducts), [размерам](./analytics#tag/stocksReport/operation/postV2StocksReportProductsSizes)
+ - данные виджета **География заказов** с детализацией по [складам](./analytics#tag/stocksReport/operation/postV2StocksReportOffices)
+
+Остатки в ответах методов этого подраздела возвращаются на текущий день.
 
  Чтобы получать остатки по дням за период до 3 месяцев от текущей даты, используйте методы Аналитика продавца CSV — тип отчёта STOCK_HISTORY_DAILY_CSV
-
-Методы получения [отчёта по статистике остатков](https://seller.wildberries.ru/content-analytics/history-remains):
- 1. Текущих [остатков на складах WB](./analytics#tag/stocksReport/operation/postV1StocksReportWbWarehouses) по размерам
- 2. Данных по таблице товаров с агрегацией по [группам](./analytics#tag/stocksReport/operation/postV2StocksReportProductsGroups), [товарам](./analytics#tag/stocksReport/operation/postV2StocksReportProductsProducts), [размерам](./analytics#tag/stocksReport/operation/postV2StocksReportProductsSizes)
- 3. Данных виджета **Статистика по регионам отгрузки** с детализацией по [складам](./analytics#tag/stocksReport/operation/postV2StocksReportOffices)

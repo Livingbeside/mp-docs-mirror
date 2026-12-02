@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: 482ccf082f16513e
+content_sha: 074a16fa375d91f1
 ---
 
 # Списки активных и неактивных поисковых кластеров
@@ -42,12 +42,12 @@ content_sha: 482ccf082f16513e
 **200** — Успешно
 
 - `items` — array[object] **обязательный**
-  - `advertId` — integer<int64>. ID кампании
-  - `nmId` — integer<int64>. Артикул WB
-  - `normQueries` — object. Поисковые кластеры
-    - `active` — array[string]. Активные поисковые кластеры
-    - `excluded` — array[string]. Неактивные поисковые кластеры
-    - `archived` — array[string]. Архивные поисковые кластеры
+  - `advertId` — integer<int64> **обязательный**. ID кампании
+  - `nmId` — integer<int64> **обязательный**. Артикул WB
+  - `normQueries` — object **обязательный**. Поисковые кластеры
+    - `active` — array[string] **обязательный**. Активные поисковые кластеры
+    - `excluded` — array[string] **обязательный**. Неактивные поисковые кластеры
+    - `archived` — array[string] **обязательный**. Архивные поисковые кластеры
 
 **400** — Неправильный запрос
 

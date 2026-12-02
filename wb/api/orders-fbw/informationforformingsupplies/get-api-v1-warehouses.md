@@ -9,7 +9,7 @@ tags:
 spec_version: ordersfbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbw"
 deprecated: false
-content_sha: c61b4aeb029363dc
+content_sha: d4e394ffb274733d
 ---
 
 # Список складов
@@ -33,12 +33,12 @@ content_sha: c61b4aeb029363dc
 
 **200** — Успешно
 
-- `ID` — integer. ID склада
-- `name` — string. Название склада
+- `ID` — integer **обязательный**. ID склада
+- `name` — string **обязательный**. Название склада
 - `address` — string. Адрес склада
 - `workTime` — string. Режим работы склада
-- `isActive` — boolean. Доступен ли в качестве склада назначения: - `true` — да - `false` — нет
-- `isTransitActive` — boolean. Доступен ли в качестве транзитного склада: - `true` — да - `false` — нет
+- `isActive` — boolean **обязательный**. Доступен ли в качестве склада назначения: - `true` — да - `false` — нет
+- `isTransitActive` — boolean **обязательный**. Доступен ли в качестве транзитного склада: - `true` — да - `false` — нет
 
 **401** — Не авторизован
 

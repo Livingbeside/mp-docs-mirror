@@ -5,7 +5,7 @@ tag: mediaFiles
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/item-management"
-content_sha: c7a3d1c78f8449fd
+content_sha: b3d20bc3ac66111c
 ---
 
 # Медиафайлы
@@ -16,4 +16,4 @@ content_sha: c7a3d1c78f8449fd
 
 Управлять медиафайлами в карточке товара можно двумя способами:
  1. Через прямую [загрузку одного медиафайла](./item-management#tag/mediaFiles/operation/postV3MediaFile) в карточку товара.
- 2. Через [перечисление ссылок на медиафайлы](./item-management#tag/mediaFiles/operation/postV3MediaSave). В этом случае новые медиафайлы заменяют медиафайлы, уже добавленные в карточку товара.
+ 1. Через [перечисление ссылок на медиафайлы](./item-management#tag/mediaFiles/operation/postV3MediaSave). В этом случае новые медиафайлы заменяют медиафайлы, уже добавленные в карточку товара.

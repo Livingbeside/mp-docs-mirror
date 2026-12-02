@@ -5,7 +5,7 @@ tag: Process
 group: Общее описание
 kind: guide
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 11878baa9ff5a5c8
+content_sha: 1c9bc62d1ad61810
 ---
 
 # Порядок работы с методами
@@ -375,6 +375,8 @@ Ozon, товар не будет создан или обновлён.
 
 ### Создать заявку на поставку
 
+[](https://cdn.ozone.ru/s3/ozon-disk-api/techdoc/seller-api/create-fbo-supply_1795434136.png)
+
 1. [/v1/cluster/list](#operation/SupplyDraftAPI_DraftClusterList) или [/v2/cluster/list](#operation/DraftClusterList) — получите информацию по кластерам и их складам.
 2. Создайте черновик заявки на поставку:
  - [/v1/draft/direct/create](#operation/DraftDirectCreate) — прямую;
@@ -408,6 +410,8 @@ Ozon, товар не будет создан или обновлён.
 
 ### Управляйте грузоместами в заявке на поставку
 
+[](https://cdn.ozone.ru/s3/ozon-disk-api/techdoc/seller-api/create-cargo_1795434135.png)
+
 1. [/v1/cargoes/create](#operation/CargoesAPI_CargoesCreate) — передайте количество грузомест и установите в каждое грузоместо товарный состав.
 2. [/v2/cargoes/get](#operation/CargoesGetV2) — получите информацию о грузоместах.
 3. [/v2/cargoes/create/info](#operation/CargoesCreateInfoV2) — получите информацию по установке грузомест и товарного состава.
@@ -416,6 +420,8 @@ Ozon, товар не будет создан или обновлён.
 6. [/v1/cargoes/rules/get](#operation/CargoesAPI_CargoesRulesGet) — получите чек-лист с правилами по установке грузомест.
 
 ### Распределите товары по транспортным грузоместам FBO
+
+[](https://cdn.ozone.ru/s3/ozon-disk-api/techdoc/seller-api/create-transport-cargo_1795434136.png)
 
 1. [/v1/cargoes/transport/activate](#operation/CargoesTransportActivate) — включите транспортные грузоместа в поставке.
 2. [/v1/cargoes/transport/activate/status](#operation/CargoesTransportActivateStatus) — получите статус включения транспортных грузомест.

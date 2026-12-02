@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 99071eb4d01a82f2
+content_sha: dbbba3a9a4ccc998
 ---
 
 # Получить стикеры грузомест поставки{{ /api/v3/supplies/{supplyId}/trbx/stickers }}
@@ -53,9 +53,9 @@ content_sha: 99071eb4d01a82f2
 
 **200** — Успешно
 
-- `stickers` — array[object]
-  - `barcode` — string. Закодированное значение стикера
-  - `file` — string. Полное представление стикера в заданном формате
+- `stickers` — array[object] **обязательный**
+  - `barcode` — string **обязательный**. Закодированное значение стикера
+  - `file` — string **обязательный**. Полное представление стикера в заданном формате
 
 **400** — Неправильный запрос
 
