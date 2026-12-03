@@ -2,8 +2,8 @@
 title: Просмотр цен на указанные товары во всех магазинах
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/getDefaultPrices.md"
-fetched_at: "2026-12-02T02:52:03Z"
-content_sha: b23e577120d63588
+fetched_at: "2026-12-03T03:14:23Z"
+content_sha: 03d1e40064e3db8a
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/getDefaultPrices.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 <!-- source: ru/api/prices/getDefaultPrices.md -->
 <div class="openapi">
@@ -502,7 +502,7 @@ alternate:
   
   Признак того, что товар не попадает в акцию «Бестселлеры Маркета». Подробнее об акции читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/marketing/promos/market/bestsellers).
   
-  Если значение `true`, в методе [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md) параметр `minimumForBestseller` игнорируется.
+  Если значение `true`, в ответе этого метода поле `minimumForBestseller` отсутствует, даже если вы передали минимальную цену для товара.
   
   {.table-cell}
   ||
@@ -514,7 +514,7 @@ alternate:
   
   Минимальная цена товара для попадания в акцию «Бестселлеры Маркета». Подробнее об этом способе участия читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/marketing/promos/market/bestsellers#minimum).
   
-  Передается в методе [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md).
+  Чтобы установить минимум, передайте `price.minimumForBestseller` вместе с общей ценой товара методом [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md).
   
   
   _Min value:_{.json-schema-reset .json-schema-assertion} `0`

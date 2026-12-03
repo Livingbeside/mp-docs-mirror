@@ -3,13 +3,13 @@ title: Сезон
 api: wb-work-with-products
 method: GET
 path: /content/v2/directory/seasons
-operation_id: get-content-v2-directory-seasons
+operation_id: getV2DirectorySeasons
 tags:
   - categoriesSubcategoriesAndCharacteristics
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: c88fabb1366f3aa7
+content_sha: aadcaca320172bf2
 ---
 
 # Сезон
@@ -18,9 +18,9 @@ content_sha: c88fabb1366f3aa7
 
 Описание метода
 
-Метод возвращает возможные значения [характеристики](./work-with-products#tag/categoriesSubcategoriesAndCharacteristics/paths/~1content~1v2~1object~1charcs~1%7BsubjectId%7D/get) предмета `Сезон`.
+Метод возвращает возможные значения [характеристики](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectCharcsSubjectId) предмета `Сезон`.
 
-Лимит запросов на один аккаунт продавца для методов Характеристик:
+Лимит запросов на один профиль продавца для методов Характеристик:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ content_sha: c88fabb1366f3aa7
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -68,7 +68,7 @@ content_sha: c88fabb1366f3aa7
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

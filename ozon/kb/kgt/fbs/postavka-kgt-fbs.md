@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /kgt/fbs/postavka-kgt-fbs
 source: "https://seller-edu.ozon.ru/libra/kgt/fbs/postavka-kgt-fbs"
-updated: "2026-08-12 08:25:13"
+updated: "2026-12-02 10:05:39"
 doc_id: 868
-fetched_at: "2026-08-28T12:11:15Z"
-content_sha: 12d9113662dc60e0
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: 2abeac3997f0e223
 ---
 
 # Продажа КГТ по FBS
@@ -16,7 +16,7 @@ _Главная / Продажа крупногабаритного товара
 
 Как упаковать КГТ, подготовить документы и отгрузить по схеме FBS
 
-Для всех заказов показываем рекомендованный слот отгрузки, который влияет на тариф за продажу — делаем скидку за быстрые отгрузки и начисляем дополнительную плату за просроченные. [Подробнее о расчёте тарифа](/fbs/ozon-logistika/new-shipping-rules-fbs)
+Для всех заказов показываем время отгрузки без просрочки. Оно зависит от настроек метода доставки. Если время на отгрузку больше 6 часов, начисляем [сбор за увеличенное время на отгрузку](https://seller-edu.ozon.ru/libra/commissions-tariffs/legal-information/full-actual-commissions#2-19-%D1%81%D0%B1%D0%BE%D1%80-%D0%B7%D0%B0-%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D1%83-%D0%BD%D0%B0-fbs) — даже если отгрузите заказ вовремя. За отгрузку позже времени без просрочки можем начислить штраф за превышение индекса ошибок. [Подробнее о времени на отгрузку](https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/otgruzka-otpravlenii-na-fbs)
 
 # Как работает схема FBS для КГТ
 

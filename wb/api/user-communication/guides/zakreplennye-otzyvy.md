@@ -5,7 +5,7 @@ tag: pinnedFeedbacks
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
-content_sha: 38404034e3396e24
+content_sha: 1cfe600a3ef96509
 ---
 
 # Закреплённые отзывы
@@ -14,9 +14,9 @@ content_sha: 38404034e3396e24
 
  Узнать больше о закреплённых отзывах можно в [справочном центре](https://seller.wildberries.ru/instructions/ru/ru/material/pinned-reviews?categoryId=3c971375-9939-45e8-ab82-376019be8942&goBackOption=prevRoute)
 
-С помощью этих методов вы можете:
- 1. [Получить список закреплённых и откреплённых отзывов](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1Pins)
- 2. [Закрепить отзывы](./user-communication#tag/pinnedFeedbacks/operation/postFeedbacksV1Pins). Метод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**
- 3. [Открепить отзывы](./user-communication#tag/pinnedFeedbacks/operation/deleteFeedbacksV1Pins)
- 4. [Получить количество закреплённых и откреплённых отзывов](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1PinsCount)
- 5. [Получить лимиты закреплённых отзывов по подписке и тарифной опции](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1PinsLimits)
+С помощью методов этого подраздела вы можете:
+ - [получить список закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1Pins)
+ - [закрепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/postV1Pins). Метод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**
+ - [открепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/deleteV1Pins)
+ - [получить количество закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsCount)
+ - [получить лимиты закреплённых отзывов по подписке и тарифной опции](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsLimits)

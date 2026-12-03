@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/samopriemka
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/samopriemka"
-updated: "2026-11-30 09:49:17"
+updated: "2026-12-02 11:20:14"
 doc_id: 1780
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: 6685bab6d63c967d
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: 879a943039df3907
 ---
 
 # Самоприёмка отправлений
@@ -43,6 +43,8 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Молжаниново (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#молжаниново-мск-молжаниново-3-хаб)
 
 [Пушкино (СЦ)](/fbs/punkty-priema/moskva#пушкино-мо-пушкино-фбс)
+
+[Пушкино-Ярославское (МО_ПУШКИНО_ДО)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#пушкино-ярославское-мо-пушкино-до)
 
 [Раменское (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#раменское-мо-раменскии-до)
 

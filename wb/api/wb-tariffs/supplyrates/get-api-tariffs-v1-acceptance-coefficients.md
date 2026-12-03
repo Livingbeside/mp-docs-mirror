@@ -9,7 +9,7 @@ tags:
 spec_version: rates
 source: "https://dev.wildberries.ru/docs/openapi/wb-tariffs"
 deprecated: false
-content_sha: 8b326948dab2bfe8
+content_sha: 3b9e97aa112996fb
 ---
 
 # Тарифы на поставку
@@ -18,9 +18,9 @@ content_sha: 8b326948dab2bfe8
 
 Описание метода
 
-Метод [временно отключён](https://dev.wildberries.ru/release-notes?id=570)
+Метод [временно отключён](/release-notes?id=570)
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |

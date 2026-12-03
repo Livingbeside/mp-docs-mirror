@@ -3,13 +3,13 @@ title: Изменение ярлыка{{ /content/v2/tag/{id} }}
 api: wb-work-with-products
 method: PATCH
 path: /content/v2/tag/{id}
-operation_id: patch-content-v2-tag-id
+operation_id: patchV2TagId
 tags:
   - labels
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 8e3a07136c679bbe
+content_sha: 4ffffd3374034de3
 ---
 
 # Изменение ярлыка{{ /content/v2/tag/{id} }}
@@ -20,9 +20,9 @@ content_sha: 8e3a07136c679bbe
 
 Метод заменяет данные ярлыка: имя и цвет.
 
-Новые данные можно получить в общем [списке](./work-with-products#tag/labels/paths/~1content~1v2~1tags/get).
+Новые данные можно получить в общем [списке](./item-management#tag/labels/operation/getV2Tags).
 
-Лимит запросов на один аккаунт продавца для всех методов Ярлыков:
+Лимит запросов на один профиль продавца для всех методов Ярлыков:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -52,14 +52,14 @@ content_sha: 8e3a07136c679bbe
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **400** — Неправильный запрос
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -82,7 +82,7 @@ content_sha: 8e3a07136c679bbe
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

@@ -3,13 +3,13 @@ title: Управление ярлыками в карточке товара
 api: wb-work-with-products
 method: POST
 path: /content/v2/tag/nomenclature/link
-operation_id: post-content-v2-tag-nomenclature-link
+operation_id: postV2TagNomenclatureLink
 tags:
   - labels
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: f40f7e47fbbcab57
+content_sha: 4babd12d37d1cbb2
 ---
 
 # Управление ярлыками в карточке товара
@@ -20,9 +20,9 @@ content_sha: f40f7e47fbbcab57
 
 Метод добавляет или снимает ярлык с карточки товара. К карточке можно добавить максимум 15 ярлыков.
 
-При удалении ярлыка из карточки товара он не удаляется из [списка ярлыков](./work-with-products#tag/labels/paths/~1content~1v2~1tags/get) продавца.
+При удалении ярлыка из карточки товара он не удаляется из [списка ярлыков](./item-management#tag/labels/operation/getV2Tags) продавца.
 
-Лимит запросов на один аккаунт продавца для всех методов Ярлыков:
+Лимит запросов на один профиль продавца для всех методов Ярлыков:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -46,14 +46,14 @@ content_sha: f40f7e47fbbcab57
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **400** — Неправильный запрос
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -76,7 +76,7 @@ content_sha: f40f7e47fbbcab57
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

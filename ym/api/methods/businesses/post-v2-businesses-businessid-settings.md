@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: daaa4f3ecbc5930f
+content_sha: 232f5f350e840c30
 ---
 
 # Настройки кабинета
@@ -44,7 +44,7 @@ content_sha: daaa4f3ecbc5930f
     - `name` — string. Название бизнеса.
   - `settings` — object. Настройки на уровне кабинета.
     - `warehouseModel` — string (CAMPAIGN, WAREHOUSE). * `CAMPAIGN` - интерфейс складов на уровне магазинов. * `WAREHOUSE` - интерфейс единых складов на уровне кабинета.
-    - `onlyDefaultPrice` — boolean. Управление ценами на товары: * `false` — можно установить цену, которая действует: * во всех магазинах кабинета — [POST v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md); * в конкретном магазине — [POST v2/campaigns/{campaignId}/offer-prices/updates](../../reference/prices/updatePrices.md). * `true` — можно установить только цену, которая действует во всех магазинах кабинета, — [POST v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md).
+    - `onlyDefaultPrice` — boolean. Определяет, какие цены можно установить методом [POST v3/businesses/{businessId}/offer-prices/update](../../reference/prices/updateOfferPrices.md). * `true` — только общую цену для всех магазинов. Передайте товар без `campaignId` в элементе `offers` * `false` — общую цену или цену отдельного магазина. Для общей цены опустите `campaignId`, для цены магазина укажите его `campaignId` в элементе `offers`
     - `currency` — string (RUR, USD, EUR, UAH, AUD, GBP, BYR, BYN, DKK, ISK, KZT, CAD…). Валюта [в кабинете продавца на Маркете](https://partner.market.yandex.ru/).
   - `subscriptionLevel` — string (NONE, LIGHT, MEDIUM). Уровень подписки кабинета. Подробнее о подписке для продавцов читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/marketing/subscription).
   - `traits` — array[string (MARKET_YANDEX_GO)]. Свойства кабинета.

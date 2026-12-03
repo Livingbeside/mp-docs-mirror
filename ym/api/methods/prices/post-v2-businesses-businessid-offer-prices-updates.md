@@ -13,13 +13,15 @@ tags:
   - laas
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
-deprecated: false
-content_sha: 78898785563c5ba5
+deprecated: true
+content_sha: 47a94fbc75935bbd
 ---
 
 # Установка цен на товары для всех магазинов
 
 `POST /v2/businesses/{businessId}/offer-prices/updates`
+
+> ⚠️ Метод помечен как **deprecated**.
 
 {% include notitle [access](../../_auto/method_scopes/updateBusinessPrices.md) %}
 

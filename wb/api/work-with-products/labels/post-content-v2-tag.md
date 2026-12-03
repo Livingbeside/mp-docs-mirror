@@ -3,13 +3,13 @@ title: Создание ярлыка
 api: wb-work-with-products
 method: POST
 path: /content/v2/tag
-operation_id: post-content-v2-tag
+operation_id: postV2Tag
 tags:
   - labels
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 6ba3d1aad1455992
+content_sha: aa39602b29c0607f
 ---
 
 # Создание ярлыка
@@ -20,9 +20,9 @@ content_sha: 6ba3d1aad1455992
 
 Метод добавляет один ярлык продавца. Можно создать максимум 15 ярлыков для одного продавца. Максимальная длина ярлыка — 15 символов.
 
-Созданный ярлык можно получить в общем [списке](./work-with-products#tag/labels/paths/~1content~1v2~1tags/get).
+Созданный ярлык можно получить в общем [списке](./item-management#tag/labels/operation/getV2Tags).
 
-Лимит запросов на один аккаунт продавца для всех методов Ярлыков:
+Лимит запросов на один профиль продавца для всех методов Ярлыков:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -46,14 +46,14 @@ content_sha: 6ba3d1aad1455992
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **400** — Неправильный запрос
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -76,7 +76,7 @@ content_sha: 6ba3d1aad1455992
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-prodavcov/fbo
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/fbo"
-updated: "2026-11-18 15:49:55"
+updated: "2026-12-02 09:17:36"
 doc_id: 36161
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: be399adadfbe9fdd
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: d0b50b688dd60548
 ---
 
 # Ozon Доставка для продавцов на FBO
@@ -35,7 +35,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 Если планируете самостоятельно настроить АРІ-интеграцию для вашей площадки:
 
-1. Подключите Ozon Доставку в разделе [Все приложения](https://seller.ozon.ru/app/appstore/ozon-dostavka) в личном кабинете — попросим заполнить небольшую форму.
+1. Подключите Ozon Доставку в разделе **[FBO → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** в личном кабинете.
 2. Настройте обмен данными через Seller API. [Как настроить работу с Ozon Доставкой](https://dev.ozon.ru/start/446-Ozon-Logistika-podkliuchenie-nastroika-i-poriadok-raboty-s-novym-funktsionalom/)
 
 Также вы можете настроить интеграцию через наших партнёров:

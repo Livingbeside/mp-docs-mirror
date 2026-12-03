@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: 59117f7f5f64b58c
+content_sha: 50ea65772b182ce4
 ---
 
 # Возврат товара по ID отзыва
@@ -18,11 +18,11 @@ content_sha: 59117f7f5f64b58c
 
 Описание метода
 
-Метод запрашивает возврат товара, по которому оставлен [отзыв](./user-communication#tag/feedbacks/operation/getV1Feedbacks).
+Метод запрашивает возврат товара, по которому оставлен [отзыв](./customer-communication#tag/feedbacks/operation/getV1Feedbacks).
 
 Возврат доступен для отзывов с полем `"isAbleReturnProductOrders": true`.
 
-Лимит запросов на один аккаунт продавца для всех методов категории Вопросы и отзывы:
+Лимит запросов на один профиль продавца для всех методов категории Вопросы и отзывы:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -30,6 +30,8 @@ content_sha: 59117f7f5f64b58c
 | Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |
 | Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |
 | Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |
+
+В песочнице — максимум 1 запрос в секунду суммарно для всех методов категории Вопросы и отзывы.
 
 ## Запрос
 
@@ -69,6 +71,17 @@ content_sha: 59117f7f5f64b58c
 
 - `title` — string. Заголовок ошибки
 - `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
 
 **422** — Ошибка обработки параметров запроса
 

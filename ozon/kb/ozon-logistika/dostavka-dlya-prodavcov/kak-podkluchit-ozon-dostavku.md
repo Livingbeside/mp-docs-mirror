@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-prodavcov/kak-podkluchit-ozon-dostavku
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/kak-podkluchit-ozon-dostavku"
-updated: "2026-11-13 09:51:40"
+updated: "2026-12-02 09:16:44"
 doc_id: 70535
-fetched_at: "2026-11-14T02:49:10Z"
-content_sha: 9ec45a0ef1ec2515
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: ecf49b41135c7f31
 ---
 
 # Как подключить Ozon Доставку для продавцов
@@ -22,7 +22,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 ## Шаг 1. Добавьте магазин
 
-1. Перейдите в раздел **[Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** с главной страницы.
+1. Перейдите в раздел **[FBO → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** или **[FBS → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)**.
 2. В блоке **Как подключить собственный магазин **нажмите **Добавить**.
 3. Заполните информацию о магазине — её увидят покупатели в личном кабинете Ozon у оформленных на вашей площадке заказов. Укажите:
   обязательно — название магазина;
@@ -41,7 +41,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 ### Как изменить информацию о магазине
 
-1. Перейдите в раздел **[Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)**.
+1. Перейдите в раздел **[FBO → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** или **[FBS → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)**.
 2. В блоке **Информация о подключении → Собственный магазин **нажмите **Редактировать**.
 3. Укажите новые данные о магазине и нажмите **Отправить на проверку**. Проверим и обновим информацию в течение 2 дней.
 
@@ -57,7 +57,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 Это сервисы партнёров, которые работают с Ozon Доставкой. Партнёр уже настроил API-интеграцию, поэтому вам останется только подключить Ozon Доставку к его сервису. Разработчик для этого способа подключения не понадобится. Список готовых решений будем пополнять.
 
-1. Перейдите в раздел **[Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** с главной страницы.
+1. Перейдите в раздел **[FBO → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** или **[FBS → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)**.
 2. В блоке «Как подключить собственный магазин» или «Информация о подключении» нажмите** Готовые решения**.
 3. Выберите партнёра для интеграции и нажмите **Запустить**.
 4. Подключение Ozon Доставки возможно через:
@@ -116,7 +116,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 Ozon Доставку можно подключить к заказам вашего магазина на площадке партнёра. Для этого:
 
-1. Перейдите в раздел **[Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** с главной страницы;
+1. Перейдите в раздел **[FBO → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** или **[FBS → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)**;
 2. В блоке **Информация о подключении **выберите **Партнёрские площадки**.
 3. Выберите площадку и нажмите **Запустить**.
 4. Подключение Ozon Доставки возможно к заказам из Шопинга в Т-Банке. Для подключения следуйте [инструкции](https://shopping-seller-docs.t-static.ru/index.html#/).

@@ -11,13 +11,15 @@ tags:
   - express
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
-deprecated: false
-content_sha: 9bce30c8b030d0e6
+deprecated: true
+content_sha: ad101cb06ccc082d
 ---
 
 # Передача информации об остатках
 
 `PUT /v2/campaigns/{campaignId}/offers/stocks`
+
+> ⚠️ Метод помечен как **deprecated**.
 
 {% include notitle [access](../../_auto/method_scopes/updateStocks.md) %}
 
@@ -25,7 +27,7 @@ content_sha: 9bce30c8b030d0e6
 
 {% note warning "Когда использовать этот метод" %}
 
-Метод актуален только для кабинетов с группами складов. Если в кабинете нет групп складов, используйте метод [POST v3/businesses/{businessId}/offers/stocks/update](../../reference/stocks/updateStocksOnPartnerWarehouses.md). [Что такое группы складов и зачем они нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks).
+Этот метод подходит только для кабинетов с группами складов. Для передачи остатков на самостоятельных складах и в группах используйте [POST v4/businesses/{businessId}/offers/stocks/update](../../reference/stocks/updateOfferStocks.md). [Что такое группы складов и зачем они нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks).
 
 {% endnote %}
 

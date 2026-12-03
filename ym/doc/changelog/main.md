@@ -2,8 +2,8 @@
 title: Главные обновления
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/changelog/main.md"
-fetched_at: "2026-12-02T02:51:46Z"
-content_sha: e91fdea8f5540c4b
+fetched_at: "2026-12-03T03:14:04Z"
+content_sha: 7db67433faf7ed65
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/changelog/main.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 # Главные обновления
 
@@ -33,6 +33,26 @@ alternate:
 {% endnote %}
 
 <!-- source: ru/_auto/changelog/main.md -->
+<!-- source: ru/_auto/changelog/main/2026-12-02.md -->
+### 2 декабря {#02-12-26}
+
+#|
+|| **Методы или страницы документации**
+ | **Описание изменений**
+ ||
+||
+[POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md)
+|
+Добавили новый метод передачи цен с частичным приемом позиций.
+||
+||
+[POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md)
+|
+Добавили новый метод передачи остатков с частичным приемом позиций.
+||
+|#
+<!-- endsource: ru/_auto/changelog/main/2026-12-02.md -->
+
 <!-- source: ru/_auto/changelog/main/2026-11-19.md -->
 ### 19 ноября {#19-11-26}
 

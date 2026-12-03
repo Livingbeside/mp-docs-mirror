@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /finances-documents/documents/otchet-o-kompencaciyah
 source: "https://seller-edu.ozon.ru/libra/finances-documents/documents/otchet-o-kompencaciyah"
-updated: "2026-11-15 17:24:55"
+updated: "2026-12-02 10:04:03"
 doc_id: 1282
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: 553ae94c24ab651e
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: 94e8a535eaac21e6
 ---
 
 # Отчёт о компенсациях
@@ -133,7 +133,7 @@ _Главная / Финансы, налоги и документооборот
 
 Узнать размер возмещения для своих товаров, рассчитанный по действительной стоимости, можно в [отчёте](https://seller-edu.ozon.ru/libra/finances-documents/documents/otchet-o-kompencaciyah#%D0%BE%D1%82%D1%87%D0%B5%D1%82-%D0%BF%D0%BE-%D0%B4%D0%B5%D0%B8%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B8-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0).
 
-Под ценой продажи понимаем вашу цену, которую вы установили в личном кабинете, с учётом акций, если они есть, но без дополнительной скидки, за которую начисляем баллы.
+Под ценой продажи понимаем предельную цену, которую вы установили в личном кабинете.
 
 Возьмём ставку НДС, которую вы указали в карточке товара или в УПД при поставке с особыми условиями — это правило нашего [договора](https://seller-edu.ozon.ru/contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon#%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%E2%84%961-%C2%AB%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F-%D1%83%D1%81%D0%BB%D1%83%D0%B3-%D0%BF%D1%80%D0%B8-%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B5-%D1%81%D0%BE-%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0-ozon%C2%BB).
 
@@ -141,7 +141,7 @@ _Главная / Финансы, налоги и документооборот
 
 Для realFBS действует формула:
 
-**Размер возмещения = Ваша цена × ****[Коэффициент возмещения](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/full-actual-commissions#4-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0-%D0%B2%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F)**
+**Размер возмещения = Предельная цена × ****[Коэффициент возмещения](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/full-actual-commissions#4-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0-%D0%B2%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F)**
 
 С 24 сентября по 27 сентября 2026 г.
 

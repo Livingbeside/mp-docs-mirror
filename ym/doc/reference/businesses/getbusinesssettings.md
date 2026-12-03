@@ -2,8 +2,8 @@
 title: Настройки кабинета
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/businesses/getBusinessSettings.md"
-fetched_at: "2026-12-02T02:51:48Z"
-content_sha: 5d2a2aad3b69ad1f
+fetched_at: "2026-12-03T03:14:06Z"
+content_sha: 8d003a04183d8cee
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/businesses/getBusinessSettings.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 <!-- source: ru/api/businesses/getBusinessSettings.md -->
 <div class="openapi">
@@ -415,12 +415,10 @@ alternate:
   {.table-cell}|
   **Type**: boolean
   
-  Управление ценами на товары:
+  Определяет, какие цены можно установить методом [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md).
   
-  * `false` — можно установить цену, которая действует:
-    * во всех магазинах кабинета — [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md);
-    * в конкретном магазине — [POST v2/campaigns/{campaignId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updatePrices.md).
-  * `true` — можно установить только цену, которая действует во всех магазинах кабинета, — [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md).
+  * `true` — только общую цену для всех магазинов. Передайте товар без `campaignId` в элементе `offers`
+  * `false` — общую цену или цену отдельного магазина. Для общей цены опустите `campaignId`, для цены магазина укажите его `campaignId` в элементе `offers`
   
   {.table-cell}
   ||

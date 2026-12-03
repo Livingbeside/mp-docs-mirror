@@ -2,9 +2,9 @@
 title: API Яндекс Маркета для продавцов — все методы
 api: yandex-market
 spec_version: LATEST
-operations: 174
+operations: 176
 source: "https://yandex.ru/dev/market/partner-api/"
-content_sha: ecb4b421af116449
+content_sha: 72f58119ee4bb840
 ---
 
 # API Яндекс Маркета для продавцов
@@ -21,7 +21,7 @@ API Яндекс Маркета помогает продавцам автома
 
 * получение отчетов.
 
-Версия спеки: `LATEST` · методов: **174** · разделов справки: **0**
+Версия спеки: `LATEST` · методов: **176** · разделов справки: **0**
 
 Источник: https://yandex.ru/dev/market/partner-api/
 
@@ -181,11 +181,13 @@ API Яндекс Маркета помогает продавцам автома
 | `POST` | `/v2/reports/united-orders/generate` | reports | [Отчет по заказам](reports/post-v2-reports-united-orders-generate.md) |
 | `POST` | `/v2/reports/united-returns/generate` | reports | [Отчет по невыкупам и возвратам](reports/post-v2-reports-united-returns-generate.md) |
 | `POST` | `/v2/tariffs/calculate` | tariffs | [Калькулятор стоимости услуг](tariffs/post-v2-tariffs-calculate.md) |
+| `POST` | `/v3/businesses/{businessId}/offer-prices/update` | prices | [Установка общих цен и цен в отдельных магазинах](prices/post-v3-businesses-businessid-offer-prices-update.md) |
 | `POST` | `/v3/businesses/{businessId}/offers/stocks/update` | stocks | [Передача информации об остатках](stocks/post-v3-businesses-businessid-offers-stocks-update.md) |
 | `POST` | `/v3/businesses/{businessId}/offers/stocks` | stocks | [Информация об остатках](stocks/post-v3-businesses-businessid-offers-stocks.md) |
 | `POST` | `/v3/businesses/{businessId}/reports/stocks/generate` | reports | [Отчет по остаткам на складах партнера](reports/post-v3-businesses-businessid-reports-stocks-generate.md) |
 | `POST` | `/v3/businesses/{businessId}/warehouse/models/status` | warehouses | [Включение/выключение модели работы склада](warehouses/post-v3-businesses-businessid-warehouse-models-status.md) |
 | `POST` | `/v3/businesses/{businessId}/warehouses` | warehouses | [Список складов](warehouses/post-v3-businesses-businessid-warehouses.md) |
+| `POST` | `/v4/businesses/{businessId}/offers/stocks/update` | stocks | [Передача остатков на складах и в группах складов](stocks/post-v4-businesses-businessid-offers-stocks-update.md) |
 | `PUT` | `/v2/businesses/{businessId}/bids` | bids | [Включение буста продаж и установка ставок](bids/put-v2-businesses-businessid-bids.md) |
 | `PUT` | `/v2/campaigns/{campaignId}/bids` | bids | [Включение буста продаж и установка ставок для магазина](bids/put-v2-campaigns-campaignid-bids.md) |
 | `PUT` | `/v2/campaigns/{campaignId}/first-mile/shipments/{shipmentId}/pallets` | shipments | [Передача количества упаковок для доверительной приемки](shipments/put-v2-campaigns-campaignid-first-mile-shipments-shipmentid-pallets.md) |

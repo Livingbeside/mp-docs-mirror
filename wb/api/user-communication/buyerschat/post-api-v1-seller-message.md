@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: fd0e00cbf4582678
+content_sha: 3d2b908c9b29862c
 ---
 
 # Отправить сообщение
@@ -18,9 +18,9 @@ content_sha: fd0e00cbf4582678
 
 Описание метода
 
-Метод отправляет сообщения в [чат с покупателем](./user-communication#tag/buyersChat/operation/getV1SellerChats).
+Метод отправляет сообщения в [чат с покупателем](./customer-communication#tag/buyersChat/operation/getV1SellerChats).
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ content_sha: fd0e00cbf4582678
 
 **Тело запроса** (`multipart/form-data`):
 
-- `replySign` — string **обязательный**. Подпись чата. Можно получить из [информации по чату](./user-communication#tag/buyersChat/operation/getV1SellerChats) или [данных события](./user-communication#tag/buyersChat/operation/getV1SellerEvents), если в событии есть поле `"isNewChat": true`.
+- `replySign` — string **обязательный**. Подпись чата. Можно получить из [информации по чату](./customer-communication#tag/buyersChat/operation/getV1SellerChats) или [данных события](./customer-communication#tag/buyersChat/operation/getV1SellerEvents), если в событии есть поле `"isNewChat": true`.
 - `message` — string. Текст сообщения. Максимум 1000 символов.
 - `file` — array[string<binary>]. Файлы, формат JPEG, PDF или PNG, максимальный размер — 5 Мб каждый. Максимальный суммарный размер файлов — 30 Мб.
 
@@ -43,9 +43,9 @@ content_sha: fd0e00cbf4582678
 
 - `errors` — array[string]. Ошибки загрузки файлов, если есть
 - `result` — object
-  - `addTime` — integer<Unix Timestamp в миллисекундах>. Дата и время создания чата
-  - `chatID` — string. ID чата
-  - `sign` — string. Подпись чата
+  - `addTime` — integer<Unix Timestamp в миллисекундах> **обязательный**. Дата и время создания чата
+  - `chatID` — string **обязательный**. ID чата
+  - `sign` — string **обязательный**. Подпись чата
 
 **400** — Неправильный запрос
 
@@ -71,6 +71,17 @@ content_sha: fd0e00cbf4582678
 
 - `title` — string. Заголовок ошибки
 - `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
 
 **429** — Слишком много запросов
 

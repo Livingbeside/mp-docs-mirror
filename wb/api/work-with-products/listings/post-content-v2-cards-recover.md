@@ -3,13 +3,13 @@ title: Восстановление карточек товаров из кор�
 api: wb-work-with-products
 method: POST
 path: /content/v2/cards/recover
-operation_id: post-content-v2-cards-recover
+operation_id: postV2CardsRecover
 tags:
   - listings
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: e8ef3ddaf398156e
+content_sha: 2ebcb0da6f878f84
 ---
 
 # Восстановление карточек товаров из корзины
@@ -18,11 +18,11 @@ content_sha: e8ef3ddaf398156e
 
 Описание метода
 
-Метод восстанавливает [карточки товаров из корзины](./work-with-products#tag/listings/paths/~1content~1v2~1get~1cards~1trash/post).
+Метод восстанавливает [карточки товаров из корзины](./item-management#tag/listings/operation/postV2GetCardsTrash).
 
  Карточка товара сохраняет тот же imtID — ID для [объединённых](/knowledge-base/articles/019d49a4-1320-71bb-9dac-8ba07e7177ce/rabota-s-tovarami#obuedinenie-i-razuedinenie-kartochek-tovarov) карточек товаров — что был присвоен ей при перемещении в корзину
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -30,6 +30,8 @@ content_sha: e8ef3ddaf398156e
 | Сервисный | 1 мин | 3 запроса | 20 сек | 5 запросов |
 | Базовый с секретом | 1 мин | 3 запроса | 20 сек | 5 запросов |
 | Базовый | 1 ч | 2 запроса | 30 мин | 1 запрос |
+
+В песочнице — максимум 1 запрос в секунду суммарно для всех методов.
 
 ## Запрос
 
@@ -50,7 +52,7 @@ content_sha: e8ef3ddaf398156e
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -73,7 +75,7 @@ content_sha: e8ef3ddaf398156e
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

@@ -2,8 +2,8 @@
 title: Передача информации об остатках
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocksOnPartnerWarehouses.md"
-fetched_at: "2026-12-02T02:52:01Z"
-content_sha: 18a681d69558d220
+fetched_at: "2026-12-03T03:15:19Z"
+content_sha: 760b4fb704963052
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocksOnPartnerWarehouses.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 <!-- source: ru/api/stocks/updateStocksOnPartnerWarehouses.md -->
 <div class="openapi">
@@ -30,6 +30,8 @@ alternate:
 # Передача информации об остатках
 
 <!-- markdownlint-disable-file -->
+
+[Deprecated](*Deprecated){.openapi-deprecated}
 
 {% list tabs %}
 
@@ -44,6 +46,12 @@ alternate:
   * all-methods — Полное управление кабинетом
 
   {% endcut %}
+
+  {% note warning "Метод устарел, с 2 мая 2027 будет работать нестабильно и будет отключен 2 июня 2027." %}
+
+  Вместо него используйте [POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md).
+
+  {% endnote %}
   <!-- endsource: ru/_auto/method_scopes/updateStocksOnPartnerWarehouses.md -->
   
   Передает данные об остатках товаров на витрине.
@@ -58,7 +66,7 @@ alternate:
   
   {% note warning "Метод подходит, только если в кабинете нет групп складов" %}
   
-  Если в кабинете есть группы складов, используйте метод [PUT v2/campaigns/{campaignId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocks.md). [Что такое группы складов и зачем они нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks).
+  Для передачи остатков на самостоятельных складах и в группах используйте [POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md). [Что такое группы складов и зачем они нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks).
   
   {% endnote %}
   

@@ -2,8 +2,8 @@
 title: Как изменить цены на товары
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/assortment-change-prices.md"
-fetched_at: "2026-12-02T02:51:33Z"
-content_sha: 8d7c1a506084602e
+fetched_at: "2026-12-03T03:13:53Z"
+content_sha: befd502e2bd10f1b
 ---
 
 ---
@@ -17,20 +17,20 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/assortment-change-prices.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 # Как изменить цены на товары
 
-Вы можете изменить цену, которая действует во всех магазинах, или цену для отдельного магазина.
+Метод [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md) позволяет обновить общую цену товара и цены в отдельных магазинах за один запрос. Для общей цены передайте товар без `campaignId`. Для цены магазина укажите его `campaignId` в элементе `offers`.
 
-Вам доступен метод [POST v2/campaigns/{campaignId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updatePrices.md), если в кабинете продавца на Маркете есть возможность установить уникальные цены в отдельных магазинах. Как это проверить — в методе [POST v2/businesses/{businessId}/settings](https://yandex.ru/dev/market/partner-api/doc/ru/reference/businesses/getBusinessSettings.md) в параметре `onlyDefaultPrice` возвращается значение `false`.
+Чтобы узнать, доступны ли цены по магазинам, вызовите [POST v2/businesses/{businessId}/settings](https://yandex.ru/dev/market/partner-api/doc/ru/reference/businesses/getBusinessSettings.md). Если `onlyDefaultPrice` равен `true`, передавайте только общие цены.
 
-В ином случае используйте метод управления ценами, которые действуют во всех магазинах, — [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md).
+После отправки проверьте `result.rejectedOffers`. В этом списке Маркет возвращает отклоненные элементы и причины отказа. Принятые цены обновятся в течение нескольких минут.
 
 {% note tip "Слишком резкое изменение цены приведет к тому, что товар попадет в **карантин**" %}
 
@@ -73,9 +73,9 @@ alternate:
 
         rect rgb(251, 243, 232)
             note right of Merchant: Передача новых цен
-            Merchant ->>+ Market: Изменившиеся цены<br>POST v2/businesses/{businessId}/offer-prices/updates
-            Market ->> Market: Проверяет и либо применяет цены,<br>либо отправляет товар в карантин.
-            Market -->>- Merchant: OK
+            Merchant ->>+ Market: Изменившиеся цены<br>POST v3/businesses/{businessId}/offer-prices/update
+            Market -->>- Merchant: Результат приема и отклоненные товары
+            Market ->> Market: Обрабатывает принятые цены
         end
 
         opt
@@ -89,13 +89,13 @@ alternate:
         end
 
         rect rgb(251, 243, 232)
-            note right of Merchant: Проверка, не попал ли какой товар в карантин
+            note right of Merchant: Проверка карантина после обработки цен
             Merchant ->> Market: POST v2/businesses/{businessId}/price-quarantine
             Market -->> Merchant: OK: список товаров в карантине.
             alt Карантин не пустой, и в ценах есть ошибки
-                Merchant ->>+ Market: Исправленные цены<br>POST v2/businesses/{businessId}/offer-prices/updates
-                Market ->> Market: Проверяет<br>и устанавливает цены.
-                Market -->>- Merchant: OK
+                Merchant ->>+ Market: Исправленные цены<br>POST v3/businesses/{businessId}/offer-prices/update
+                Market -->>- Merchant: Результат приема и отклоненные товары
+                Market ->> Market: Обрабатывает принятые цены
             else Карантин не пустой, но все цены правильные
                 Merchant ->>+ Market: POST v2/businesses/{businessId}/price-quarantine/confirm
                 Market ->> Market: Убирает товары<br>из карантина.
@@ -106,12 +106,12 @@ alternate:
     <!-- endsource: ru/_includes/mermaid/assortment-business-price.md -->
 
     1. Чтобы узнать стоимость услуг Маркета для конкретных товаров, передайте их параметры в запросе [POST v2/tariffs/calculate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md).
-    1. Передайте новые цены для всех магазинов с помощью запроса [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md).
+    1. Передайте новые цены для всех магазинов с помощью запроса [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md)
 
         [Как получить установленные цены](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/getDefaultPrices.md)
     1. При необходимости передайте НДС — параметр `vat` в запросе [POST v2/campaigns/{campaignId}/offers/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/offers/updateCampaignOffers.md).
-    1. Убедитесь, что ни один из товаров не попал в карантин с помощью запроса [POST v2/businesses/{businessId}/price-quarantine](https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/getBusinessQuarantineOffers.md).
-    1. Если карантин не пустой, проверьте цены на товары. Ошибочно установленные цены для всех магазинов можно исправить запросом [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md).
+    1. После обработки цен проверьте карантин методом [POST v2/businesses/{businessId}/price-quarantine](https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/getBusinessQuarantineOffers.md). Если вы проверили карантин сразу после отправки цен и список пуст, повторите проверку через несколько минут
+    1. Если карантин не пустой, проверьте цены на товары. Ошибочно установленные цены для всех магазинов можно исправить запросом [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md)
     1. После того как в карантине останутся только правильные цены, подтвердите их запросом [POST v2/businesses/{businessId}/price-quarantine/confirm](https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/confirmBusinessPrices.md). Если ложные срабатывания карантина случаются часто, подумайте о том, чтобы изменить его порог по [инструкции](https://yandex.ru/support/marketplace/assortment/operations/prices.html#quarantine).
 
 - Цена для отдельного магазина
@@ -145,21 +145,21 @@ alternate:
 
           rect rgb(251, 243, 232)
               note right of Merchant: Передача новых цен
-              Merchant ->>+ Market: Изменившиеся цены<br>POST v2/campaigns/{campaignId}/offer-prices/updates
-              Market ->> Market: Проверяет и либо применяет цены,<br>либо отправляет товар в карантин.
-              Market -->>- Merchant: OK
+              Merchant ->>+ Market: Изменившиеся цены<br>POST v3/businesses/{businessId}/offer-prices/update
+              Market -->>- Merchant: Результат приема и отклоненные товары
+              Market ->> Market: Обрабатывает принятые цены
           end
 
           rect rgb(251, 243, 232)
-              note right of Merchant: Проверка, не попал ли какой товар в карантин
-              Merchant ->> Market: POST v2/businesses/{businessId}/price-quarantine
+              note right of Merchant: Проверка карантина после обработки цен
+              Merchant ->> Market: POST v2/campaigns/{campaignId}/price-quarantine
               Market -->> Merchant: OK: список товаров в карантине.
               alt Карантин не пустой, и в ценах есть ошибки
-                  Merchant ->>+ Market: Исправленные цены<br>POST v2/businesses/{businessId}/offer-prices/updates
-                  Market ->> Market: Проверяет<br>и устанавливает цены.
-                  Market -->>- Merchant: OK
+                  Merchant ->>+ Market: Исправленные цены<br>POST v3/businesses/{businessId}/offer-prices/update
+                  Market -->>- Merchant: Результат приема и отклоненные товары
+                  Market ->> Market: Обрабатывает принятые цены
               else Карантин не пустой, но все цены правильные
-                  Merchant ->>+ Market: POST v2/businesses/{businessId}/price-quarantine/confirm
+                  Merchant ->>+ Market: POST v2/campaigns/{campaignId}/price-quarantine/confirm
                   Market ->> Market: Убирает товары<br>из карантина.
                   Market -->>- Merchant: OK
               end
@@ -168,11 +168,11 @@ alternate:
     <!-- endsource: ru/_includes/mermaid/assortment-price.md -->
 
     1. Чтобы узнать стоимость услуг Маркета для конкретных товаров, передайте их параметры в запросе [POST v2/tariffs/calculate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md).
-    1. Передайте новые цены для конкретного магазина с помощью запроса [POST v2/campaigns/{campaignId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updatePrices.md).
+    1. Передайте новые цены для конкретного магазина с помощью запроса [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md)
 
         [Как получить установленные цены](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/getPricesByOfferIds.md)
-    1. Убедитесь, что ни один из товаров не попал в карантин с помощью запроса [POST v2/campaigns/{campaignId}/price-quarantine](https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/getCampaignQuarantineOffers.md).
-    1. Если карантин не пустой, проверьте цены на товары. Ошибочно установленные цены для конкретного магазина можно исправить запросом [POST v2/campaigns/{campaignId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updatePrices.md).
+    1. После обработки цен проверьте карантин методом [POST v2/campaigns/{campaignId}/price-quarantine](https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/getCampaignQuarantineOffers.md). Если вы проверили карантин сразу после отправки цен и список пуст, повторите проверку через несколько минут
+    1. Если карантин не пустой, проверьте цены на товары. Ошибочно установленные цены для конкретного магазина можно исправить запросом [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md)
     1. После того как в карантине останутся только правильные цены, подтвердите их запросом [POST v2/campaigns/{campaignId}/price-quarantine/confirm](https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/confirmCampaignPrices.md). Если ложные срабатывания карантина случаются часто, подумайте о том, чтобы изменить его порог по [инструкции](https://yandex.ru/support/marketplace/assortment/operations/prices.html#quarantine).
 
 {% endlist %}

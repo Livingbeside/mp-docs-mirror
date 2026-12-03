@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-prodavcov/fbs
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/fbs"
-updated: "2026-11-18 15:26:52"
+updated: "2026-12-02 09:18:12"
 doc_id: 36163
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: e4e86628dc01e177
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: c81041606812202d
 ---
 
 # Ozon Доставка для продавцов на FBS
@@ -36,7 +36,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 Если планируете самостоятельно настроить АРІ-интеграцию для вашей площадки:
 
-1. Подключите Ozon Доставку в разделе [Все приложения](https://seller.ozon.ru/app/appstore/ozon-dostavka) в личном кабинете — попросим заполнить небольшую форму.
+1. Подключите Ozon Доставку в разделе **[FBS → Ozon Доставка](https://seller.ozon.ru/app/appstore/ozon-dostavka)** в личном кабинете.
 2. Настройте обмен данными через Seller API. [Как настроить работу с Ozon Доставкой](https://dev.ozon.ru/start/446-Ozon-Logistika-podkliuchenie-nastroika-i-poriadok-raboty-s-novym-funktsionalom/)
 
 Также вы можете настроить интеграцию через наших партнёров:

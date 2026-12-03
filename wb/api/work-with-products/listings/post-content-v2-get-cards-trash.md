@@ -3,13 +3,13 @@ title: Список карточек товаров в корзине
 api: wb-work-with-products
 method: POST
 path: /content/v2/get/cards/trash
-operation_id: post-content-v2-get-cards-trash
+operation_id: postV2GetCardsTrash
 tags:
   - listings
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 6d3104683fa2680e
+content_sha: 86218cf97fc36d58
 ---
 
 # Список карточек товаров в корзине
@@ -45,7 +45,7 @@ content_sha: 6d3104683fa2680e
  3. Сохраните поля `"cursor":{"trashedAt":"***","nmID":***}` из последнего ответа текущей выгрузки.
 
  
-Лимит запросов на один аккаунт продавца для всех методов категории Контент:
+Лимит запросов на один профиль продавца для всех методов категории Контент:
 
 | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- |
@@ -53,17 +53,17 @@ content_sha: 6d3104683fa2680e
 
 Исключение — методы:
 
- [создания карточек товаров](./work-with-products#tag/listingItems/paths/~1content~1v2~1cards~1upload/post)
+ [создания карточек товаров](./item-management#tag/listingItems/operation/postV2CardsUpload)
 
- [создания карточек товаров с присоединением](./work-with-products#tag/listingItems/paths/~1content~1v2~1cards~1upload~1add/post)
+ [создания карточек товаров с присоединением](./item-management#tag/listingItems/operation/postV2CardsUploadAdd)
 
- [редактирования карточек товаров](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1update/post)
+ [редактирования карточек товаров](./item-management#tag/listings/operation/postV2CardsUpdate)
 
- [восстановления карточек товаров из корзины](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1recover/post)
+ [восстановления карточек товаров из корзины](./item-management#tag/listings/operation/postV2CardsRecover)
 
- [получения списка рекомендаций в карточках товаров](./work-with-products#tag/recommendations/operation/postV1RecommendationsList)
+ [получения списка рекомендаций в карточках товаров](./item-management#tag/recommendations/operation/postV1RecommendationsList)
 
- [установки рекомендаций для товаров](./work-with-products#tag/recommendations/operation/postV1RecommendationsSet)
+ [установки рекомендаций для товаров](./item-management#tag/recommendations/operation/postV1RecommendationsSet)
 
 В песочнице — максимум 1 запрос в секунду суммарно для всех методов Контента.
 
@@ -78,8 +78,8 @@ content_sha: 6d3104683fa2680e
 **Тело запроса** (`application/json`):
 
 - `settings` — object. Настройки
-  - `sort` — object. Параметр сортировки
-    - `ascending` — boolean. Сортировать по `trashedAt`: - `false` — по убыванию - `true` — по возрастанию По умолчанию: `False`.
+  - `sort` — object. Сортировка по дате и времени помещения карточек товаров в корзину `trashedAt`
+    - `ascending` — boolean. Порядок сортировки: - `false` — по убыванию - `true` — по возрастанию По умолчанию: `False`.
   - `cursor` — object. Пагинатор
     - `limit` — integer. Сколько карточек товаров выдать в ответе По умолчанию: `10`.
     - `trashedAt` — string. Дата и время помещения в корзину
@@ -94,7 +94,7 @@ content_sha: 6d3104683fa2680e
 - `cards` — array[object]. Массив карточек товаров
   - `nmID` — integer. Артикул WB
   - `vendorCode` — string. Артикул продавца
-  - `kizMarked` — boolean. Есть ли подтверждение от продавца, что обязательный код маркировки [Честного знака](https://честныйзнак.рф/) нанесён на товар: - `true` — да - `false` — нет Чтобы проверить, является ли код маркировки [Честного знака](https://честныйзнак.рф/) обязательным, используйте метод [Список карточек товаров](./work-with-products#tag/listings/paths/~1content~1v2~1get~1cards~1list/post), поле ответа `needKiz` По умолчанию: `False`.
+  - `kizMarked` — boolean. Подтверждение, что на товар нанесён обязательный код маркировки [Честного знака](https://честныйзнак.рф/): - `true` — продавец подтверждает, что на товар нанесён обязательный код маркировки. - `false` — продавец не подтверждает, что на товар нанесён обязательный код маркировки. Передайте в запросе `true`, чтобы подтвердить наличие обязательного кода маркировки на товаре. Карточка товара не пройдёт проверку, если от продавца нет подтверждения о том, что на товар нанесён обязательный код маркировки. Чтобы проверить, является ли код маркировки [Честного знака](https://честныйзнак.рф/) обязательным, используйте метод [Список карточек товаров](./item-management#tag/listings/operation/postV2GetCardsList), поле ответа `needKiz` По умолчанию: `False`.
   - `subjectID` — integer. ID предмета
   - `subjectName` — string. Название предмета
   - `photos` — array[object]. Массив фото
@@ -104,11 +104,11 @@ content_sha: 6d3104683fa2680e
     - `square` — string. URL фото `600x600`
     - `tm` — string. URL фото `75x100`
   - `video` — string. URL видео
-  - `wholesale` — object. Оптовая продажа
-    - `enabled` — boolean. Предназначена ли карточка товара для оптовой продажи
-    - `quantum` — number<uint64>. Количество единиц товара в упаковке
+  - `wholesale` — object. B2B-продажа
+    - `enabled` — boolean. Предназначен ли товар для продажи только B2B-покупателям: - `true` — товар предназначен для продажи только B2B-покупателям - `false` — товар предназначен для продажи B2B и B2C-покупателям
+    - `quantum` — number<uint64>. Минимальное количество единиц товара в одной корзине B2B-покупателя. Только при `"enable":true`
   - `sizes` — array[object]. Массив размеров
-    - `chrtID` — integer. ID размера
+    - `chrtID` — integer<uint64>. ID размера
     - `techSize` — string. Размер товара
     - `wbSize` — string. Российский размер товара
     - `skus` — array[string]. Массив баркодов
@@ -133,7 +133,7 @@ content_sha: 6d3104683fa2680e
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -156,7 +156,7 @@ content_sha: 6d3104683fa2680e
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

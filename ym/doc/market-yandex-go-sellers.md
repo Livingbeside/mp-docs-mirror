@@ -2,8 +2,8 @@
 title: Как работать с API Маркета продавцам Market Yandex Go
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/market-yandex-go-sellers.md"
-fetched_at: "2026-12-02T02:51:30Z"
-content_sha: 9f7ba1fd44e13333
+fetched_at: "2026-12-03T03:13:47Z"
+content_sha: c587072728f50074
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/market-yandex-go-sellers.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 # Как работать с API Маркета продавцам Market Yandex Go
 
@@ -64,8 +64,7 @@ alternate:
 Методы для передачи цен на товары:
 
 * [POST v2/businesses/{businessId}/offer-mappings/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/updateOfferMappings.md) — добавление товаров и передача цен;
-* [POST v2/businesses/{businessId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md) — передача цен для всех магазинов;
-* [POST v2/campaigns/{campaignId}/offer-prices/updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updatePrices.md) — передача цен в конкретном магазине.
+* [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md) — обновление общей цены и цен отдельных магазинов. Для общей цены опустите `campaignId`, для цены магазина укажите его `campaignId` в элементе `offers`
 
 
 Указывайте цены в национальной валюте в параметре `value` и саму валюту в `currencyId`. При получении информации, например о заказах, цены возвращаются в той валюте, которая установлена при добавлении товара.

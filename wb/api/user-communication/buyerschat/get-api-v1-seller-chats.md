@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: 9174cd7f4b5a3ef6
+content_sha: 2fbe54a653d92069
 ---
 
 # Список чатов
@@ -18,9 +18,9 @@ content_sha: 9174cd7f4b5a3ef6
 
 Описание метода
 
-Метод возвращает список всех чатов продавца. По этим данным можно получить [события чатов](./user-communication#tag/buyersChat/operation/getV1SellerEvents) или [отправить сообщение покупателю](./user-communication#tag/buyersChat/operation/postV1SellerMessage).
+Метод возвращает список всех чатов продавца. По этим данным можно получить [события чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents) или [отправить сообщение покупателю](./customer-communication#tag/buyersChat/operation/postV1SellerMessage).
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -34,15 +34,15 @@ content_sha: 9174cd7f4b5a3ef6
 **200** — Успешно
 
 - `result` — array[object]
-  - `chatID` — string. ID чата
-  - `replySign` — string. Подпись чата. Требуется при [отправке сообщения](./user-communication#tag/buyersChat/operation/postV1SellerMessage)
-  - `clientName` — string. Имя покупателя
+  - `chatID` — string **обязательный**. ID чата
+  - `replySign` — string **обязательный**. Подпись чата. Требуется при [отправке сообщения](./customer-communication#tag/buyersChat/operation/postV1SellerMessage)
+  - `clientName` — string **обязательный**. Имя покупателя
   - `goodCard` — object. Информация о заказе
-    - `nmID` — integer. Артикул WB
-    - `price` — integer. Фактическая цена с учетом всех скидок. Взимается с покупателя
-    - `priceCurrency` — string. Валюта
-    - `rid` — string. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./user-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчёт о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./financial-reports-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./financial-reports-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./financial-reports-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./financial-reports-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
-    - `size` — string. Размер товара, соответствует `wbSize` в [карточке товара](./work-with-products#tag/listings/paths/~1content~1v2~1get~1cards~1list/post)
+    - `nmID` — integer **обязательный**. Артикул WB
+    - `price` — integer **обязательный**. Фактическая цена с учетом всех скидок. Взимается с покупателя
+    - `priceCurrency` — string **обязательный**. Валюта
+    - `rid` — string **обязательный**. Уникальный ID заказа. Примечание: `rid` — это `srid` в ответах методов: - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims) - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed) - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders) - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales) - [Отчёт о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport) - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId) - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)
+    - `size` — string **обязательный**. Размер товара, соответствует `wbSize` в [карточке товара](./item-management#tag/listings/operation/postV2GetCardsList)
   - `lastMessage` — object. Последнее сообщение в чате
     - `text` — string. Текст сообщения
     - `addTimestamp` — integer. Время сообщения
@@ -63,6 +63,17 @@ content_sha: 9174cd7f4b5a3ef6
 
 - `title` — string. Заголовок ошибки
 - `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
 
 **429** — Слишком много запросов
 

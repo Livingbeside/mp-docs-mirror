@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: 58db51a11ed90ec4
+content_sha: 84943f525b10b12a
 ---
 
 # Получить файл из сообщения{{ /api/v1/seller/download/{id} }}
@@ -20,7 +20,7 @@ content_sha: 58db51a11ed90ec4
 
 Метод возвращает файл или изображение из сообщения по его ID.
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ content_sha: 58db51a11ed90ec4
 
 | Имя | Где | Тип | Обяз. | Описание |
 |---|---|---|---|---|
-| `id` | path | string | да | ID файла, см. значение поля `downloadID` в методе [События чатов](./user-communication#tag/buyersChat/operation/getV1SellerEvents) |
+| `id` | path | string | да | ID файла, см. значение поля `downloadID` в методе [События чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents) |
 
 ## Ответы
 
@@ -68,6 +68,17 @@ content_sha: 58db51a11ed90ec4
 
 - `title` — string. Заголовок ошибки
 - `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
 
 **429** — Слишком много запросов
 

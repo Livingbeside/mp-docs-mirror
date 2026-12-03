@@ -2,8 +2,8 @@
 title: Передача остатков через API
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/stocks.md"
-fetched_at: "2026-12-02T02:51:33Z"
-content_sha: a9a1fe816dc98f5d
+fetched_at: "2026-12-03T03:13:52Z"
+content_sha: 313ebd0f3532e1c4
 ---
 
 ---
@@ -17,19 +17,16 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/stocks.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 # Передача остатков через API
 
-Чтобы Маркет получал актуальную информацию об остатках, используйте один из методов:
-
-* Если в кабинете нет групп складов — [POST v3/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocksOnPartnerWarehouses.md)
-* Если в кабинете есть группы складов — [PUT v2/campaigns/{campaignId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocks.md)
+Передавайте остатки методом [POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md). В одном запросе можно обновить остатки на самостоятельных складах и в группах складов.
 
 [Что такое группы складов и зачем они нужны](https://yandex.ru/support/marketplace/assortment/operations/stocks.html#unified-stocks).
 
@@ -51,27 +48,24 @@ alternate:
 
 ## Разработка интеграции {#getting-it-done}
 
-### Если в кабинете нет групп складов {#no-warehouse-groups}
+### Для самостоятельного склада {#no-warehouse-groups}
 
 1. Получите идентификаторы складов — [POST v3/businesses/{businessId}/warehouses](https://yandex.ru/dev/market/partner-api/doc/ru/reference/warehouses/getPartnerWarehouses.md).
-2. Передайте остатки — [POST v3/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocksOnPartnerWarehouses.md). В запросе укажите ваш SKU, идентификатор склада и значение остатков.
+2. Передайте остатки методом [POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md). Укажите `offerId`, `partnerWarehouseId` и `count`
 3. При необходимости проверьте актуальные остатки — [POST v3/businesses/{businessId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/getStocksOnPartnerWarehouses.md).
 
-### Если в кабинете есть группы складов {#with-warehouse-groups}
+### Для группы складов {#with-warehouse-groups}
 
-С помощью запроса [PUT v2/campaigns/{campaignId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocks.md) можно передавать остатки в любой момент.
+Передайте остатки методом [POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md). Укажите `offerId`, `campaignId` одного из магазинов группы и `count`. Если передаете остаток на определенный момент, добавьте `updatedAt`.
 
-Каждая запись включает:
-
-* Ваш SKU товара, для которого нужно обновить остатки.
-* Дату и время — момент, по состоянию на который новое значение актуально.
-* Само значение остатков.
+Для проверки остатков группы используйте [POST v2/campaigns/{campaignId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/getStocks.md).
 
 ### Как проверить работоспособность интеграции {#check}
 
 1. Скройте товары с помощью [POST v2/campaigns/{campaignId}/hidden-offers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/hidden-offers/addHiddenOffers.md).
-2. Выполните запрос на передачу остатков — [POST v3/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocksOnPartnerWarehouses.md) или [PUT v2/campaigns/{campaignId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocks.md).
-3. Возобновите показ скрытых товаров — [POST v2/campaigns/{campaignId}/hidden-offers/delete](https://yandex.ru/dev/market/partner-api/doc/ru/reference/hidden-offers/deleteHiddenOffers.md).
+2. Передайте остатки методом [POST v4/businesses/{businessId}/offers/stocks/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md). Проверьте `result.rejectedOffers`. Если есть отклоненные позиции, исправьте ошибки и отправьте эти позиции повторно
+3. Проверьте остатки на том же складе или в той же группе. Для самостоятельного склада используйте [POST v3/businesses/{businessId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/getStocksOnPartnerWarehouses.md), для группы — [POST v2/campaigns/{campaignId}/offers/stocks](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/getStocks.md). В `offerIds` передайте SKU проверяемых товаров. Если видите прежние остатки, повторите проверку через несколько минут
+4. Возобновите показ только тех товаров, для которых проверка подтвердила ожидаемый остаток, — [POST v2/campaigns/{campaignId}/hidden-offers/delete](https://yandex.ru/dev/market/partner-api/doc/ru/reference/hidden-offers/deleteHiddenOffers.md)
 
 ### Какое число передавать {#count}
 
@@ -98,6 +92,6 @@ alternate:
 
 ## Как передавать остатки для группы складов {#warehouse-group}
 
-Передавайте остатки только для **одного любого склада**. Информация для остальных складов в этой группе обновится автоматически.
+Для каждого товара укажите `campaignId` одного магазина группы. Информация для остальных складов в этой группе обновится автоматически.
 
 [*warehouse]: Подразумевается, что офлайн-магазин продает с **того же склада**, что и магазин на Маркете.

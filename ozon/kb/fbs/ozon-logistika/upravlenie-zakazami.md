@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/upravlenie-zakazami
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/upravlenie-zakazami"
-updated: "2026-11-11 12:49:36"
+updated: "2026-12-02 09:59:52"
 doc_id: 806
-fetched_at: "2026-11-12T02:52:28Z"
-content_sha: 6472d0a415f33e1e
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: e8f3f637fc7fa935
 ---
 
 # Управление заказами на FBS
@@ -18,7 +18,7 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 
 В этой статье описываем, какую информацию о заказах FBS можно узнать в личном кабинете. Как собирать отправления, рассказываем в статье [«Сборка отправлений»](/fbs/ozon-logistika/sborka-otpravlenii-na-fbs).  Как отгружать отправления, рассказываем в статье [«Отгрузка отправлений»](/fbs/ozon-logistika/otgruzka-otpravlenii-na-fbs).
 
-Для всех заказов показываем рекомендованный слот отгрузки, который влияет на тариф за продажу — делаем скидку за быстрые отгрузки и начисляем штраф за просроченные. [Подробнее о расчёте тарифа](/fbs/ozon-logistika/otgruzka-otpravlenii-na-fbs#как-работать-с-рекомендованным-слотом-отгрузки)
+Для всех заказов показываем время отгрузки без просрочки. Оно зависит от настроек метода доставки. Если время на отгрузку больше 6 часов, начисляем [сбор за увеличенное время на отгрузку](https://seller-edu.ozon.ru/libra/commissions-tariffs/legal-information/full-actual-commissions#2-19-%D1%81%D0%B1%D0%BE%D1%80-%D0%B7%D0%B0-%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D1%83-%D0%BD%D0%B0-fbs) — даже если отгрузите заказ вовремя. За отгрузку позже времени без просрочки можем начислить штраф за превышение индекса ошибок. [Подробнее о времени на отгрузку](https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/otgruzka-otpravlenii-na-fbs)
 
 # Где посмотреть заказы
 
@@ -34,9 +34,9 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 
 статус;
 
-рекомендованное время отгрузки;
+время отгрузки без просрочки;
 
-размер скидки или наценки.
+размер [сбора за увеличенное время на отгрузку](https://seller-edu.ozon.ru/libra/commissions-tariffs/legal-information/full-actual-commissions#2-19-%D1%81%D0%B1%D0%BE%D1%80-%D0%B7%D0%B0-%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%BD%D0%B0-%D0%BE%D1%82%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D1%83-%D0%BD%D0%B0-fbs).
 
 Заказы можно фильтровать:
 

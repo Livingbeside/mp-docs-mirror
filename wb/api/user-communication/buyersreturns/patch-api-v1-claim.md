@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: ff2bf1472e58e227
+content_sha: 8b858250d78bb779
 ---
 
 # Ответ на заявку покупателя
@@ -18,9 +18,9 @@ content_sha: ff2bf1472e58e227
 
 Описание метода
 
-Метод отправляет ответ на [заявку](./user-communication#tag/buyersReturns/operation/getV1Claims) покупателя на возврат товаров.
+Метод отправляет ответ на [заявку](./customer-communication#tag/buyersReturns/operation/getV1Claims) покупателя на возврат товаров.
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ content_sha: ff2bf1472e58e227
 **Тело запроса** (`application/json`):
 
 - `id` — string<UUID> **обязательный**. ID заявки
-- `action` — string **обязательный**. Действие с заявкой. Используйте одно из значений массива `actions` — ответа [метода получения заявок](./user-communication#tag/buyersReturns/operation/getV1Claims)
+- `action` — string **обязательный**. Действие с заявкой. Используйте одно из значений массива `actions` — ответа [метода получения заявок](./customer-communication#tag/buyersReturns/operation/getV1Claims)
 - `comment` — string. Комментарий. Применимо только при `"action":"rejectcustom"` или `"action":"approvecc1"`. При `"action":"rejectcustom"` параметр обязателен
 
 ## Ответы
@@ -62,6 +62,17 @@ content_sha: ff2bf1472e58e227
 
 - `title` — string. Заголовок ошибки
 - `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
 
 **429** — Слишком много запросов
 

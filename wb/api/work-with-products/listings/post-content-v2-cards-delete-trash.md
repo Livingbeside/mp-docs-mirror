@@ -3,13 +3,13 @@ title: Перенос карточек товаров в корзину
 api: wb-work-with-products
 method: POST
 path: /content/v2/cards/delete/trash
-operation_id: post-content-v2-cards-delete-trash
+operation_id: postV2CardsDeleteTrash
 tags:
   - listings
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 17145db409b0235c
+content_sha: ec24cbd4f6525047
 ---
 
 # Перенос карточек товаров в корзину
@@ -18,7 +18,7 @@ content_sha: 17145db409b0235c
 
 Описание метода
 
-Метод переносит [карточки товаров в корзину](./work-with-products#tag/listings/paths/~1content~1v2~1get~1cards~1trash/post). При этом карточки товаров не удаляются, их можно [восстановить](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1recover/post).
+Метод переносит [карточки товаров в корзину](./item-management#tag/listings/operation/postV2GetCardsTrash). При этом карточки товаров не удаляются, их можно [восстановить](./item-management#tag/listings/operation/postV2CardsRecover).
 
  После переноса в корзину карточке товара присваивается новый imtID — ID для [объединённых](/knowledge-base/articles/019d49a4-1320-71bb-9dac-8ba07e7177ce/rabota-s-tovarami#obuedinenie-i-razuedinenie-kartochek-tovarov) карточек товаров
 
@@ -28,7 +28,7 @@ content_sha: 17145db409b0235c
 
 Карточка будет продаваться, пока по ней есть остатки на складе, даже если её переместили в корзину. Чтобы полностью снять карточку с продажи, обнулите остатки.
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -36,6 +36,8 @@ content_sha: 17145db409b0235c
 | Сервисный | 1 мин | 100 запросов | 600 мс | 5 запросов |
 | Базовый с секретом | 1 мин | 100 запросов | 600 мс | 5 запросов |
 | Базовый | 1 ч | 2 запроса | 30 мин | 1 запрос |
+
+В песочнице — максимум 1 запрос в секунду суммарно для всех методов.
 
 ## Запрос
 
@@ -56,7 +58,7 @@ content_sha: 17145db409b0235c
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -79,7 +81,7 @@ content_sha: 17145db409b0235c
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

@@ -3,13 +3,13 @@ title: Лимиты закреплённых отзывов
 api: wb-user-communication
 method: GET
 path: /api/feedbacks/v1/pins/limits
-operation_id: getFeedbacksV1PinsLimits
+operation_id: getV1PinsLimits
 tags:
   - pinnedFeedbacks
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: 3d8f3cafa5da500a
+content_sha: d8db932c1d6c0a4b
 ---
 
 # Лимиты закреплённых отзывов
@@ -20,7 +20,7 @@ content_sha: 3d8f3cafa5da500a
 
 Метод возвращает лимиты закреплённых отзывов по тарифу и подписке.
 
-Лимит запросов на один аккаунт продавца для всех методов категории Вопросы и отзывы:
+Лимит запросов на один профиль продавца для всех методов категории Вопросы и отзывы:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -63,6 +63,17 @@ content_sha: 3d8f3cafa5da500a
 
 - `title` — string. Заголовок ошибки
 - `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
 
 **429** — Слишком много запросов
 

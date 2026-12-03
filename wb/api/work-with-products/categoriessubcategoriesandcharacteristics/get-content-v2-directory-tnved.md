@@ -1,26 +1,26 @@
 ---
-title: ТНВЭД-код
+title: Код ТН ВЭД предмета
 api: wb-work-with-products
 method: GET
 path: /content/v2/directory/tnved
-operation_id: get-content-v2-directory-tnved
+operation_id: getV2DirectoryTnved
 tags:
   - categoriesSubcategoriesAndCharacteristics
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 0fd2fb20a8803300
+content_sha: 547227c533102bd6
 ---
 
-# ТНВЭД-код
+# Код ТН ВЭД предмета
 
 `GET /content/v2/directory/tnved`
 
 Описание метода
 
-Метод возвращает список ТНВЭД-кодов по ID [предмета](./work-with-products#tag/categoriesSubcategoriesAndCharacteristics/paths/~1content~1v2~1object~1all/get) и фрагменту ТНВЭД-кода.
+Метод возвращает список кодов ТН ВЭД по ID [предмета](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectAll) и фрагменту кода ТН ВЭД.
 
-Лимит запросов на один аккаунт продавца для всех методов категории Контент:
+Лимит запросов на один профиль продавца для всех методов категории Контент:
 
 | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- |
@@ -28,17 +28,17 @@ content_sha: 0fd2fb20a8803300
 
 Исключение — методы:
 
- [создания карточек товаров](./work-with-products#tag/listingItems/paths/~1content~1v2~1cards~1upload/post)
+ [создания карточек товаров](./item-management#tag/listingItems/operation/postV2CardsUpload)
 
- [создания карточек товаров с присоединением](./work-with-products#tag/listingItems/paths/~1content~1v2~1cards~1upload~1add/post)
+ [создания карточек товаров с присоединением](./item-management#tag/listingItems/operation/postV2CardsUploadAdd)
 
- [редактирования карточек товаров](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1update/post)
+ [редактирования карточек товаров](./item-management#tag/listings/operation/postV2CardsUpdate)
 
- [восстановления карточек товаров из корзины](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1recover/post)
+ [восстановления карточек товаров из корзины](./item-management#tag/listings/operation/postV2CardsRecover)
 
- [получения списка рекомендаций в карточках товаров](./work-with-products#tag/recommendations/operation/postV1RecommendationsList)
+ [получения списка рекомендаций в карточках товаров](./item-management#tag/recommendations/operation/postV1RecommendationsList)
 
- [установки рекомендаций для товаров](./work-with-products#tag/recommendations/operation/postV1RecommendationsSet)
+ [установки рекомендаций для товаров](./item-management#tag/recommendations/operation/postV1RecommendationsSet)
 
 В песочнице — максимум 1 запрос в секунду суммарно для всех методов Контента.
 
@@ -47,7 +47,7 @@ content_sha: 0fd2fb20a8803300
 | Имя | Где | Тип | Обяз. | Описание |
 |---|---|---|---|---|
 | `subjectID` | query | integer | да | ID предмета |
-| `search` | query | integer | нет | Поиск по ТНВЭД-коду. Работает только в паре с `subjectID` |
+| `search` | query | integer | нет | Поиск по коду ТН ВЭД. Работает только в паре с `subjectID` |
 | `locale` | query | string | нет | Язык полей ответа: - `ru` — русский - `en` — английский - `zh` — китайский Не используется в песочнице. Данные песочницы возвращаются только на русском языке |
 
 ## Ответы
@@ -55,17 +55,17 @@ content_sha: 0fd2fb20a8803300
 **200** — Успешно
 
 - `data` — array[object]. Данные
-  - `tnved` — string. ТНВЭД-код
+  - `tnved` — string. Код ТН ВЭД
   - `isKiz` — boolean. - `true` — код маркировки [Честного знака](https://честныйзнак.рф/) требуется - `false` — код маркировки [Честного знака](https://честныйзнак.рф/) не требуется
 - `error` — boolean. Флаг наличия ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **400** — Неправильный запрос
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -83,7 +83,7 @@ content_sha: 0fd2fb20a8803300
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

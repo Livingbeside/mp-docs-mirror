@@ -9,7 +9,7 @@ tags:
 spec_version: rates
 source: "https://dev.wildberries.ru/docs/openapi/wb-tariffs"
 deprecated: false
-content_sha: d1f337c8c3612fe3
+content_sha: 5d3a520599454e86
 ---
 
 # Комиссия по категориям товаров
@@ -18,9 +18,9 @@ content_sha: d1f337c8c3612fe3
 
 Описание метода
 
-Метод возвращает данные о [комиссии](https://seller.wildberries.ru/dynamic-product-categories/commission) WB по [родительским категориям товаров](./work-with-products#tag/categoriesSubcategoriesAndCharacteristics/paths/~1content~1v2~1object~1parent~1all/get) согласно модели продаж.
+Метод возвращает данные о [комиссии](https://seller.wildberries.ru/dynamic-product-categories/commission) WB по [родительским категориям товаров](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectParentAll) согласно модели продаж.
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ content_sha: d1f337c8c3612fe3
   - `kgvpBooking` — number. Комиссия по модели **Бронирование**, %
   - `kgvpMarketplace` — number. Комиссия по модели **Маркетплейс** (`FBS`), %
   - `kgvpPickup` — number. Комиссия по модели **Самовывоз из магазина продавца** (`C&C`), %
-  - `kgvpSupplier` — number. Комиссия по моделям **Витрина** (`DBS`) и **Курьер WB** (`DBW`), %
+  - `kgvpSupplier` — number. Комиссия по моделям **Витрина** (`DBS`) и **Деливери WB** (`DBW`), %
   - `kgvpSupplierExpress` — number. Комиссия по модели **Витрина экспресс** (`EDBS`), %
   - `paidStorageKgvp` — number. Комиссия по модели **Склад WB** (`FBW`), %
   - `parentID` — integer. ID родительской категории

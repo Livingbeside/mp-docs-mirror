@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta"
-updated: "2026-11-30 09:49:37"
+updated: "2026-12-02 11:19:37"
 doc_id: 811
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: 4d005ca1cb11ba6d
+fetched_at: "2026-12-03T02:55:38Z"
+content_sha: 1fcdf40821471b09
 ---
 
 # Доверительная приёмка грузового места
@@ -47,6 +47,8 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Молжаниново (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#молжаниново-мск-молжаниново-3-хаб)
 
 [Пушкино (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#пушкино-мо-пушкино-фбс)
+
+[Пушкино-Ярославское (МО_ПУШКИНО_ДО)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#пушкино-ярославское-мо-пушкино-до)
 
 [Раменское (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/moskva#раменское-мо-раменскии-до)
 

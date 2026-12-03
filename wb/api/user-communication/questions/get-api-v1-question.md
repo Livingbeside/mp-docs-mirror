@@ -9,7 +9,7 @@ tags:
 spec_version: communication
 source: "https://dev.wildberries.ru/docs/openapi/user-communication"
 deprecated: false
-content_sha: 388e1a3688557970
+content_sha: f9494261157f277f
 ---
 
 # Получить вопрос по ID
@@ -18,9 +18,9 @@ content_sha: 388e1a3688557970
 
 Описание метода
 
-Метод возвращает данные [вопроса](./user-communication#tag/questions/operation/getV1Questions) по его ID. Далее вы можете [работать с этим вопросом](./user-communication#tag/questions/operation/patchV1Questions).
+Метод возвращает данные [вопроса](./customer-communication#tag/questions/operation/getV1Questions) по его ID. Далее вы можете [работать с этим вопросом](./customer-communication#tag/questions/operation/patchV1Questions).
 
-Лимит запросов на один аккаунт продавца для всех методов категории Вопросы и отзывы:
+Лимит запросов на один профиль продавца для всех методов категории Вопросы и отзывы:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,8 @@ content_sha: 388e1a3688557970
 | Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |
 | Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |
 | Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |
+
+В песочнице — максимум 1 запрос в секунду суммарно для всех методов категории Вопросы и отзывы.
 
 ## Параметры
 

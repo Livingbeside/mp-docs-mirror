@@ -3,13 +3,13 @@ title: Бренды
 api: wb-work-with-products
 method: GET
 path: /api/content/v1/brands
-operation_id: get-api-content-v1-brands
+operation_id: getV1Brands
 tags:
   - categoriesSubcategoriesAndCharacteristics
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 1c5ea2e8e17057cf
+content_sha: bebe63b3a5aa96a4
 ---
 
 # Бренды
@@ -20,7 +20,7 @@ content_sha: 1c5ea2e8e17057cf
 
 Метод возвращает список брендов по ID предмета.
 
-Лимит запросов на один аккаунт продавца:
+Лимит запросов на один профиль продавца:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -64,6 +64,17 @@ content_sha: 1c5ea2e8e17057cf
 - `detail` — string. Детали ошибки
 - `code` — string. Внутренний код ошибки
 - `requestId` — string. Уникальный ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
 - `origin` — string. ID внутреннего сервиса WB
 - `status` — number. HTTP статус-код
 - `statusText` — string. Расшифровка HTTP статус-кода

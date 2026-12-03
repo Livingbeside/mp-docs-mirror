@@ -3,13 +3,13 @@ title: Объединение и разъединение карточек то�
 api: wb-work-with-products
 method: POST
 path: /content/v2/cards/moveNm
-operation_id: post-content-v2-cards-movenm
+operation_id: postV2CardsMoveNm
 tags:
   - listings
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 642168658adfed0a
+content_sha: c8ff7df7f6e9df2d
 ---
 
 # Объединение и разъединение карточек товаров
@@ -32,7 +32,7 @@ content_sha: 642168658adfed0a
 
  Объединить можно карточки товаров только в рамках одного предмета
 
-Лимит запросов на один аккаунт продавца для всех методов категории Контент:
+Лимит запросов на один профиль продавца для всех методов категории Контент:
 
 | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- |
@@ -40,17 +40,17 @@ content_sha: 642168658adfed0a
 
 Исключение — методы:
 
- [создания карточек товаров](./work-with-products#tag/listingItems/paths/~1content~1v2~1cards~1upload/post)
+ [создания карточек товаров](./item-management#tag/listingItems/operation/postV2CardsUpload)
 
- [создания карточек товаров с присоединением](./work-with-products#tag/listingItems/paths/~1content~1v2~1cards~1upload~1add/post)
+ [создания карточек товаров с присоединением](./item-management#tag/listingItems/operation/postV2CardsUploadAdd)
 
- [редактирования карточек товаров](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1update/post)
+ [редактирования карточек товаров](./item-management#tag/listings/operation/postV2CardsUpdate)
 
- [восстановления карточек товаров из корзины](./work-with-products#tag/listings/paths/~1content~1v2~1cards~1recover/post)
+ [восстановления карточек товаров из корзины](./item-management#tag/listings/operation/postV2CardsRecover)
 
- [получения списка рекомендаций в карточках товаров](./work-with-products#tag/recommendations/operation/postV1RecommendationsList)
+ [получения списка рекомендаций в карточках товаров](./item-management#tag/recommendations/operation/postV1RecommendationsList)
 
- [установки рекомендаций для товаров](./work-with-products#tag/recommendations/operation/postV1RecommendationsSet)
+ [установки рекомендаций для товаров](./item-management#tag/recommendations/operation/postV1RecommendationsSet)
 
 В песочнице — максимум 1 запрос в секунду суммарно для всех методов Контента.
 
@@ -81,7 +81,7 @@ content_sha: 642168658adfed0a
 - `additionalErrors` — object | string. Дополнительные ошибки
   - `string` — string
   - `error` — string **обязательный**
-- `error` — string
+- `error` — string **обязательный**
 
 **401** — Не авторизован
 

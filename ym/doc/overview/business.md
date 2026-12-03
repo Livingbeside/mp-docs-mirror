@@ -2,8 +2,8 @@
 title: Общие для всех моделей методы
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/overview/business.md"
-fetched_at: "2026-12-02T02:51:41Z"
-content_sha: 9c470a17bccd3968
+fetched_at: "2026-12-03T03:14:01Z"
+content_sha: 2b77c12a38ffbfcf
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/overview/business.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 # Общие для всех моделей методы
 
@@ -176,10 +176,10 @@ alternate:
 Информация об остатках
 ||
 ||
-[POST v3/​businesses/​{businessId}/​offers/​stocks/​update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateStocksOnPartnerWarehouses.md)
+[POST v4/​businesses/​{businessId}/​offers/​stocks/​update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/stocks/updateOfferStocks.md)
 {style="max-width: 400px"}
 |
-Передача информации об остатках
+Передача остатков на складах и в группах складов
 ||
 |#
 
@@ -188,10 +188,10 @@ alternate:
 #|
 || **Метод** | **Описание метода** ||
 ||
-[POST v2/​businesses/​{businessId}/​offer-prices/​updates](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md)
+[POST v3/​businesses/​{businessId}/​offer-prices/​update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md)
 {style="max-width: 400px"}
 |
-Установка цен на товары для всех магазинов
+Установка общих цен и цен в отдельных магазинах
 ||
 ||
 [POST v2/​businesses/​{businessId}/​offer-prices](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/getDefaultPrices.md)

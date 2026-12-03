@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-01T02:55:43Z"
-content_sha: 0950881656ee4e63
+fetched_at: "2026-12-03T03:13:29Z"
+content_sha: 6945e9e96218807f
 ---
 
 # Журнал изменений WB API
@@ -63,6 +63,29 @@ content_sha: 0950881656ee4e63
 Изменения
 
 Устарело
+
+Декабрь
+2026
+
+Устарело
+
+## 02.12.2026
+
+Критичное изменение
+
+Общее
+
+Управление пользователями продавца
+
+Изменения в Управлении пользователями продавца
+
+С **21 декабря** в методе получения списка активных или приглашённых пользователей продавца [GET /api/v1/users](/docs/openapi/api-information#tag/sellerUserManagement/operation/getV1Users) отключим поля:
+
+- `firstName` — имя пользователя
+- `secondName` — фамилия пользователя
+- `patronymic` — отчество пользователя
+
+Обновления связаны с [подключением сервиса WB ID на портале продавцов](https://seller.wildberries.ru/news-v2/news-details?id=15445).
 
 Ноябрь
 2026
@@ -127,6 +150,20 @@ C **24 ноября** по-новому отображаем склады WB в 
 
 Об отключении текущего метода [GET /adv/v3/fullstats](/en/docs/openapi/promotion#tag/statistics/operation/getV3Fullstats) сообщим дополнительно.
 
+Устарело
+
+## 16.11.2026
+
+Критичное изменение
+
+Маркетинг и продвижение
+
+Финансы
+
+Изменения в API Продвижения
+
+Напоминаем, что сегодня мы начинаем [отключать](https://dev.wildberries.ru/release-notes?id=582) устаревший метод получения бюджета кампаний [GET /adv/v1/budget](/docs/openapi/promotion/#tag/finances/operation/getV1Budget).
+
 Изменения
 
 ## 16.11.2026
@@ -143,20 +180,6 @@ C **24 ноября** по-новому отображаем склады WB в 
 
 - [POST /api/v1/invite](/docs/openapi/api-information#tag/sellerUserManagement/operation/postV1Invite)
 - [PUT /api/v1/users/access](/docs/openapi/api-information#tag/sellerUserManagement/operation/putV1UsersAccess)
-
-Устарело
-
-## 16.11.2026
-
-Критичное изменение
-
-Маркетинг и продвижение
-
-Финансы
-
-Изменения в API Продвижения
-
-Напоминаем, что сегодня мы начинаем [отключать](https://dev.wildberries.ru/release-notes?id=582) устаревший метод получения бюджета кампаний [GET /adv/v1/budget](/docs/openapi/promotion/#tag/finances/operation/getV1Budget).
 
 Новое
 
@@ -380,27 +403,5 @@ DBS
 Отключение отчёта Продажи по регионам
 
 С **3 ноября** [отключим](https://seller.wildberries.ru/news-v2/news-details?id=14313) метод [GET /api/v1/analytics/region-sale](/docs/openapi/reports#tag/salesByRegions/operation/getV1AnalyticsRegionSale). Чтобы получить статистику продаж по регионам, используйте данные отчёта [Лента заказов](/docs/openapi/analytics#tag/orderFeed/operation/postV1OrderFeed) — подробнее в [инструкции](/knowledge-base/articles/01a09d9e-4f79-7016-b641-0718252e6572/lenta-zakazov#prodazhi-po-regionam).
-
-Новое
-
-## 02.10.2026
-
-Работа с товарами
-
-Создание карточек товаров
-
-Карточки товаров
-
-Дополнительный GTIN в карточках товаров
-
-Добавили параметр `gtin` в методы:
-
-- [POST content/v2/cards/upload](/docs/openapi/item-management#tag/listingItems/operation/postV2CardsUpload)
-- [POST content/v2/cards/update](/docs/openapi/item-management#tag/listings/operation/postV2CardsUpdate)
-- [POST content/v2/cards/upload/add](/docs/openapi/item-management#tag/listingItems/operation/postV2CardsUploadAdd)
-
-Указывайте дополнительный GTIN в новом параметре только если такое же значение GTIN вы ранее указывали в одной из карточек товара в параметре `skus`. Нельзя указывать один и тот же GTIN в `skus` для разных карточек или размеров товаров
-
-Дополнительный `gtin` теперь также возвращается в ответе метода [POST content/v2/get/cards/list](/docs/openapi/item-management#tag/listings/operation/postV2GetCardsList) — поле `gtin`.
 
 Мы используем [cookies](https://legal.wildberries.ru/global-confidentiality-policy/country/ru/lang/ru/#anchor-4.4), чтобы анализировать, как вы пользуетесь сайтом, и улучшать его

@@ -81,6 +81,18 @@
           "requestId": "958d9676-b50c-41d6-b7ce-3c9f0bc3b822"
         }
       },
+      "Response403TokenCategory": {
+        "description": "Неверная категория токена",
+        "value": {
+          "detail": "scope is not allowed for this resource",
+          "origin": "ag-marketplace",
+          "requestId": "2dbf6fc9-bad8-4ef9-a058-c938a8553ba5",
+          "status": 403,
+          "statusText": "Forbidden",
+          "timestamp": "2026-09-03T13:55:15Z",
+          "title": "Forbidden"
+        }
+      },
       "ResponseDoNotGetFeedback400": {
         "description": "Неправильный запрос",
         "value": {
@@ -251,7 +263,7 @@
             "schema": {
               "properties": {
                 "action": {
-                  "description": "Действие с заявкой.<br>Используйте одно из значений массива `actions` — ответа [метода получения заявок](./user-communication#tag/buyersReturns/operation/getV1Claims)",
+                  "description": "Действие с заявкой.<br>Используйте одно из значений массива `actions` — ответа [метода получения заявок](./customer-communication#tag/buyersReturns/operation/getV1Claims)",
                   "example": "rejectcustom",
                   "type": "string"
                 },
@@ -288,7 +300,7 @@
             "example": {
               "code": "07e4668e--a53a3d31f8b0-[UK-oWaVDUqNrKG]; 03bce=277; 84bd353bf-75",
               "detail": "token problem; token is malformed: could not base64 decode signature: illegal base64 data at input byte 84",
-              "origin": "s2s-api-auth-catalog",
+              "origin": "ag-marketplace",
               "requestId": "7b80742415072fe8b6b7f7761f1d1211",
               "status": 401,
               "statusText": "Unauthorized",
@@ -361,13 +373,72 @@
         },
         "description": "<span class='response__value '>Требуется платёж</span>"
       },
+      "403": {
+        "content": {
+          "application/problem+json": {
+            "examples": {
+              "Response403TokenCategory": {
+                "description": "Неверная категория токена",
+                "value": {
+                  "detail": "scope is not allowed for this resource",
+                  "origin": "ag-marketplace",
+                  "requestId": "2dbf6fc9-bad8-4ef9-a058-c938a8553ba5",
+                  "status": 403,
+                  "statusText": "Forbidden",
+                  "timestamp": "2026-09-03T13:55:15Z",
+                  "title": "Forbidden"
+                }
+              }
+            },
+            "schema": {
+              "properties": {
+                "code": {
+                  "description": "Внутренний код ошибки",
+                  "type": "string"
+                },
+                "detail": {
+                  "description": "Детали ошибки",
+                  "type": "string"
+                },
+                "origin": {
+                  "description": "ID внутреннего сервиса WB",
+                  "type": "string"
+                },
+                "requestId": {
+                  "description": "ID запроса",
+                  "type": "string"
+                },
+                "status": {
+                  "description": "HTTP статус-код",
+                  "type": "number"
+                },
+                "statusText": {
+                  "description": "Расшифровка HTTP статус-кода",
+                  "type": "string"
+                },
+                "timestamp": {
+                  "description": "Дата и время запроса",
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "title": {
+                  "description": "Заголовок ошибки",
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            }
+          }
+        },
+        "description": "<span class='response__value '>Доступ запрещён</span>"
+      },
       "429": {
         "content": {
           "application/problem+json": {
             "example": {
               "code": "07e4668e-ac2242c5c8c5-[UK-4dx7JUdskGZ]",
               "detail": "limited by c122a060-a7fb-4bb4-abb0-32fd4e18d489",
-              "origin": "s2s-api-auth-catalog",
+              "origin": "ag-marketplace",
               "requestId": "9d3c02cc698f8b041c661a7c28bed293",
               "status": 429,
               "statusText": "Too Many Requests",
@@ -514,7 +585,7 @@
                   "items": {
                     "properties": {
                       "actions": {
-                        "description": "Варианты [ответа продавца на заявку](./user-communication#tag/buyersReturns/operation/patchV1Claim).<br>Отклонённые заявки можно пересмотреть. Если массив пуст, с заявкой работать нельзя.\n  * `approve1` — одобрить с проверкой брака.<br>Деньги вернутся покупателю после возврата товара. Товар будет проверен на складе. При подтверждении брака/ошибки вложения товар будет отправлен продавцу. Если брак/ошибка вложения не подтвердятся, товар будет возвращён в продажу.<br>Неприменимо при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n  * `approve2` — одобрить и забрать товар.<br> Деньги вернутся покупателю после возврата товара. Товар будет отправлен продавцу.<br>Неприменимо при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n  * `autorefund1` — одобрить без возврата товара.<br> Товар останется у покупателя. Деньги за него будут возвращены покупателю без возврата товара.\n  * `reject1` — отклонить с шаблоном ответа: <details><summary><strong>Брак не обнаружен</strong></summary>Пришлось отклонить заявку — подтвердить производственный брак не получилось. Можете отнести товар на независимую экспертизу или в сервисный центр. Если брак подтвердится, создайте новую заявку с такой же причиной, ещё раз опишите проблему и добавьте фото заключения. А если остались вопросы, задайте их в чате: нажмите кнопку «Написать продавцу».</details>\n  * `reject2` — отклонить с шаблоном ответа: <details><summary><strong>Добавить фото/видео</strong></summary>Пришлось отклонить заявку — нужно чуть больше информации. Создайте новую заявку с такой же причиной возврата, подробно опишите проблему и добавьте фото, на которых хорошо видно: сам товар целиком, брак, бирку или этикетку, упаковку со штрихкодом Wildberries, если она осталась. Желательно добавить видео — это поможет разобраться.</details>\n  * `reject3` — отклонить с шаблоном ответа: <details><summary><strong>Направить в сервисный центр</strong></summary>Пришлось отклонить заявку — подтвердить производственный брак не получилось. Вы можете отнести товар в сервисный центр: адрес есть на сайте производителя или в гарантийном талоне. Там всё проверят и выдадут заключение. Если производственный брак подтвердится, создайте новую заявку с такой же причиной, ещё раз опишите проблему и добавьте фото заключения.</details>\n  * `rejectcustom` — отклонить с комментарием.<br>Комментарий передаётся в параметре `comment`.\n  * `approvecc1` — одобрить заявку с возвратом товара в магазин продавца.<br>Можно передать комментарий (например, телефон для связи или время работы своего отдела возвратов) в параметре `comment`. По итогу возврата необходимо ответить на заявку с `\"action\":\"confirmreturngoodcc1\"` или `\"action\":\"rejectcustom\"`.<br>Применимо только при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n  * `confirmreturngoodcc1` — подтвердить приёмку товара от покупателя.<br>Применимо только при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n",
+                        "description": "Варианты [ответа продавца на заявку](./customer-communication#tag/buyersReturns/operation/patchV1Claim).<br>Отклонённые заявки можно пересмотреть. Если массив пуст, с заявкой работать нельзя.\n  * `approve1` — одобрить с проверкой брака.<br>Деньги вернутся покупателю после возврата товара. Товар будет проверен на складе. При подтверждении брака/ошибки вложения товар будет отправлен продавцу. Если брак/ошибка вложения не подтвердятся, товар будет возвращён в продажу.<br>Неприменимо при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n  * `approve2` — одобрить и забрать товар.<br> Деньги вернутся покупателю после возврата товара. Товар будет отправлен продавцу.<br>Неприменимо при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n  * `autorefund1` — одобрить без возврата товара.<br> Товар останется у покупателя. Деньги за него будут возвращены покупателю без возврата товара.\n  * `reject1` — отклонить с шаблоном ответа: <details><summary><strong>Брак не обнаружен</strong></summary>Пришлось отклонить заявку — подтвердить производственный брак не получилось. Можете отнести товар на независимую экспертизу или в сервисный центр. Если брак подтвердится, создайте новую заявку с такой же причиной, ещё раз опишите проблему и добавьте фото заключения. А если остались вопросы, задайте их в чате: нажмите кнопку «Написать продавцу».</details>\n  * `reject2` — отклонить с шаблоном ответа: <details><summary><strong>Добавить фото/видео</strong></summary>Пришлось отклонить заявку — нужно чуть больше информации. Создайте новую заявку с такой же причиной возврата, подробно опишите проблему и добавьте фото, на которых хорошо видно: сам товар целиком, брак, бирку или этикетку, упаковку со штрихкодом Wildberries, если она осталась. Желательно добавить видео — это поможет разобраться.</details>\n  * `reject3` — отклонить с шаблоном ответа: <details><summary><strong>Направить в сервисный центр</strong></summary>Пришлось отклонить заявку — подтвердить производственный брак не получилось. Вы можете отнести товар в сервисный центр: адрес есть на сайте производителя или в гарантийном талоне. Там всё проверят и выдадут заключение. Если производственный брак подтвердится, создайте новую заявку с такой же причиной, ещё раз опишите проблему и добавьте фото заключения.</details>\n  * `rejectcustom` — отклонить с комментарием.<br>Комментарий передаётся в параметре `comment`.\n  * `approvecc1` — одобрить заявку с возвратом товара в магазин продавца.<br>Можно передать комментарий (например, телефон для связи или время работы своего отдела возвратов) в параметре `comment`. По итогу возврата необходимо ответить на заявку с `\"action\":\"confirmreturngoodcc1\"` или `\"action\":\"rejectcustom\"`.<br>Применимо только при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n  * `confirmreturngoodcc1` — подтвердить приёмку товара от покупателя.<br>Применимо только при модели <strong>[Самовывоз](./in-store-pickup)</strong>.\n",
                         "items": {
                           "type": "string"
                         },
@@ -559,7 +630,7 @@
                         "type": "string"
                       },
                       "origin_id_info": {
-                        "description": "Результат сверки [IMEI](https://seller.wildberries.ru/instructions/ru/ru/material/items-labeling-in-fbs#imei) для возврата через ПВЗ Wildberries.<br>Значение показывает, совпадает ли IMEI, который был указан продавцом или отсканирован при приёмке на складе Wildberries, с IMEI из заявки покупателя, что позволяет эффективнее [обрабатывать заявки](./user-communication#tag/buyersReturns/operation/patchV1Claim).<br>Применимо только для товаров **Apple** предмета `Смартфоны` (`\"subjectId\":515`) с ценой от 40000 рублей, учитывая скидку продавца ([только](./work-with-products#tag/Ceny-i-skidki/paths/~1api~1v2~1upload~1task/post) параметры и поля `price` и `discount`)",
+                        "description": "Результат сверки [IMEI](https://seller.wildberries.ru/instructions/ru/ru/material/items-labeling-in-fbs#imei) для возврата через ПВЗ Wildberries.<br>Значение показывает, совпадает ли IMEI, который был указан продавцом или отсканирован при приёмке на складе Wildberries, с IMEI из заявки покупателя, что позволяет эффективнее [обрабатывать заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim).<br>Применимо только для товаров **Apple** предмета `Смартфоны` (`\"subjectId\":515`) с ценой от 40000 рублей, учитывая скидку продавца ([только](./item-management#tag/pricesAndDiscounts/operation/postV2UploadTask) параметры и поля `price` и `discount`)",
                         "nullable": true,
                         "type": "string"
                       },
@@ -652,11 +723,16 @@
             "description": "Последнее сообщение в чате"
           },
           "replySign": {
-            "description": "Подпись чата. Требуется при [отправке сообщения](./user-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
+            "description": "Подпись чата. Требуется при [отправке сообщения](./customer-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
             "example": "1:4019cd7d-cca8-4e90-8b11-f78afbea42e3:54828159:bc3a4c04079f5956cff170b25e73523aa1208b5c0bd7aea1e520a64ae3e212b1ebae6712661f3afd27520fa785fa3042254e8a3100ce00644322054ae7cfcd0e",
             "type": "string"
           }
         },
+        "required": [
+          "chatID",
+          "replySign",
+          "clientName"
+        ],
         "type": "object"
       },
       "ChatsResponse": {
@@ -722,7 +798,7 @@
             "type": "object"
           },
           "replySign": {
-            "description": "Подпись чата. Доступна только при `\"isNewChat\": true`. Требуется при [отправке сообщения](./user-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
+            "description": "Подпись чата. Доступна только при `\"isNewChat\": true`. Требуется при [отправке сообщения](./customer-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
             "type": "string"
           },
           "sender": {
@@ -733,6 +809,11 @@
             "type": "string"
           }
         },
+        "required": [
+          "chatID",
+          "eventID",
+          "eventType"
+        ],
         "type": "object"
       },
       "EventAttachments": {
@@ -822,7 +903,7 @@
             "type": "string"
           },
           "downloadID": {
-            "description": "ID файла. [Получить файл](./user-communication#tag/buyersChat/operation/getV1SellerDownloadId)",
+            "description": "ID файла. [Получить файл](./customer-communication#tag/buyersChat/operation/getV1SellerDownloadId)",
             "type": "string"
           },
           "name": {
@@ -849,7 +930,7 @@
             "type": "string"
           },
           "downloadID": {
-            "description": "ID файла. [Получить файл](./user-communication#tag/buyersChat/operation/getV1SellerDownloadId)",
+            "description": "ID файла. [Получить файл](./customer-communication#tag/buyersChat/operation/getV1SellerDownloadId)",
             "type": "string"
           },
           "url": {
@@ -892,14 +973,21 @@
             "type": "string"
           },
           "rid": {
-            "description": "Уникальный ID заказа. <br>\nПримечание: `rid` — это `srid` в ответах методов:\n  - [Заявки покупателей на возврат](./user-communication#tag/buyersReturns/operation/getV1Claims)\n  - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed)\n  - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders)\n  - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales)\n  - [Отчёт о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport)\n  - [Детализации к отчётам реализации по ID отчётов](./financial-reports-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId)\n  - [Детализации к отчётам реализации за период](./financial-reports-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed)\n  - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./financial-reports-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId)\n  - [Детализации к отчётам об издержках на приём платежей за период](./financial-reports-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)\n",
+            "description": "Уникальный ID заказа. <br>\nПримечание: `rid` — это `srid` в ответах методов:\n  - [Заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims)\n  - [Лента заказов](./analytics#tag/orderFeed/operation/postV1OrderFeed)\n  - [Заказы](./reports#tag/mainReports/operation/getV1SupplierOrders)\n  - [Продажи](./reports#tag/mainReports/operation/getV1SupplierSales)\n  - [Отчёт о возвратах и перемещении товаров](./reports#tag/returnsAndItemMovementReport)\n  - [Детализации к отчётам реализации по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId)\n  - [Детализации к отчётам реализации за период](./documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed)\n  - [Детализации к отчётам об издержках на приём платежей по ID отчётов](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailedReportId)\n  - [Детализации к отчётам об издержках на приём платежей за период](./documents-and-accounting#tag/financialReports/operation/postV1AcquiringDetailed)\n",
             "type": "string"
           },
           "size": {
-            "description": "Размер товара, соответствует `wbSize` в [карточке товара](./work-with-products#tag/listings/paths/~1content~1v2~1get~1cards~1list/post)",
+            "description": "Размер товара, соответствует `wbSize` в [карточке товара](./item-management#tag/listings/operation/postV2GetCardsList)",
             "type": "string"
           }
         },
+        "required": [
+          "nmID",
+          "price",
+          "priceCurrency",
+          "rid",
+          "size"
+        ],
         "type": "object"
       },
       "MessageResponse": {
@@ -927,9 +1015,61 @@
                 "type": "string"
               }
             },
+            "required": [
+              "addTime",
+              "chatID",
+              "sign"
+            ],
             "type": "object"
           }
         },
+        "type": "object"
+      },
+      "Response4XX": {
+        "properties": {
+          "code": {
+            "description": "Внутренний код ошибки",
+            "type": "string"
+          },
+          "detail": {
+            "description": "Детали ошибки",
+            "type": "string"
+          },
+          "origin": {
+            "description": "ID внутреннего сервиса WB",
+            "type": "string"
+          },
+          "requestId": {
+            "description": "ID запроса",
+            "type": "string"
+          },
+          "status": {
+            "description": "HTTP статус-код",
+            "type": "number"
+          },
+          "statusText": {
+            "description": "Расшифровка HTTP статус-кода",
+            "type": "string"
+          },
+          "timestamp": {
+            "description": "Дата и время запроса",
+            "format": "date-time",
+            "type": "string"
+          },
+          "title": {
+            "description": "Заголовок ошибки",
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "detail",
+          "requestId",
+          "origin",
+          "status",
+          "statusText",
+          "timestamp"
+        ],
         "type": "object"
       },
       "Sender": {
@@ -1611,7 +1751,7 @@
     }
   },
   "info": {
-    "description": "<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов общения с покупателями вы можете работать с:\n  1. [Вопросами](./user-communication#tag/questions) и [отзывами](./user-communication#tag/feedbacks) покупателей\n  2. [Закреплёнными отзывами](./user-communication#tag/pinnedFeedbacks)\n  3. [Чатами с покупателями](./user-communication#tag/buyersChat)\n  4. [Заявками покупателей на возврат](./user-communication#tag/buyersReturns)\n\nВы можете протестировать методы общения с покупателями в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/Voprosy-i-otzyvy) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n",
+    "description": "<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете:\n  - работать с [вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей\n  - управлять [закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)\n  - отвечать в [чатах с покупателями](./customer-communication#tag/buyersChat) и получать информацию о них\n  - получать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns) и отвечать на них\n\nПротестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n",
     "title": "Общение с покупателями",
     "version": "communication",
     "x-file-name": "communications"
@@ -1620,8 +1760,8 @@
   "paths": {
     "/api/feedbacks/v1/pins": {
       "delete": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет открепить отзывы в карточке товара или в группе [объединённых](/knowledge-base/articles/019d49a4-1320-71bb-9dac-8ba07e7177ce/rabota-s-tovarami#obuedinenie-i-razuedinenie-kartochek-tovarov) карточек.<br>\nЧтобы получить `pinId` — ID операций закрепления, используйте метод [Список закреплённых и откреплённых отзывов](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1Pins).<br>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
-        "operationId": "deleteFeedbacksV1Pins",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет открепить отзывы в карточке товара или в группе [объединённых](/knowledge-base/articles/019d49a4-1320-71bb-9dac-8ba07e7177ce/rabota-s-tovarami#obuedinenie-i-razuedinenie-kartochek-tovarov) карточек.<br>\nЧтобы получить `pinId` — ID операций закрепления, используйте метод [Список закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1Pins).<br>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "operationId": "deleteV1Pins",
         "requestBody": {
           "content": {
             "application/json": {
@@ -1697,6 +1837,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -1714,8 +1857,8 @@
         "x-readonly-method": false
       },
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод предоставляет список закреплённых и откреплённых отзывов.\n<br>\nОткреплёнными считаются только отзывы, которые были откреплены автоматически по причинам, указанным в ответе в поле `unpinnedCause`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
-        "operationId": "getFeedbacksV1Pins",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод предоставляет список закреплённых и откреплённых отзывов.\n<br>\nОткреплёнными считаются только отзывы, которые были откреплены автоматически по причинам, указанным в ответе в поле `unpinnedCause`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "operationId": "getV1Pins",
         "parameters": [
           {
             "description": "Закреплён ли отзыв:\n  - `pinned` — да\n  - `unpinned` — нет\n",
@@ -1865,6 +2008,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -1882,8 +2028,8 @@
         "x-readonly-method": true
       },
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет закрепить отзывы в карточке товара или в группе [объединённых](/knowledge-base/articles/019d49a4-1320-71bb-9dac-8ba07e7177ce/rabota-s-tovarami#obuedinenie-i-razuedinenie-kartochek-tovarov) карточек. <br>\nЧтобы получить ID отзывов, используйте метод [Список закреплённых и откреплённых отзывов](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1Pins).<br>\n<br>\nМетод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
-        "operationId": "postFeedbacksV1Pins",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет закрепить отзывы в карточке товара или в группе [объединённых](/knowledge-base/articles/019d49a4-1320-71bb-9dac-8ba07e7177ce/rabota-s-tovarami#obuedinenie-i-razuedinenie-kartochek-tovarov) карточек. <br>\nЧтобы получить ID отзывов, используйте метод [Список закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1Pins).<br>\n<br>\nМетод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "operationId": "postV1Pins",
         "requestBody": {
           "content": {
             "application/json": {
@@ -1964,6 +2110,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/respond.ResultErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -1992,8 +2148,8 @@
     },
     "/api/feedbacks/v1/pins/count": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает количество закреплённых и откреплённых отзывов за заданный период.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
-        "operationId": "getFeedbacksV1PinsCount",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает количество закреплённых и откреплённых отзывов за заданный период.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "operationId": "getV1PinsCount",
         "parameters": [
           {
             "description": "Закреплён ли отзыв:\n  - `pinned` — да\n  - `unpinned` — нет\n",
@@ -2116,6 +2272,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -2140,8 +2299,8 @@
     },
     "/api/feedbacks/v1/pins/limits": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает лимиты закреплённых отзывов по тарифу и подписке.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
-        "operationId": "getFeedbacksV1PinsLimits",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает лимиты закреплённых отзывов по тарифу и подписке.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "operationId": "getV1PinsLimits",
         "responses": {
           "200": {
             "content": {
@@ -2165,6 +2324,9 @@
           },
           "402": {
             "$ref": "#/components/responses/402"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
           },
           "429": {
             "$ref": "#/components/responses/429"
@@ -2190,7 +2352,7 @@
     },
     "/api/v1/claim": {
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод отправляет ответ на [заявку](./user-communication#tag/buyersReturns/operation/getV1Claims) покупателя на возврат товаров.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Сервисный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый с секретом | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод отправляет ответ на [заявку](./customer-communication#tag/buyersReturns/operation/getV1Claims) покупателя на возврат товаров.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Сервисный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый с секретом | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
         "operationId": "patchV1Claim",
         "requestBody": {
           "$ref": "#/components/requestBodies/PatchClaimReq"
@@ -2207,6 +2369,9 @@
           },
           "402": {
             "$ref": "#/components/responses/402"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
           },
           "429": {
             "$ref": "#/components/responses/429"
@@ -2232,7 +2397,7 @@
     },
     "/api/v1/claims": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает заявки покупателей на возврат товаров за последние 14 дней. Вы можете [отвечать на эти заявки](./user-communication#tag/buyersReturns/operation/patchV1Claim).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Сервисный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый с секретом | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает заявки покупателей на возврат товаров за последние 14 дней. Вы можете [отвечать на эти заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Сервисный | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый с секретом | 1 мин | 20 запросов | 3 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
         "operationId": "getV1Claims",
         "parameters": [
           {
@@ -2264,6 +2429,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -2288,7 +2456,7 @@
     },
     "/api/v1/feedback": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает данные [отзыва](./user-communication#tag/feedbacks/operation/getV1Feedbacks) по его ID.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает данные [отзыва](./customer-communication#tag/feedbacks/operation/getV1Feedbacks) по его ID.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1Feedback",
         "parameters": [
           {
@@ -2613,6 +2781,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "422": {
             "content": {
               "application/json": {
@@ -2657,7 +2828,7 @@
     },
     "/api/v1/feedbacks": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список отзывов по заданным фильтрам. Вы можете:\n  - получить данные обработанных и необработанных отзывов.\n    Отзыв считается обработанным, если выполняется одно из условий:\n      - на отзыв получен ответ\n      - отзыв содержит только оценку (без текста и фото)\n  - сортировать отзывы по дате\n  - настроить пагинацию и количество отзывов в ответе\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список отзывов по заданным фильтрам. Вы можете:\n  - получить данные обработанных и необработанных отзывов.\n    Отзыв считается обработанным, если выполняется одно из условий:\n      - на отзыв получен ответ\n      - отзыв содержит только оценку (без текста и фото)\n  - сортировать отзывы по дате\n  - настроить пагинацию и количество отзывов в ответе\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1Feedbacks",
         "parameters": [
           {
@@ -2880,6 +3051,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -2913,7 +3094,7 @@
     },
     "/api/v1/feedbacks/answer": {
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет отредактировать уже отправленный [ответ на отзыв](./user-communication#tag/feedbacks/operation/postV1FeedbacksAnswer) покупателя.\n<br><br>\nОтредактировать ответ можно только один раз в течение 60 дней c момента отправки.\n\n<div class=\"description_important\">\n  ID отзыва не валидируется. Если в запросе вы передали некорректный ID, вы не получите ошибку.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет отредактировать уже отправленный [ответ на отзыв](./customer-communication#tag/feedbacks/operation/postV1FeedbacksAnswer) покупателя.\n<br><br>\nОтредактировать ответ можно только один раз в течение 60 дней c момента отправки.\n\n<div class=\"description_important\">\n  ID отзыва не валидируется. Если в запросе вы передали некорректный ID, вы не получите ошибку.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "patchV1FeedbacksAnswer",
         "requestBody": {
           "content": {
@@ -2952,6 +3133,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -2969,7 +3153,7 @@
         "x-readonly-method": false
       },
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет ответить на [отзыв](./user-communication#tag/feedbacks/operation/getV1Feedbacks) покупателя.\n\n<div class=\"description_important\">\n  ID отзыва не валидируется. Если в запросе вы передали некорректный ID, вы не получите ошибку.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод позволяет ответить на [отзыв](./customer-communication#tag/feedbacks/operation/getV1Feedbacks) покупателя.\n\n<div class=\"description_important\">\n  ID отзыва не валидируется. Если в запросе вы передали некорректный ID, вы не получите ошибку.\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "postV1FeedbacksAnswer",
         "requestBody": {
           "content": {
@@ -3032,6 +3216,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -3061,7 +3248,7 @@
     },
     "/api/v1/feedbacks/archive": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список архивных [отзывов](./user-communication#tag/feedbacks/operation/getV1Feedbacks).\n<br><br>\nОтзыв становится архивным, если:\n  - на отзыв получен ответ\n  - на отзыв не получен ответ в течение 30 дней\n  - в отзыве нет текста и фото\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список архивных [отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks).\n<br><br>\nОтзыв становится архивным, если:\n  - на отзыв получен ответ\n  - на отзыв не получен ответ в течение 30 дней\n  - в отзыве нет текста и фото\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1FeedbacksArchive",
         "parameters": [
           {
@@ -3246,6 +3433,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -3294,7 +3491,7 @@
     },
     "/api/v1/feedbacks/count": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает количество обработанных или необработанных [отзывов](./user-communication#tag/feedbacks/operation/getV1Feedbacks) за заданный период.\nОтзыв считается обработанным, если выполняется одно из условий:\n  - на отзыв получен ответ\n  - отзыв содержит только оценку (без текста и фото)\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает количество обработанных или необработанных [отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks) за заданный период.\nОтзыв считается обработанным, если выполняется одно из условий:\n  - на отзыв получен ответ\n  - отзыв содержит только оценку (без текста и фото)\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1FeedbacksCount",
         "parameters": [
           {
@@ -3401,6 +3598,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -3434,7 +3641,7 @@
     },
     "/api/v1/feedbacks/count-unanswered": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает:\n  - количество необработанных [отзывов](./user-communication#tag/feedbacks/operation/getV1Feedbacks) за сегодня и за всё время\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает:\n  - количество необработанных [отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks) за сегодня и за всё время\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1FeedbacksCountUnanswered",
         "responses": {
           "200": {
@@ -3500,6 +3707,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -3533,7 +3750,7 @@
     },
     "/api/v1/feedbacks/order/return": {
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод запрашивает возврат товара, по которому оставлен [отзыв](./user-communication#tag/feedbacks/operation/getV1Feedbacks).\n<br><br>\nВозврат доступен для отзывов с полем `\"isAbleReturnProductOrders\": true`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод запрашивает возврат товара, по которому оставлен [отзыв](./customer-communication#tag/feedbacks/operation/getV1Feedbacks).\n<br><br>\nВозврат доступен для отзывов с полем `\"isAbleReturnProductOrders\": true`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "postV1FeedbacksOrderReturn",
         "requestBody": {
           "content": {
@@ -3614,6 +3831,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "422": {
             "content": {
               "application/json": {
@@ -3661,7 +3881,7 @@
     },
     "/api/v1/new-feedbacks-questions": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод проверяет наличие непросмотренных [вопросов](./user-communication#tag/questions/operation/getV1Questions) и [отзывов](./user-communication#tag/feedbacks/operation/getV1Feedbacks) от покупателей. Если у продавца есть непросмотренные вопросы или отзывы, возвращает `true`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод проверяет наличие непросмотренных [вопросов](./customer-communication#tag/questions/operation/getV1Questions) и [отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks) от покупателей. Если у продавца есть непросмотренные вопросы или отзывы, возвращает `true`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1NewFeedbacksQuestions",
         "responses": {
           "200": {
@@ -3727,6 +3947,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -3760,7 +3990,7 @@
     },
     "/api/v1/question": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает данные [вопроса](./user-communication#tag/questions/operation/getV1Questions) по его ID. Далее вы можете [работать с этим вопросом](./user-communication#tag/questions/operation/patchV1Questions).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает данные [вопроса](./customer-communication#tag/questions/operation/getV1Questions) по его ID. Далее вы можете [работать с этим вопросом](./customer-communication#tag/questions/operation/patchV1Questions).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1Question",
         "parameters": [
           {
@@ -3929,6 +4159,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -3977,7 +4217,7 @@
     },
     "/api/v1/questions": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список вопросов по заданным фильтрам. Вы можете:\n  - получить данные отвеченных и неотвеченных вопросов\n  - сортировать вопросы по дате\n  - настроить пагинацию и количество вопросов в ответе\n\n<div class=\"description_important\">\n  Можно получить максимум 10 000 вопросов в одном ответе\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список вопросов по заданным фильтрам. Вы можете:\n  - получить данные отвеченных и неотвеченных вопросов\n  - сортировать вопросы по дате\n  - настроить пагинацию и количество вопросов в ответе\n\n<div class=\"description_important\">\n  Можно получить максимум 10 000 вопросов в одном ответе\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1Questions",
         "parameters": [
           {
@@ -4231,6 +4471,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -4252,7 +4502,7 @@
         "x-readonly-method": true
       },
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nВ зависимости от тела запроса, метод позволяет:\n  - отметить [вопрос](./user-communication#tag/questions/operation/getV1Questions) как просмотренный\n  - отклонить вопрос\n  - ответить на вопрос или отредактировать ответ\n\n<div class=\"description_important\">\nВсе ответы продавцов проходят предварительную модерацию перед публикацией\n</div>\n\n<div class=\"description_important\">\n  Отредактировать ответ на вопрос можно 1 раз в течение 60 дней после отправки ответа\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nВ зависимости от тела запроса, метод позволяет:\n  - отметить [вопрос](./customer-communication#tag/questions/operation/getV1Questions) как просмотренный\n  - отклонить вопрос\n  - ответить на вопрос или отредактировать ответ\n\n<div class=\"description_important\">\nВсе ответы продавцов проходят предварительную модерацию перед публикацией\n</div>\n\n<div class=\"description_important\">\n  Отредактировать ответ на вопрос можно 1 раз в течение 60 дней после отправки ответа\n</div>\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "patchV1Questions",
         "requestBody": {
           "content": {
@@ -4415,6 +4665,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -4478,7 +4738,7 @@
     },
     "/api/v1/questions/count": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает количество отвеченных или неотвеченных [вопросов](./user-communication#tag/questions/operation/getV1Questions) за заданный период.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает количество отвеченных или неотвеченных [вопросов](./customer-communication#tag/questions/operation/getV1Questions) за заданный период.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1QuestionsCount",
         "parameters": [
           {
@@ -4585,6 +4845,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -4618,7 +4888,7 @@
     },
     "/api/v1/questions/count-unanswered": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает общее количество неотвеченных [вопросов](./user-communication#tag/questions/operation/getV1Questions) и количество неотвеченных вопросов за сегодня.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает общее количество неотвеченных [вопросов](./customer-communication#tag/questions/operation/getV1Questions) и количество неотвеченных вопросов за сегодня.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов категории <strong>Вопросы и отзывы</strong>:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Сервисный | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый с секретом | 1 сек | 3 запроса | 333 мс | 6 запросов |\n| Базовый | 1 ч | 5 запросов | 12 мин | 1 запрос |\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов категории <strong>Вопросы и отзывы</strong>.\n\n</div>\n",
         "operationId": "getV1QuestionsCountUnanswered",
         "responses": {
           "200": {
@@ -4684,6 +4954,16 @@
                 "schema": {
                   "$ref": "#/components/schemas/responseFeedbackQuestionErr"
                 }
+              },
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
               }
             },
             "description": "<span class='response__value '>Доступ запрещён</span>"
@@ -4717,7 +4997,7 @@
     },
     "/api/v1/seller/chats": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список всех чатов продавца. По этим данным можно получить [события чатов](./user-communication#tag/buyersChat/operation/getV1SellerEvents) или [отправить сообщение покупателю](./user-communication#tag/buyersChat/operation/postV1SellerMessage).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список всех чатов продавца. По этим данным можно получить [события чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents) или [отправить сообщение покупателю](./customer-communication#tag/buyersChat/operation/postV1SellerMessage).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
         "operationId": "getV1SellerChats",
         "responses": {
           "200": {
@@ -4735,6 +5015,9 @@
           },
           "402": {
             "$ref": "#/components/responses/402"
+          },
+          "403": {
+            "$ref": "#/components/responses/403"
           },
           "429": {
             "$ref": "#/components/responses/429"
@@ -4760,11 +5043,11 @@
     },
     "/api/v1/seller/download/{id}": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает файл или изображение из сообщения по его ID.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 10 запросов | 6 мин | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает файл или изображение из сообщения по его ID.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 10 запросов | 6 мин | 1 запрос |\n</div>\n",
         "operationId": "getV1SellerDownloadId",
         "parameters": [
           {
-            "description": "ID файла, см. значение поля `downloadID` в методе [События чатов](./user-communication#tag/buyersChat/operation/getV1SellerEvents)",
+            "description": "ID файла, см. значение поля `downloadID` в методе [События чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents)",
             "in": "path",
             "name": "id",
             "required": true,
@@ -4878,6 +5161,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           },
@@ -4939,7 +5225,7 @@
     },
     "/api/v1/seller/events": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список событий всех [чатов с покупателями](./user-communication#tag/buyersChat/operation/getV1SellerChats).\n\nЧтобы получить все события:\n  1. Сделайте первый запрос без параметра `next`.\n  2. Повторяйте запрос со значением параметра `next` из ответа на предыдущий запрос, пока `totalEvents` не станет равным `0`. Это будет означать, что вы получили все события.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает список событий всех [чатов с покупателями](./customer-communication#tag/buyersChat/operation/getV1SellerChats).\n\nЧтобы получить все события:\n  1. Сделайте первый запрос без параметра `next`.\n  2. Повторяйте запрос со значением параметра `next` из ответа на предыдущий запрос, пока `totalEvents` не станет равным `0`. Это будет означать, что вы получили все события.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
         "operationId": "getV1SellerEvents",
         "parameters": [
           {
@@ -5113,6 +5399,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -5137,7 +5426,7 @@
     },
     "/api/v1/seller/message": {
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод отправляет сообщения в [чат с покупателем](./user-communication#tag/buyersChat/operation/getV1SellerChats).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один аккаунт продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод отправляет сообщения в [чат с покупателем](./customer-communication#tag/buyersChat/operation/getV1SellerChats).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Сервисный | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый с секретом | 10 сек | 10 запросов | 1 сек | 10 запросов |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
         "operationId": "postV1SellerMessage",
         "requestBody": {
           "content": {
@@ -5158,7 +5447,7 @@
                     "type": "string"
                   },
                   "replySign": {
-                    "description": "Подпись чата. Можно получить из [информации по чату](./user-communication#tag/buyersChat/operation/getV1SellerChats) или [данных события](./user-communication#tag/buyersChat/operation/getV1SellerEvents), если в событии есть поле `\"isNewChat\": true`.\n",
+                    "description": "Подпись чата. Можно получить из [информации по чату](./customer-communication#tag/buyersChat/operation/getV1SellerChats) или [данных события](./customer-communication#tag/buyersChat/operation/getV1SellerEvents), если в событии есть поле `\"isNewChat\": true`.\n",
                     "maxLength": 255,
                     "type": "string"
                   }
@@ -5180,7 +5469,8 @@
                   "errors": [],
                   "result": {
                     "addTime": 1712848270018,
-                    "chatID": "1:641b623c-5c0e-295b-db03-3d5b4d484c32"
+                    "chatID": "1:641b623c-5c0e-295b-db03-3d5b4d484c32",
+                    "sign": ""
                   }
                 },
                 "schema": {
@@ -5278,6 +5568,9 @@
           "402": {
             "$ref": "#/components/responses/402"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -5308,32 +5601,32 @@
   ],
   "tags": [
     {
-      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов общения с покупателями вы можете работать с:\n  1. [Вопросами](./user-communication#tag/questions) и [отзывами](./user-communication#tag/feedbacks) покупателей\n  2. [Закреплёнными отзывами](./user-communication#tag/pinnedFeedbacks)\n  3. [Чатами с покупателями](./user-communication#tag/buyersChat)\n  4. [Заявками покупателей на возврат](./user-communication#tag/buyersReturns)\n\nВы можете протестировать методы общения с покупателями в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/Voprosy-i-otzyvy) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n\n\n</div>",
+      "description": "<div class=\"api-description\">\n\n<div class=\"description_important\">\n  Узнать больше об общении с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/category/f7f6c465-dd12-422d-80a0-a6d9562115d5?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\n<div class=\"api-block\">\n\nС помощью методов этого раздела вы можете:\n  - работать с [вопросами](./customer-communication#tag/questions) и [отзывами](./customer-communication#tag/feedbacks) покупателей\n  - управлять [закреплёнными отзывами](./customer-communication#tag/pinnedFeedbacks)\n  - отвечать в [чатах с покупателями](./customer-communication#tag/buyersChat) и получать информацию о них\n  - получать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns) и отвечать на них\n\nПротестировать методы общения с покупателями вы можете в [песочнице](/sandbox). Также в песочнице доступны [специальные методы](/docs/openapi-other/sandbox-environment#tag/questionsAndFeedbacks) для управления тестовыми вопросами и отзывами\n\n</div>\n\n\n<div class=\"description_ref\">\n  Узнать, как использовать методы в бизнес-кейсах, можно в <a href=\"/knowledge-base/articles/019d49a4-0b26-7620-8d0b-e3050b7cd01d/obshchenie-s-pokupateliami\">инструкции</a> по работе с разделом <strong>Общение с покупателями</strong>\n</div>\n\n\n\n</div>",
       "name": "Общение с покупателями",
       "x-traitTag": true
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о вопросах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-81?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\nМетоды для получения вопросов:\n  1. [Непросмотренные отзывы и вопросы](./user-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  2. [Неотвеченные вопросы](./user-communication#tag/questions/operation/getV1QuestionsCountUnanswered)\n  3. [Количество вопросов](./user-communication#tag/questions/operation/getV1QuestionsCount)\n  4. [Список вопросов](./user-communication#tag/questions/operation/getV1Questions)\n\n  Вы можете получить [один вопрос по его ID](./user-communication#tag/questions/operation/getV1Question) и [работать с полученными вопросами](./user-communication#tag/questions/operation/patchV1Questions).\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о вопросах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-81?goBackOption=prevRoute&categoryId=30817062-14cc-4a82-bc78-3600c2b0685b\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить:\n  - [непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  - [неотвеченные вопросы](./customer-communication#tag/questions/operation/getV1QuestionsCountUnanswered)\n  - [количество вопросов](./customer-communication#tag/questions/operation/getV1QuestionsCount)\n  - [список вопросов](./customer-communication#tag/questions/operation/getV1Questions)\n  - [один вопрос по его ID](./customer-communication#tag/questions/operation/getV1Question)\n\nТакже вы можете [обрабатывать](./customer-communication#tag/questions/operation/patchV1Questions) полученные вопросы.\n",
       "name": "questions",
       "x-displayName": "Вопросы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше об отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-79?goBackOption=prevRoute&categoryId=3c971375-9939-45e8-ab82-376019be8942\">справочном центре</a>\n</div>\n\nМетоды для получения отзывов:\n  1. [Непросмотренные отзывы и вопросы](./user-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  2. [Необработанные отзывы](./user-communication#tag/feedbacks/operation/getV1FeedbacksCountUnanswered)\n  3. [Количество отзывов](./user-communication#tag/feedbacks/operation/getV1FeedbacksCount)\n  4. [Список отзывов](./user-communication#tag/feedbacks/operation/getV1Feedbacks)\n  5. [Список архивных отзывов](./user-communication#tag/feedbacks/operation/getV1FeedbacksArchive)\n\nВы можете получить товар [один отзыв по его ID](./user-communication#tag/feedbacks/operation/getV1Feedback) и работать с полученными вопросами через методы:\n  1. [Ответить на отзыв](./user-communication#tag/feedbacks/operation/postV1FeedbacksAnswer)\n  1. [Отредактировать ответ на отзыв](./user-communication#tag/feedbacks/operation/patchV1FeedbacksAnswer)\n  1. [Возврат товара по ID отзыва](./user-communication#tag/feedbacks/operation/postV1FeedbacksOrderReturn)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше об отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-79?goBackOption=prevRoute&categoryId=3c971375-9939-45e8-ab82-376019be8942\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете получить:\n  - [непросмотренные отзывы и вопросы](./customer-communication#tag/questions/operation/getV1NewFeedbacksQuestions)\n  - [необработанные отзывы](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCountUnanswered)\n  - [количество отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksCount)\n  - [список отзывов](./customer-communication#tag/feedbacks/operation/getV1Feedbacks)\n  - [один отзыв по его ID](./customer-communication#tag/feedbacks/operation/getV1Feedback)\n  - [список архивных отзывов](./customer-communication#tag/feedbacks/operation/getV1FeedbacksArchive)\n\nТакже вы можете:\n  - [ответить на отзыв](./customer-communication#tag/feedbacks/operation/postV1FeedbacksAnswer)\n  - [отредактировать ответ на отзыв](./customer-communication#tag/feedbacks/operation/patchV1FeedbacksAnswer)\n  - [вернуть товар по ID отзыва](./customer-communication#tag/feedbacks/operation/postV1FeedbacksOrderReturn)\n",
       "name": "feedbacks",
       "x-displayName": "Отзывы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о закреплённых отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/pinned-reviews?categoryId=3c971375-9939-45e8-ab82-376019be8942&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью этих методов вы можете:\n  1. [Получить список закреплённых и откреплённых отзывов](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1Pins)\n  2. [Закрепить отзывы](./user-communication#tag/pinnedFeedbacks/operation/postFeedbacksV1Pins). Метод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**\n  3. [Открепить отзывы](./user-communication#tag/pinnedFeedbacks/operation/deleteFeedbacksV1Pins)\n  4. [Получить количество закреплённых и откреплённых отзывов](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1PinsCount)\n  5. [Получить лимиты закреплённых отзывов по подписке и тарифной опции](./user-communication#tag/pinnedFeedbacks/operation/getFeedbacksV1PinsLimits)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization\">токен</a> для категории <strong>Вопросы и отзывы</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о закреплённых отзывах можно в <a href=\"https://seller.wildberries.ru/instructions/ru/ru/material/pinned-reviews?categoryId=3c971375-9939-45e8-ab82-376019be8942&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете:\n  - [получить список закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1Pins)\n  - [закрепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/postV1Pins). Метод доступен по [подписке Джем](https://seller.wildberries.ru/monetization/jam) или c [тарифной опцией](https://seller.wildberries.ru/tariff-constructor) **Закрепление отзыва**\n  - [открепить отзывы](./customer-communication#tag/pinnedFeedbacks/operation/deleteV1Pins)\n  - [получить количество закреплённых и откреплённых отзывов](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsCount)\n  - [получить лимиты закреплённых отзывов по подписке и тарифной опции](./customer-communication#tag/pinnedFeedbacks/operation/getV1PinsLimits)\n",
       "name": "pinnedFeedbacks",
       "x-displayName": "Закреплённые отзывы"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Чат с покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о чате с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-76?goBackOption=prevRoute&categoryId=62727f31-fac5-477a-9e6e-4789aff9de2e\">справочном центре</a>\n</div>\n\nЧат позволяет продавцам и покупателям общаться напрямую.\n<br>Покупатели могут обращаться с вопросами по товарам или претензиями. Рекомендуем отвечать на сообщения в чате в течение 10 дней.\n\n<br><br>Чат всегда начинает покупатель. В одном чате можно общаться только с одним покупателем.\n\n<div class=\"description_important\">\n  Обработка заявок на возврат товара доступна только в <a class=\"link\" target=\"_blank\" href=\"https://seller.wildberries.ru/chat-with-clients\">веб-версии чатов с покупателями</a>.\n</div>\n\nРабота с чатами:\n  1. [Получите список чатов](./user-communication#tag/buyersChat/operation/getV1SellerChats). Сохраните ID чатов в своей базе данных — это позволит обновлять информацию о чатах при получении событий.\n  2. [Получите события чатов](./user-communication#tag/buyersChat/operation/getV1SellerEvents): сообщения. У новых чатов значение поля `isNewChat` будет `true`.\n  3. [Отправляйте сообщения в чат](./user-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Чат с покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о чате с покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-76?goBackOption=prevRoute&categoryId=62727f31-fac5-477a-9e6e-4789aff9de2e\">справочном центре</a>\n</div>\n\nЧат позволяет продавцам и покупателям общаться напрямую.\n<br>Покупатели могут обращаться с вопросами по товарам или претензиями. Рекомендуем отвечать на сообщения в чате в течение 10 дней.\n\n<br><br>Чат всегда начинает покупатель. В одном чате можно общаться только с одним покупателем.\n\n<div class=\"description_important\">\n  Обработка заявок на возврат товара доступна только в <a class=\"link\" target=\"_blank\" href=\"https://seller.wildberries.ru/chat-with-clients\">веб-версии чатов с покупателями</a>.\n</div>\n\nС помощью методов чатов с покупателями вы можете:\n  - [получать списки чатов](./customer-communication#tag/buyersChat/operation/getV1SellerChats). Сохраняйте ID чатов в своей базе данных — это позволит обновлять информацию о чатах при получении событий\n  - [получать события чатов](./customer-communication#tag/buyersChat/operation/getV1SellerEvents) — сообщения. У новых чатов значение поля `isNewChat` будет `true`\n  - [отправлять сообщения в чат](./customer-communication#tag/buyersChat/operation/postV1SellerMessage)\n",
       "name": "buyersChat",
       "x-displayName": "Чат с покупателями"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Возвраты покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о возвратах покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-102?categoryId=8499952e-79d5-4be4-9c75-4aa29e0eb146&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью этих методов вы можете:\n  1. Отслеживать [заявки покупателей на возврат](./user-communication#tag/buyersReturns/operation/getV1Claims)\n  2. [Отвечать на заявки](./user-communication#tag/buyersReturns/operation/patchV1Claim)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Возвраты покупателями</strong>\n</div>\n\n<div class=\"description_important\">\n  Узнать больше о возвратах покупателями можно в <a href=\"https://seller.wildberries.ru/instructions/material/A-102?categoryId=8499952e-79d5-4be4-9c75-4aa29e0eb146&goBackOption=prevRoute\">справочном центре</a>\n</div>\n\nС помощью методов этого подраздела вы можете:\n  - отслеживать [заявки покупателей на возврат](./customer-communication#tag/buyersReturns/operation/getV1Claims)\n  - [отвечать на заявки](./customer-communication#tag/buyersReturns/operation/patchV1Claim)\n",
       "name": "buyersReturns",
       "x-displayName": "Возвраты покупателями"
     }

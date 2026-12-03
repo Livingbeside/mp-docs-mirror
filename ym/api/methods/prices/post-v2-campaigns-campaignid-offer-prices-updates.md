@@ -13,13 +13,15 @@ tags:
   - laas
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
-deprecated: false
-content_sha: bef071bd9d32adfd
+deprecated: true
+content_sha: 691f5dd9803b45ac
 ---
 
 # Установка цен на товары в конкретном магазине
 
 `POST /v2/campaigns/{campaignId}/offer-prices/updates`
+
+> ⚠️ Метод помечен как **deprecated**.
 
 {% include notitle [access](../../_auto/method_scopes/updatePrices.md) %}
 
@@ -29,7 +31,7 @@ content_sha: bef071bd9d32adfd
 
 Вам доступен этот метод, если в кабинете продавца на Маркете есть возможность установить уникальные цены в отдельных магазинах. Как это проверить — в методе [POST v2/businesses/{businessId}/settings](../../reference/businesses/getBusinessSettings.md) в параметре `onlyDefaultPrice` возвращается значение `false`.
 
-В ином случае используйте метод управления ценами, которые действуют во всех магазинах, — [POST v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md).
+Если доступны только общие цены, используйте [POST v3/businesses/{businessId}/offer-prices/update](../../reference/prices/updateOfferPrices.md). Передайте товар без `campaignId` в элементе `offers`.
 
 {% endnote %}
 

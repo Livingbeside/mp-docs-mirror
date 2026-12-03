@@ -3,13 +3,13 @@ title: Ставка НДС
 api: wb-work-with-products
 method: GET
 path: /content/v2/directory/vat
-operation_id: get-content-v2-directory-vat
+operation_id: getV2DirectoryVat
 tags:
   - categoriesSubcategoriesAndCharacteristics
 spec_version: items
 source: "https://dev.wildberries.ru/docs/openapi/work-with-products"
 deprecated: false
-content_sha: 51012b605daea2ae
+content_sha: f1e737145a9485d6
 ---
 
 # Ставка НДС
@@ -18,9 +18,9 @@ content_sha: 51012b605daea2ae
 
 Описание метода
 
-Метод возвращает возможные значения [характеристики](./work-with-products#tag/categoriesSubcategoriesAndCharacteristics/paths/~1content~1v2~1object~1charcs~1%7BsubjectId%7D/get) предмета `Ставка НДС`.
+Метод возвращает возможные значения [характеристики](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectCharcsSubjectId) предмета `Ставка НДС`.
 
-Лимит запросов на один аккаунт продавца для методов Характеристик:
+Лимит запросов на один профиль продавца для методов Характеристик:
 
 | Тип | Период | Лимит | Интервал | Всплеск |
 | --- | --- | --- | --- | --- |
@@ -43,14 +43,14 @@ content_sha: 51012b605daea2ae
 
 - `data` — array[string]
 - `error` — boolean. Флаг наличия ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **400** — Неправильный запрос
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — object. Дополнительные ошибки
 
 **401** — Не авторизован
@@ -68,7 +68,7 @@ content_sha: 51012b605daea2ae
 
 - `data` — object. Данные ошибки
 - `error` — boolean. Флаг ошибки
-- `errorText` — string. Текст ошибки
+- `errorText` — string. Описание ошибки
 - `additionalErrors` — string. Дополнительные ошибки
 
 **429** — Слишком много запросов

@@ -2,8 +2,8 @@
 title: Установка цен на товары для всех магазинов
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md"
-fetched_at: "2026-12-02T02:52:02Z"
-content_sha: 2d05605da0937dd5
+fetched_at: "2026-12-03T03:15:18Z"
+content_sha: ca27c8fc51249b4e
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateBusinessPrices.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 <!-- source: ru/api/prices/updateBusinessPrices.md -->
 <div class="openapi">
@@ -30,6 +30,8 @@ alternate:
 # Установка цен на товары для всех магазинов
 
 <!-- markdownlint-disable-file -->
+
+[Deprecated](*Deprecated){.openapi-deprecated}
 
 {% list tabs %}
 
@@ -44,6 +46,12 @@ alternate:
   * all-methods — Полное управление кабинетом
 
   {% endcut %}
+
+  {% note warning "Метод устарел, с 2 мая 2027 будет работать нестабильно и будет отключен 2 июня 2027." %}
+
+  Вместо него используйте [POST v3/businesses/{businessId}/offer-prices/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/prices/updateOfferPrices.md).
+
+  {% endnote %}
   <!-- endsource: ru/_auto/method_scopes/updateBusinessPrices.md -->
   
   Устанавливает цены, которые действуют во всех магазинах. Чтобы получить рекомендации Маркета, касающиеся цен, выполните запрос [POST v2/businesses/{businessId}/offers/recommendations](https://yandex.ru/dev/market/partner-api/doc/ru/reference/offers/getOfferRecommendations.md).
@@ -1273,7 +1281,7 @@ alternate:
                       maximum: 100000000
                       exclusiveMinimum: true
     $defs:
-      /home/sandbox/.ya/build/build_root/8zab/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
+      /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
         type: string
         description: |
           Коды валют:

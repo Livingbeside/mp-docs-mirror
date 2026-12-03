@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 29714b5bea01fa02
+content_sha: 78e36f0f98b6d007
 ---
 
 # Список товаров, находящихся в карантине по цене в кабинете
@@ -24,7 +24,7 @@ content_sha: 29714b5bea01fa02
 
 Возвращает список товаров, которые находятся в карантине по цене, установленной для всех магазинов кабинета.
 
-Проверьте цену каждого из товаров, который попал в карантин. Если ошибки нет и цена правильная, подтвердите ее с помощью запроса [POST v2/businesses/{businessId}/price-quarantine/confirm](../../reference/price-quarantine/confirmBusinessPrices.md). Если цена в самом деле ошибочная, установите верную с помощью запроса [POST v2/businesses/{businessId}/offer-prices/updates](../../reference/prices/updateBusinessPrices.md).
+Проверьте цену каждого из товаров, который попал в карантин. Если ошибки нет и цена правильная, подтвердите ее с помощью запроса [POST v2/businesses/{businessId}/price-quarantine/confirm](../../reference/price-quarantine/confirmBusinessPrices.md). Если цена в самом деле ошибочная, установите верную с помощью запроса [POST v3/businesses/{businessId}/offer-prices/update](../../reference/prices/updateOfferPrices.md). Для общей цены не передавайте `campaignId` в элементе `offers`.
 
 {% note info "Что такое карантин?" %}
 

@@ -2,8 +2,8 @@
 title: Работа со складами
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/warehouses.md"
-fetched_at: "2026-12-02T02:51:40Z"
-content_sha: 04595ac2b789bec5
+fetched_at: "2026-12-03T03:14:00Z"
+content_sha: 85352e5779bf371e
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/warehouses.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22418138
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
 
 # Работа со складами
 
@@ -117,7 +117,7 @@ sequenceDiagram
 
 Если в ответе у склада:
 
-* Нет параметра `groupInfo` — он не находится в группе. Передайте остатки, указав идентификатор кампании того магазина, который связан со складом.
+* Нет параметра `groupInfo` — это самостоятельный склад. При передаче остатков укажите `id` этого склада в поле `partnerWarehouseId`
 * Вернулся параметр `groupInfo` — склад объединен в группу. Склады с одинаковым `id` в `WarehouseGroupInfoDTO` входят в одну группу. Передайте остатки, указав идентификатор кампании любого магазина в этой группе.
 
 [Как передать остатки](https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/stocks.md)
