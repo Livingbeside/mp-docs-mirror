@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /seller-rating/subscription-premium-plus
 source: "https://seller-edu.ozon.ru/libra/seller-rating/subscription-premium-plus"
-updated: "2026-12-01 08:24:29"
+updated: "2026-12-03 13:38:17"
 doc_id: 1954
-fetched_at: "2026-12-02T02:48:40Z"
-content_sha: de3b6daa085dd9b5
+fetched_at: "2026-12-04T02:44:15Z"
+content_sha: 6ab1fb300c66e2c3
 ---
 
 # Подписка Premium Plus
@@ -45,7 +45,7 @@ Premium Plus — это подписка для продавцов, которы
 | Инструменты кабинета бренда по подписке Premium Brand. Для этого нужно подать заявку на представительство и загрузить подтверждающие документы. Если пройдёте проверку, получите доступ к функционалу личного кабинета. | *−* | ✔ |
 | **Аналитика в подписках от ООО «Озон Технологии»** |  |  |
 | Данные об оборотах ближайших конкурентов и лидера в вашей категории — в расширенном отчёте [«Конкуренты»](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position). | Сравнение до 2 конкурентов. | Сравнение до 8 конкурентов. |
-| Доступ к программному обеспечению «Расширенная Аналитика»: [Продажи моих товаров](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/charts);[Акции](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/promo?tag=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0);[Тренды](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/trends?tag=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0&page=2);[Конкуренты](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position);[Распродано](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/rasprodano). | В базовой конфигурации, для 2 сотрудников с ролью «[Аналитик](https://seller-edu.ozon.ru/libra/personal-account/user-management#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%82-%D1%80%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5)». | В расширенной конфигурации, для всех сотрудников. |
+| Доступ к программному обеспечению «Расширенная Аналитика»: [Продажи моих товаров](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/prodaji/grafiki);[Акции](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/promo?tag=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0);[Тренды](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/trends?tag=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0&page=2);[Конкуренты](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position);[Распродано](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/rasprodano). | В базовой конфигурации, для 2 сотрудников с ролью «[Аналитик](https://seller-edu.ozon.ru/libra/personal-account/user-management#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%82-%D1%80%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5)». | В расширенной конфигурации, для всех сотрудников. |
 | [Аналитика витрин магазина](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/analitika-vitrin). | ✔ | ✔ |
 
 # Сколько стоит подписка Premium Plus

@@ -8,21 +8,17 @@ tags:
   - FBS
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
-deprecated: true
-content_sha: 80d52399ad588818
+deprecated: false
+content_sha: de72272fe5808eca
 ---
 
 # Напечатать этикетку
 
 `POST /v2/posting/fbs/package-label`
 
-> ⚠️ Метод помечен как **deprecated**.
-
 C 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
 
 [Подробнее о новых этикетках в Базе знаний продавца](https://seller-edu.ozon.ru/libra/fbs/logistics-settings/metody#тестовыи-формат-этикетки)
-
-С 2 ноября 2026 года метод будет отключён. Переключитесь на [/v3/posting/fbs/package-label/create](#operation/PostingFbsPackageLabelCreate) и [/v2/posting/fbs/package-label/get](#operation/PostingFbsPackageLabelGet).
 
 Если вы работаете по схеме rFBS или rFBS Express, изучите процесс печати этикетки в [Базе знаний продавца](https://seller-edu.ozon.ru/rfbs/scheme-of-work).
 

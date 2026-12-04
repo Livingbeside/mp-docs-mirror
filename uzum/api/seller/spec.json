@@ -103,6 +103,12 @@
             "format": "int64",
             "type": "integer"
           },
+          "length": {
+            "description": "Длина этикетки (горизонтальная сторона), мм",
+            "example": 30.0,
+            "format": "double",
+            "type": "number"
+          },
           "printType": {
             "description": "Тип печати",
             "type": "string"
@@ -110,6 +116,12 @@
           "title": {
             "description": "Название размера этикетки",
             "type": "string"
+          },
+          "width": {
+            "description": "Ширина этикетки (вертикальная сторона), мм",
+            "example": 20.0,
+            "format": "double",
+            "type": "number"
           }
         },
         "type": "object"

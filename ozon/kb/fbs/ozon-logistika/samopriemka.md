@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/samopriemka
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/samopriemka"
-updated: "2026-12-02 11:20:14"
+updated: "2026-12-03 12:12:55"
 doc_id: 1780
-fetched_at: "2026-12-03T02:55:38Z"
-content_sha: 879a943039df3907
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: 8bc063de431afe20
 ---
 
 # Самоприёмка отправлений
@@ -141,6 +141,8 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Невинномысск — Приозёрная (СЦ)](/fbs/punkty-priema/regiony#%D0%BD%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA-%D0%BF%D1%80%D0%B8%D0%BE%D0%B7%D1%91%D1%80%D0%BD%D0%B0%D1%8F-%D1%81%D1%86)
 
 [Нижневартовск — Западная (СЦ)](/fbs/punkty-priema/regiony#%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B2%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D1%81%D0%BA-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F%C2%A0-%D1%81%D1%86)
+
+[Нижневартовск — Индустриальная (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#нижневартовск-индустриальная-сц)
 
 [Нижний Новгород — Московское (СЦ)](/fbs/punkty-priema/regiony#нижнии-новгород-московское-сц)
 

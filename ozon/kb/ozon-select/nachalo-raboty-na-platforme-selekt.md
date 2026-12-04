@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-select/nachalo-raboty-na-platforme-selekt
 source: "https://seller-edu.ozon.ru/libra/ozon-select/nachalo-raboty-na-platforme-selekt"
-updated: "2026-11-26 12:40:29"
+updated: "2026-12-03 13:34:41"
 doc_id: 35558
-fetched_at: "2026-11-27T02:44:47Z"
-content_sha: af8da232f7a15efa
+fetched_at: "2026-12-04T02:44:15Z"
+content_sha: 180f4852e08f1844
 ---
 
 # Начало работы на платформе Селект
@@ -80,7 +80,7 @@ Ozon Селект — это приложение для покупателей,
 
 Обеспечительный платёж
 
-1. [Внесите](https://seller-edu.ozon.ru/obsolete/obespechitelnyi-platj) обеспечительный платёж отдельно по каждому бренду.
+1. [Внесите](https://seller-edu.ozon.ru/finances-documents/calculations-documents/work-with-finance#обеспечительные-платежи) обеспечительный платёж отдельно по каждому бренду.
   Если товар окажется контрафактным или неоригинальным, можем удержать часть или всю сумму платежа.
   Если обеспечительный платёж будет израсходован, ограничим доступ к платформе Селект и скроем товары c нее. Повторно внести платёж будет нельзя как минимум в течени года.
 2. Напишите в [поддержку](https://seller.ozon.ru/app/messenger?channel=SCRM): **Платформа Селект → Как получить доступ → Подать заявку на доступ**, сообщите, что выполнили все требования и хотите начать продавать на Селект.  Дождитесь проверки — если всё в порядке, откроем доступ.

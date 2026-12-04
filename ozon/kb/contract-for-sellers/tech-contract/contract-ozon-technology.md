@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /contract-for-sellers/tech-contract/contract-ozon-technology
 source: "https://seller-edu.ozon.ru/libra/contract-for-sellers/tech-contract/contract-ozon-technology"
-updated: "2026-11-19 11:07:11"
+updated: "2026-12-03 16:52:17"
 doc_id: 80024
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: 4820c674e7fdf101
+fetched_at: "2026-12-04T02:44:15Z"
+content_sha: e87a7f76f5a2240c
 ---
 
 # Договор возмездного оказания услуг Озон Технологий
@@ -16,7 +16,7 @@ _Главная / Договоры для Продавцов на платфор
 
 Русский
 
-Эта редакция действует с 4 декабря 2026 года. Мы заранее публикуем изменения в договоре. Если правила на этой странице ещё не вступили в силу, смотрите[ действующую версию](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/arhiv-contract-ozon-technology).
+Эта редакция действует с 7 декабря 2026 года. Мы заранее публикуем изменения в договоре. Если правила на этой странице ещё не вступили в силу, смотрите[ действующую версию](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/arhiv-contract-ozon-technology).
 
 Настоящий Договор возмездного оказания услуг (далее — «Договор») заключается между ООО «Озон Технологии» (далее — «Исполнитель») и Заказчиком на изложенных ниже условиях.
 
@@ -36,6 +36,8 @@ _Главная / Договоры для Продавцов на платфор
 
 ## 2. Заключение и изменение договора
 
+Действует с 7 декабря 2026 года.
+
 **2.1.** Договор заключается путём акцепта Заказчиком его условий. Акцептом признаётся совершение Заказчиком любого из следующих действий:
 
 проставление отметки (галочки) о согласии с условиями Договора;
@@ -45,6 +47,8 @@ _Главная / Договоры для Продавцов на платфор
 продолжение использования действующей заказанной услуги, заказанной в рамках Договора для Продавцов на Платформе Ozon, только если Заказчик не выразил явного несогласия путем направления Уведомления Ozon;
 
 Активация Личного кабинета Заказчика.
+
+Акцепт настоящего Договора может быть совершён Заказчиком как непосредственно на Сайте Ozon, так и на информационных ресурсах партнёров Исполнителя. Вне зависимости от ресурса, на котором совершён акцепт, права и обязанности по Договору возникают непосредственно между Исполнителем и Заказчиком.
 
 **2.2.** Акцепт означает полное и безоговорочное принятие Заказчиком всех условий Договора.
 
@@ -88,7 +92,7 @@ _Главная / Договоры для Продавцов на платфор
 
 **2.7.6. **Расторжение Договора осуществляется до последнего календарного дня отчетного периода, следующего за отчетным периодом, в котором было направлено Уведомление, в следующем порядке:
 
-(а) Стороны подписывают Акт сверки и при необходимости осуществляют окончательные взаиморасчеты. Если в течение 3 рабочих дней с даты направления Акта сверки Заказчик не подписал и/или не отправил Исполнителю его оригинал, то Акт сверки считается согласованным в редакции Исполнителя. Исполнитель вправе не направлять Акт сверки при наличии у Заказчика дебиторской задолженности перед Исполнителем.
+Стороны подписывают Акт сверки и при необходимости осуществляют окончательные взаиморасчеты. Если в течение 3 рабочих дней с даты направления Акта сверки Заказчик не подписал и/или не отправил Исполнителю его оригинал, то Акт сверки считается согласованным в редакции Исполнителя. Исполнитель вправе не направлять Акт сверки при наличии у Заказчика дебиторской задолженности перед Исполнителем.
 
 Договор сохраняет свое действие в той части, в которой это применимо, до момента окончательного расчета между Сторонами.
 
@@ -226,7 +230,7 @@ _Главная / Договоры для Продавцов на платфор
 
 ## 6. Приостановление и отказ в оказании услуг
 
-Действует с 4 декабря 2026 года.
+Действует с 7 декабря 2026 года.
 
 **6.1.** Исполнитель вправе приостановить оказание любой из Услуг без применения к нему мер ответственности, если:
 
@@ -509,9 +513,13 @@ _Главная / Договоры для Продавцов на платфор
 
 **Группа компаний Ozon** — все компании, в которых Международная компания публичное акционерное общество «Oзон» (МКПАО «Озон») прямо или косвенно владеет контрольным пакетом голосов (долей, акций). Для целей Договора это определение, где это применимо, означает как ГК Ozon в целом, так и каждую компанию ГК Ozon в отдельности.
 
-**Договор **—** **настоящий документ, регулирующий отношения Сторон в рамках возмездного оказания Исполнителем Услуг и заключаемый путём акцепта Заказчиком его условий. Договор включает Общие положения, Приложения, специальные условия (при их согласовании Сторонами), а также условия, согласованные Заказчиком через Личный кабинет. Договор не является публичным договором. Актуальная редакция Договора размещена по адресу: [https://seller-edu.ozon.ru/libra/contract-for-sellers/tech-contract/contract-ozon-technology](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/contract-ozon-technology).
+Действует с 7 декабря 2026 года.
 
-**Договор для Продавцов товаров на Платформе Ozon** — это договор, который заключен (акцептован) конкретным Заказчиком, в частности: Общие условия сотрудничества с Ozon, размещённые Ozon по адресу [https://seller-edu.ozon.ru/libra/contract-for-sellers/general-terms/general-terms-of-partnership](https://seller-edu.ozon.ru/contract-for-sellers/general-terms/general-terms-of-partnership), в том числе (но не ограничиваясь) раздел «Личный кабинет» (далее — «Общие условия сотрудничества с Ozon») — для Заказчиков из РФ; Договор на размещение товаров на Платформе Ozon (СНГ), размещенный по адресу: [https://cishelp.ozon.com/contracts-for-sellers/dogovor](https://cishelp.ozon.com/contracts-for-sellers/dogovor) — для Заказчиков из стран СНГ; Договор на размещение товаров из-за рубежа на Платформе Ozon (кроссбордер), размещенный по адресу: [https://global-help.ozon.com/contracts-for-sellers/dogovor/?country=CN](https://global-help.ozon.com/contracts-for-sellers/dogovor/?country=CN) – для Заказчиков из иных стран.
+**Договор** - настоящий документ, регулирующий отношения Сторон в рамках возмездного оказания Исполнителем Услуг и заключаемый путём акцепта Заказчиком его условий. Договор включает Общие положения, Приложения, специальные условия (при их согласовании Сторонами), а также условия, согласованные Заказчиком через Личный кабинет. Договор не является публичным договором. Актуальная редакция Договора размещена по адресу: [https://seller-edu.ozon.ru/libra/contract-for-sellers/tech-contract/contract-ozon-technology](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/contract-ozon-technology). Текст настоящего Договора, а также информация о нём могут быть размещены на сайтах партнёров Исполнителя, которые оказывают услуги Исполнителю по привлечению Заказчиков и по их информированию, в том числе об условиях Договора.
+
+Действует с 7 декабря 2026 года.
+
+**Договор для Продавцов товаров на Платформе Ozon** - это договор, который заключен (акцептован) конкретным Заказчиком, в частности: Общие условия сотрудничества с Ozon, размещённые Ozon по адресу [https://seller-edu.ozon.ru/libra/contract-for-sellers/general-terms/general-terms-of-partnership](https://seller-edu.ozon.ru/contract-for-sellers/general-terms/general-terms-of-partnership), в том числе (но не ограничиваясь) раздел «Личный кабинет» (далее - «Общие условия сотрудничества с Ozon») - для Заказчиков из РФ; Договор на размещение товаров на Платформе Ozon (СНГ), размещенный по адресу: [https://cishelp.ozon.com/contracts-for-sellers/dogovor](https://cishelp.ozon.com/contracts-for-sellers/dogovor) - для Заказчиков из стран СНГ; договор на размещение товаров на Платформе Ozon с Заказчиками из иных стран, размещённый на Сайте Ozon или сайте партнеров Ozon. Текст Договора для Продавцов товаров на Платформе Ozon, а также информация о нём могут быть размещены на сайтах партнёров Ozon, которые оказывают услуги по привлечению Заказчиков на Платформу Ozon и по их информированию, в том числе об условиях Договора для Продавцов товаров на Платформе Ozon.
 
 **Заказчик **—** **юридическое лицо, индивидуальный предприниматель, самозанятый, которые ознакомились с настоящим Договором и приняли его путём акцепта в порядке, предусмотренном разделом «Заключение и изменение Договора». Для целей применения отдельных условий настоящего Договора Заказчики разделяются на: Заказчики-резиденты — Заказчики, зарегистрированные в соответствии с законодательством Российской Федерации; Заказчики-нерезиденты — Заказчики, зарегистрированные в соответствии с законодательством иного государства, отличного от Российской Федерации.
 
@@ -519,7 +527,9 @@ _Главная / Договоры для Продавцов на платфор
 
 **Исполнитель **—** **ООО «Озон Технологии» (ОГРН 1197746313940), являющееся оператором рекламной системы в соответствии с Федеральным законом от 13.03.2006 № 38-ФЗ «О рекламе». Исполнитель оказывает Заказчику Услуги на основании Договора, заключаемого путём акцепта настоящего Договора. По тексту настоящего Договора Исполнитель также может именоваться «ОТ».
 
-**Ozon** — ООО «Интернет Решения» (ОГРН 1027739244741).
+Действует с 7 декабря 2026 года.
+
+**Ozon** — ООО «Интернет Решения» (ОГРН 1027739244741), именуемое также Платформа.
 
 **Личный кабинет (ЛК) **—** **личный кабинет Заказчика, предназначенный для самостоятельного оформления Заявок, заказа и управления Услугами и получения отчётности. ЛК доступен через Сайт Ozon, а также через мобильное приложение «Ozon Seller», функционирующее на операционных системах, поддерживаемых Ozon.
 
@@ -568,6 +578,8 @@ _Главная / Договоры для Продавцов на платфор
 
 ## 2. Порядок предоставления доступа и стоимость
 
+Действует с 7 декабря 2026 года.
+
 **2.1.** Доступ к ПО предоставляется через функционал Личного кабинета при наличии активной подписки на выбранный тариф.
 
 Исполнитель прекращает оказывать Услуги в момент окончания срока действия подписки, если она не была продлена Заказчиком.
@@ -576,7 +588,7 @@ _Главная / Договоры для Продавцов на платфор
 
 В случае, если был выбран вариант оказания услуг по подписке по тарифу, где часть услуг оказывает ООО «Интернет Решения», отказ от такой подписки будет означать прекращение оказания услуг Исполнителем и Ozon одновременно.
 
-**2.2.** Стоимость услуг и иные условия оплаты указаны по [ссылке](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/tarify-po-uslugam-ozon-tehnologii) для Заказчиков из РФ, по [ссылке](https://cishelp.ozon.by/commissions/legal/ozon-tech-tariffs) для Заказчиков из стран СНГ, по [ссылке](https://global-help.ozon.com/commissions/ozon-technology-fees?region=CHN) для Заказчиков из других стран.
+**2.2. **Стоимость услуг и иные условия оплаты указаны по [ссылке](https://seller-edu.ozon.ru/libra/commissions-tariffs/legal-information/tarify-po-uslugam-ozon-tehnologii) для Заказчиков из РФ, по [ссылке](https://cishelp.ozon.by/commissions/legal/ozon-tech-tariffs) для Заказчиков из стран СНГ, в договоре возмездного оказания услуг с Заказчиками из иных стран, размещённом на Сайте Ozon или сайте партнеров Исполнителя.
 
 **Услуга Аналитика Lite**
 
@@ -586,7 +598,7 @@ _Главная / Договоры для Продавцов на платфор
 
 Подробные условия и описание функций для Заказчиков из стран СНГ [на странице](https://cishelp.ozon.by/promotion/subscriptions/premium-lite?__rr=1).
 
-Подробные условия и описание функций для Заказчиков из других стран [на странице](https://global-help.ozon.com/promotion/subscriptions/premium-lite-global?region=CHN).
+Подробные условия и описание функций для Заказчиков из иных стран указаны в договоре возмездного оказания услуг с Заказчиками из иных стран, размещённом на Сайте Ozon или сайте партнеров Исполнителя.
 
 **Услуга Аналитика Premium**
 
@@ -596,7 +608,7 @@ _Главная / Договоры для Продавцов на платфор
 
 Подробные условия и описание функций для Заказчиков из стран СНГ [на странице](https://cishelp.ozon.by/promotion/subscriptions/analytics-premium).
 
-Подробные условия и описание функций для Заказчиков из других стран [на странице](https://global-help.ozon.com/promotion/subscriptions/podpiska-analitika-premium).
+Подробные условия и описание функций для Заказчиков из иных стран указаны в договоре возмездного оказания услуг с Заказчиками из иных стран, размещённом на Сайте Ozon или сайте партнеров Исполнителя.
 
 **Услуга Аналитика Plus**
 
@@ -608,7 +620,7 @@ _Главная / Договоры для Продавцов на платфор
 
 Подробные условия и описание функций для Заказчиков из стран СНГ [на странице](https://cishelp.ozon.by/promotion/subscriptions/analytics-plus).
 
-Подробные условия и описание функций для Заказчиков из других стран [на странице](https://global-help.ozon.com/promotion/subscriptions/analytics-plus).
+Подробные условия и описание функций для Заказчиков из иных стран указаны в договоре возмездного оказания услуг с Заказчиками из иных стран, размещённом на Сайте Ozon или сайте партнеров Исполнителя.
 
 **Услуга Аналитика Pro**
 
@@ -618,7 +630,7 @@ _Главная / Договоры для Продавцов на платфор
 
 Подробные условия и описание функций для Заказчиков из стран СНГ [на странице](https://cishelp.ozon.by/promotion/subscriptions/premium-pro).
 
-Подробные условия и описание функций для Заказчиков из других стран [на странице](https://global-help.ozon.com/promotion/subscriptions/premium-pro-global?region=CHN).
+Подробные условия и описание функций для Заказчиков из иных стран указаны в договоре возмездного оказания услуг с Заказчиками из иных стран, размещённом на Сайте Ozon или сайте партнеров Исполнителя.
 
 ## 3. Условия использования ПО и ограничения
 
@@ -884,7 +896,7 @@ _Главная / Договоры для Продавцов на платфор
 
 English
 
-This revision is effective as of December 4, 2026. We publish amendments in advance: if the rules on this page are not already in effect, see the [previous version](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/arhiv-contract-ozon-technology).
+This revision is effective as of December 7, 2026. We publish amendments in advance: if the rules on this page are not already in effect, see the [previous version](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/arhiv-contract-ozon-technology).
 
 This Agreement for the provision of services for a fee (hereinafter referred to as the «Agreement») is concluded between Ozon Technologies LLC (hereinafter referred to as the «Contractor») and the Customer on the terms and conditions set out below.
 
@@ -904,6 +916,8 @@ This Agreement for the provision of services for a fee (hereinafter referred to 
 
 ## 2. Conclusion and amendment of the agreement
 
+Effective from December 7, 2026.
+
 **2.1.** The Agreement is concluded by the Customer’s acceptance of its terms. Acceptance is deemed to be the Customer’s performance of any of the following actions:
 
 placing a mark (tick) indicating agreement with the terms of the Agreement;
@@ -913,6 +927,8 @@ engaging in conduct evidencing acceptance by ordering Services through the Perso
 continued use of an existing ordered service ordered under the Agreement for Sellers on the Ozon Platform, only if the Customer has not expressly disagreed by sending a Notice to Ozon;
 
 Activation of the Customer’s Personal Account.
+
+The Customer may accept this Agreement directly on the Ozon Website or on the Service Provider’s partners’ online resources. Regardless of where Acceptance takes place, the rights and obligations under the Agreement arise directly between the Service Provider and the Customer.
 
 **2.2.** Acceptance means full and unconditional acceptance by the Customer of all terms of the Agreement.
 
@@ -956,7 +972,7 @@ Transactions made by the Parties through actions in the PA are recognized as mad
 
 **2.7.6. **Termination of the Agreement is carried out until the last calendar day of the reporting period following the reporting period in which the Notice was sent, in the following order:
 
-(a) The Parties sign a Reconciliation Act and, if necessary, make final settlements. If within 3 business days from the date of sending the Reconciliation Act the Customer has not signed and/or sent the Contractor its original, the Reconciliation Act is deemed agreed in the Contractor’s version. The Contractor has the right not to send the Reconciliation Act if the Customer has outstanding debt to the Contractor.
+The Parties sign a Reconciliation Act and, if necessary, make final settlements. If within 3 business days from the date of sending the Reconciliation Act the Customer has not signed and/or sent the Contractor its original, the Reconciliation Act is deemed agreed in the Contractor’s version. The Contractor has the right not to send the Reconciliation Act if the Customer has outstanding debt to the Contractor.
 
 The Agreement remains in effect to the extent applicable until final settlement between the Parties.
 
@@ -1377,9 +1393,13 @@ The terms used in this Agreement have the following meanings:
 
 **Ozon Group of Companies** — all companies in which International Public Joint-Stock Company «Ozon» (IPJSC «Ozon») directly or indirectly owns a controlling stake (share, shares). For purposes of the Agreement, this definition, where applicable, means both the Ozon Group as a whole and each company of the Ozon Group separately.
 
-**Agreement** — this document regulating relations of the Parties within the framework of the Contractor’s provision of Services for a fee and concluded by the Customer’s acceptance of its terms. The Agreement includes General Provisions, Appendices, special conditions (when agreed by the Parties), as well as conditions agreed by the Customer through the Personal Account. The Agreement is not a public contract. The current version of the Agreement is posted at: [https://seller-edu.ozon.ru/libra/contract-for-sellers/tech-contract/contract-ozon-technology](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/contract-ozon-technology).
+Effective from December 7, 2026.
 
-**Agreement for Sellers of Goods on the Ozon Platform** — an agreement concluded (accepted) by a specific Customer, in particular: General Terms of Cooperation with Ozon posted by Ozon at [https://seller-edu.ozon.ru/libra/contract-for-sellers/general-terms/general-terms-of-partnership](https://seller-edu.ozon.ru/contract-for-sellers/general-terms/general-terms-of-partnership), including (but not limited to) the «Personal Account» section (hereinafter — «General Terms of Cooperation with Ozon») — for Customers from the Russian Federation; Agreement for Placement of Goods on the Ozon Platform (CIS) posted at: [https://cishelp.ozon.com/contracts-for-sellers/dogovor](https://cishelp.ozon.com/contracts-for-sellers/dogovor) — for Customers from CIS countries; Contract for the placement of goods from abroad on Ozon Platform (cross-border) posted at: [https://global-help.ozon.com/contracts-for-sellers/dogovor/?country=CN](https://global-help.ozon.com/contracts-for-sellers/dogovor/?country=CN) — for Customers from other countries.
+**Agreement** means this document, which governs the Parties’ relationship in connection with the Service Provider’s provision of Services for a fee and is concluded when the Customer accepts its terms. The Agreement comprises the General Provisions, the Schedules, any special terms agreed by the Parties and the terms agreed by the Customer through the Personal Account. The Agreement is not a public contract. The current version of the Agreement is available at [https://seller-edu.ozon.ru/libra/contract-for-sellers/tech-contract/contract-ozon-technology](https://seller-edu.ozon.ru/contract-for-sellers/tech-contract/contract-ozon-technology). The text of this Agreement and information about it may be published on the websites of the Service Provider’s partners that help it attract Customers and provide information to them, including about the terms of the Agreement.
+
+Effective from December 7, 2026.
+
+**Agreement for Sellers of Goods on the Ozon Platform** means the agreement concluded or accepted by the relevant Customer. For Customers from the Russian Federation, this means the General Terms of Cooperation with Ozon, published by Ozon at [https://seller-edu.ozon.ru/libra/contract-for-sellers/general-terms/general-terms-of-partnership](https://seller-edu.ozon.ru/contract-for-sellers/general-terms/general-terms-of-partnership), including the “Personal Account” section without limitation (the “General Terms of Cooperation with Ozon”). For Customers from CIS countries, this means the Agreement for Listing Goods on the Ozon Platform (CIS), available at [https://cishelp.ozon.com/contracts-for-sellers/dogovor](https://cishelp.ozon.com/contracts-for-sellers/dogovor). For Customers from other countries, this means the agreement for listing goods on the Ozon Platform published on the Ozon Website or an Ozon partner’s website. The text of the Agreement for Sellers of Goods on the Ozon Platform and information about it may be published on the websites of Ozon’s partners that attract Customers to the Ozon Platform and provide information to them, including about the terms of the Agreement for Sellers of Goods on the Ozon Platform.
 
 **Customer** — a legal entity, individual entrepreneur, self-employed person who has familiarized itself with this Agreement and accepted it by acceptance in the manner provided by the «Conclusion and Amendment of the Agreement» section. For purposes of applying individual terms of this Agreement, Customers are divided into: resident Customers — Customers registered in accordance with legislation of the Russian Federation; non-resident Customers — Customers registered in accordance with legislation of a state other than the Russian Federation.
 
@@ -1387,7 +1407,9 @@ The terms used in this Agreement have the following meanings:
 
 **Contractor** — «Ozon Technologies LLC» (PSRN 1197746313940), which is an operator of an advertising system in accordance with Federal Law of 13.03.2006 No. 38-FL «On Advertising». The Contractor provides Services to the Customer on the basis of the Agreement concluded by acceptance of this Agreement. In the text of this Agreement, the Contractor may also be referred to as «OT».
 
-**Ozon** — Internet Solutions LLC (PSRN 1027739244741).
+Effective from December 7, 2026.
+
+**Ozon —** means Internet Solutions LLC (OGRN 1027739244741), also referred to as the Platform.
 
 **Personal Account (PA)** — the Customer’s personal account intended for independent submission of Requests, ordering and managing Services and obtaining reporting. The PA is accessible through the Ozon Website, as well as through the mobile application «Ozon Seller», functioning on operating systems supported by Ozon.
 
@@ -1434,6 +1456,8 @@ The scope of functional capabilities of the Analytics depends on the Service ord
 
 ## 2. Procedure for providing access and cost
 
+Effective from December 7, 2026.
+
 2.1. Access to the Analytics is provided through the Personal Account functionality subject to an active subscription to the selected tariff.
 
 The Contractor stops providing Services at the moment of expiration of the subscription term if it has not been renewed by the Customer.
@@ -1442,7 +1466,7 @@ The Contractor may at any time refuse to receive services of access to the Analy
 
 If the variant of providing services under a subscription to a tariff was chosen where part of the services is provided by Internet Solutions LLC, refusal of such subscription will mean simultaneous termination of provision of services by the Contractor and Ozon.
 
-2.2. The cost of services and other payment terms are specified at [the link](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/tarify-po-uslugam-ozon-tehnologii) for Customers from the Russian Federation, at [the link](https://cishelp.ozon.by/commissions/legal/ozon-tech-tariffs) for Customers from CIS countries, at [the link](https://global-help.ozon.com/commissions/ozon-technology-fees?region=CHN) for Customers from other countries.
+2.2. The cost of services and other payment terms are specified at [the link](https://seller-edu.ozon.ru/commissions-tariffs/legal-information/tarify-po-uslugam-ozon-tehnologii) for Customers from the Russian Federation, at [the link](https://cishelp.ozon.by/commissions/legal/ozon-tech-tariffs) for Customers from CIS countries and, for Customers from other countries, in the agreement for the provision of services for a fee published on the Ozon Website or on a Service Provider partner’s website.
 
 **Analytics Lite Service**
 
@@ -1452,7 +1476,7 @@ Detailed terms and description of functions for Customers from the Russian Feder
 
 Detailed terms and description of functions for Customers from the CIS countries are available [on the page](https://cishelp.ozon.by/promotion/subscriptions/premium-lite?__rr=1).
 
-Detailed terms and description of functions for Customers from other countries are available [on the page](https://global-help.ozon.com/promotion/subscriptions/premium-lite-global?region=CHN).
+Detailed terms and a description of features for Customers from other countries are set out in the agreement for the provision of services for a fee with Customers from other countries, published on the Ozon Website or on a Service Provider partner’s website.
 
 **Analytics Premium Service**
 
@@ -1462,7 +1486,7 @@ Detailed terms and description of functions for Customers from the Russian Feder
 
 Detailed terms and description of functions for Customers from the CIS countries are available [on the page](https://cishelp.ozon.by/promotion/subscriptions/analytics-premium).
 
-Detailed terms and description of functions for Customers from other countries are available [on the page](https://global-help.ozon.com/promotion/subscriptions/podpiska-analitika-premium).
+Detailed terms and description of functions for Customers from other countries are set out in the agreement for the provision of services for a fee with Customers from other countries, published on the Ozon Website or on a Service Provider partner’s website.
 
 **Analytics Plus Service**
 
@@ -1470,11 +1494,11 @@ The Customer may order in the PA the Analytics Plus service, including provision
 
 For Customers that have concluded exclusively the Trademark Right Holder Agreement, the Analytics Plus Service can be purchased only together with the «Premium Plus» package from Internet Solutions LLC, where the Contractor will provide services in its part.
 
-Detailed terms and description of functions for Customers from the Russian Federation are available [on the page](https://seller-edu.ozon.ru/seller-rating/analytics-premium-plus).
+Detailed terms and description of functions for Customers from the Russian Federation are available [on the page](https://seller-edu.ozon.ru/seller-rating/analytics-plus).
 
 Detailed terms and description of functions for Customers from the CIS countries are available [on the page](https://cishelp.ozon.by/promotion/subscriptions/analytics-plus).
 
-Detailed terms and description of functions for Customers from other countries are available [on the page](https://global-help.ozon.com/promotion/subscriptions/analytics-plus).
+Detailed terms and description of functions for Customers from other countries are set out in the agreement for the provision of services for a fee with Customers from other countries, published on the Ozon Website or on a Service Provider partner’s website.
 
 **Analytics Pro Service**
 
@@ -1484,7 +1508,7 @@ Detailed terms and description of functions for Customers from the Russian Feder
 
 Detailed terms and description of functions for Customers from the CIS countries are available [on the page](https://cishelp.ozon.by/promotion/subscriptions/premium-pro).
 
-Detailed terms and description of functions for Customers from other countries are available [on the page](https://global-help.ozon.com/promotion/subscriptions/premium-pro-global?region=CHN).
+Detailed terms and description of functions for Customers from other countries are set out in the agreement for the provision of services for a fee with Customers from other countries, published on the Ozon Website or on a Service Provider partner’s website.
 
 ## 3. Conditions of use of the analytics and restrictions
 

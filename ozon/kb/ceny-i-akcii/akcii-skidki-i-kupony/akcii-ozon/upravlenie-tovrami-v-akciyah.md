@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/upravlenie-tovrami-v-akciyah
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/upravlenie-tovrami-v-akciyah"
-updated: "2026-11-05 17:16:22.916706"
+updated: "2026-12-03 14:55:11.125015"
 doc_id: 18851
-fetched_at: "2026-11-06T06:05:06Z"
-content_sha: 04db8677495589c8
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: a747192c9e99887b
 ---
 
 # Управление товарами в акциях от Ozon
@@ -326,7 +326,7 @@ _Главная / Цены и акции / Акции, скидки и пром�
 
 Такое может произойти в нескольких случаях:
 
-к товару применилась скидка, за которую начисляем баллы. [Подробнее про баллы за скидки](https://seller-edu.ozon.ru/libra/finances-documents/additional-information/bally-za-skidki);
+к товару применилась дополнительная скидка, которую учтём в расчёте стоимости услуг;
 
 вы самостоятельно добавили товар в акцию и установили предельную цену по этой акции ниже ограничения для акций;
 

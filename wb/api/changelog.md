@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-03T03:13:29Z"
-content_sha: 6945e9e96218807f
+fetched_at: "2026-12-04T02:46:47Z"
+content_sha: f64eb0043e0f216e
 ---
 
 # Журнал изменений WB API
@@ -66,6 +66,26 @@ content_sha: 6945e9e96218807f
 
 Декабрь
 2026
+
+Новое
+
+## 03.12.2026
+
+Критичное изменение
+
+Заказы FBS
+
+Поставки FBS
+
+Изменения в Поставках FBS
+
+Теперь в WB API доступен метод [PATCH /api/marketplace/v3/fbs/supplies/waybill](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesWaybill). Используйте его, чтобы добавить в поставку ID электронной транспортной накладной — ЭТрН.
+
+Указывать ЭТрН в поставке обязательно, если она [доставляется транспортной компанией](https://seller.wildberries.ru/instructions/ru/ru/material/documents-for-processing-the-delivery), `"shippingType":"transportCompany"`. Добавлять или менять ЭТрН можно только до сканирования поставки или её грузомест в пункте отгрузки.
+
+Чтобы проверить статус обработки ЭТрН, используйте новый метод [POST /api/marketplace/v3/fbs/supplies/waybill/status](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus).
+
+Указать способ доставки транспортной компанией `"shippingType":"transportCompany"` можно с помощью метода [PATCH /api/marketplace/v3/fbs/supplies/shipping-method](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod).
 
 Устарело
 
@@ -150,20 +170,6 @@ C **24 ноября** по-новому отображаем склады WB в 
 
 Об отключении текущего метода [GET /adv/v3/fullstats](/en/docs/openapi/promotion#tag/statistics/operation/getV3Fullstats) сообщим дополнительно.
 
-Устарело
-
-## 16.11.2026
-
-Критичное изменение
-
-Маркетинг и продвижение
-
-Финансы
-
-Изменения в API Продвижения
-
-Напоминаем, что сегодня мы начинаем [отключать](https://dev.wildberries.ru/release-notes?id=582) устаревший метод получения бюджета кампаний [GET /adv/v1/budget](/docs/openapi/promotion/#tag/finances/operation/getV1Budget).
-
 Изменения
 
 ## 16.11.2026
@@ -180,6 +186,20 @@ C **24 ноября** по-новому отображаем склады WB в 
 
 - [POST /api/v1/invite](/docs/openapi/api-information#tag/sellerUserManagement/operation/postV1Invite)
 - [PUT /api/v1/users/access](/docs/openapi/api-information#tag/sellerUserManagement/operation/putV1UsersAccess)
+
+Устарело
+
+## 16.11.2026
+
+Критичное изменение
+
+Маркетинг и продвижение
+
+Финансы
+
+Изменения в API Продвижения
+
+Напоминаем, что сегодня мы начинаем [отключать](https://dev.wildberries.ru/release-notes?id=582) устаревший метод получения бюджета кампаний [GET /adv/v1/budget](/docs/openapi/promotion/#tag/finances/operation/getV1Budget).
 
 Новое
 
@@ -310,18 +330,6 @@ C **5 ноября** отключим [песочницы](https://dev.wildberri
 
 В ответ метода [GET /api/v3/orders](/docs/openapi/orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders) добавили поле `trackNumber` с информацией о трек-номере для трансграничных поставок.
 
-Изменения
-
-## 14.10.2026
-
-Общее
-
-Информация о продавце
-
-Изменения в методе Получить информацию о продавце
-
-В метод [GET /api/v1/seller-info](/docs/openapi/api-information#tag/sellerInformation/operation/getV1SellerInfo) добавили поле `country` — информацию о стране регистрации профиля продавца.
-
 Новое
 
 ## 14.10.2026
@@ -341,6 +349,18 @@ C **5 ноября** отключим [песочницы](https://dev.wildberri
 - сборочное задание ранее не переносили из закрытой поставки в открытую
 
 Чтобы проверить, можно ли перевести сборочное задание из доставки на сборку, используйте метод [получения статусов сборочных заданий](/docs/openapi/orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus), поле `isTransferable`.
+
+Изменения
+
+## 14.10.2026
+
+Общее
+
+Информация о продавце
+
+Изменения в методе Получить информацию о продавце
+
+В метод [GET /api/v1/seller-info](/docs/openapi/api-information#tag/sellerInformation/operation/getV1SellerInfo) добавили поле `country` — информацию о стране регистрации профиля продавца.
 
 Новое
 
@@ -391,17 +411,5 @@ DBS
 
 - `additionalPhones` — дополнительные номера
 - `replacementAdditionalPhones` — дополнительные подменные номера
-
-Устарело
-
-## 05.10.2026
-
-Отчёты
-
-Продажи по регионам
-
-Отключение отчёта Продажи по регионам
-
-С **3 ноября** [отключим](https://seller.wildberries.ru/news-v2/news-details?id=14313) метод [GET /api/v1/analytics/region-sale](/docs/openapi/reports#tag/salesByRegions/operation/getV1AnalyticsRegionSale). Чтобы получить статистику продаж по регионам, используйте данные отчёта [Лента заказов](/docs/openapi/analytics#tag/orderFeed/operation/postV1OrderFeed) — подробнее в [инструкции](/knowledge-base/articles/01a09d9e-4f79-7016-b641-0718252e6572/lenta-zakazov#prodazhi-po-regionam).
 
 Мы используем [cookies](https://legal.wildberries.ru/global-confidentiality-policy/country/ru/lang/ru/#anchor-4.4), чтобы анализировать, как вы пользуетесь сайтом, и улучшать его

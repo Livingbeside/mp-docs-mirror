@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/upravlenie-zakazami
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/upravlenie-zakazami"
-updated: "2026-12-02 09:59:52"
+updated: "2026-12-03 13:40:19"
 doc_id: 806
-fetched_at: "2026-12-03T02:55:38Z"
-content_sha: e8f3f637fc7fa935
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: 96bd4901fb21582e
 ---
 
 # Управление заказами на FBS
@@ -146,7 +146,5 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Требования к упаковке](/fbs/ozon-logistika/trebovaniya-k-upakovke)
 
 [Отмена отправления или заказа](/fbs/orders-cancellations-returns/cancel-shipment)
-
-[Вопросы и ответы по FBS](/fbs/additional-information/vopros-otvet-fbs)
 
 # Видео «Как управлять заказами по схеме FBS»

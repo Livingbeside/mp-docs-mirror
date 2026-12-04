@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: c2950f5a80ad6052
+content_sha: 4878a0fd9292e74f
 ---
 
 # Получить информацию о поставке{{ /api/v3/supplies/{supplyId} }}
@@ -54,8 +54,8 @@ content_sha: c2950f5a80ad6052
 - `recommendedWhId` — integer<int64> **обязательный**. ID рекомендуемого склада для приёмки поставки для Москвы и МО. Рекомендуется ближайший к покупателям склад, который определяется автоматически при передаче поставки в доставку с учётом параметров всех сборочных заданий в поставке. Если `0`, рекомендуемый склад не определён
 - `shippingDt` — string **обязательный**. Планируемая дата отгрузки поставки, формат `YYYY-MM-DD`
 - `shippingPointId` — integer **обязательный**. ID пункта отгрузки. Можно получить в методе получения [пунктов отгрузки поставок](./orders-fbs#tag/fbsSupplies/operation/getV3FbsShippingPoints)
-- `shippingType` — string (selfShipping, transportCompany) **обязательный**. Способ доставки до пункта отгрузки: - `selfShipping` — доставка силами продавца - `transportCompany` — доставка через транспортную компанию
-- `waybillUuid` — string **обязательный**. ID ЭТрН — электронной транспортной накладной
+- `shippingType` — string (selfShipping, transportCompany) **обязательный**. Способ доставки до пункта отгрузки: - `selfShipping` — доставка силами продавца - `transportCompany` — доставка через транспортную компанию. Для этого способа обязательно укажите ID ЭТрН — электронной транспортной накладной — в поле `waybillUuid`
+- `waybillUuid` — string **обязательный**. ID ЭТрН — электронной транспортной накладной. Обязателен при `"shippingType":"transportCompany"`
 - `spotAvailable` — boolean **обязательный**. Доступен ли СПОТ для этой поставки: - `true` — да - `false` — нет
 
 **400** — Неправильный запрос

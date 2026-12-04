@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/documents/upload-gtd
 source: "https://seller-edu.ozon.ru/libra/fbo/documents/upload-gtd"
-updated: "2026-09-08 07:38:38"
+updated: "2026-12-03 13:45:54"
 doc_id: 762
-fetched_at: "2026-09-09T01:49:09Z"
-content_sha: ea0f7d01fa037645
+fetched_at: "2026-12-04T02:44:15Z"
+content_sha: 7bffbc64f61a0e10
 ---
 
 # ГТД для продажи юрлицам
@@ -81,7 +81,3 @@ _Главная / Продажа со склада Ozon (FBO) / Документ
 # Что ещё полезно знать о FBO
 
 [Как создать заявку на поставку](/fbo/process-details/fill-in-application-form)
-
-[Как разделить заявки на поставку](/fbo/other/supply-application-split)
-
-[Вопросы и ответы по FBO](/fbo/scheme-of-work/vopros-otvet-fbo)

@@ -4,7 +4,7 @@ api: ozon-seller
 spec_version: 2.1
 operations: 500
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 505dc621ea606b6f
+content_sha: 8fd9e1f999576526
 ---
 
 # Документация Ozon Seller API
@@ -178,7 +178,7 @@ content_sha: 505dc621ea606b6f
 | `POST` | `/v1/finance/accrual/by-day` | BetaMethod | [Получить начисления за день](betamethod/post-v1-finance-accrual-by-day.md) |
 | `POST` | `/v1/finance/accrual/postings` | BetaMethod | [Получить начисления по отправлениям](betamethod/post-v1-finance-accrual-postings.md) |
 | `POST` | `/v1/finance/accrual/types` | BetaMethod | [Получить справочник начислений](betamethod/post-v1-finance-accrual-types.md) |
-| `POST` | `/v1/finance/balance` | BetaMethod | [Получить отчёт о балансе](betamethod/post-v1-finance-balance.md) |
+| `POST` | `/v1/finance/balance` | ReportAPI | [Получить отчёт о балансе](reportapi/post-v1-finance-balance.md) |
 | `POST` | `/v1/finance/cash-flow-statement/list` | ReportAPI | [Финансовый отчёт](reportapi/post-v1-finance-cash-flow-statement-list.md) |
 | `POST` | `/v1/finance/compensation` | FinanceAPI | [Отчёт о компенсациях](financeapi/post-v1-finance-compensation.md) |
 | `POST` | `/v1/finance/decompensation` | FinanceAPI | [Отчёт о декомпенсациях](financeapi/post-v1-finance-decompensation.md) |

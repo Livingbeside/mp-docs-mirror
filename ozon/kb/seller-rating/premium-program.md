@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /seller-rating/premium-program
 source: "https://seller-edu.ozon.ru/libra/seller-rating/premium-program"
-updated: "2026-12-01 08:23:42"
+updated: "2026-12-03 13:37:39"
 doc_id: 1005
-fetched_at: "2026-12-02T02:48:40Z"
-content_sha: 602ccd9cd7a0f676
+fetched_at: "2026-12-04T02:44:15Z"
+content_sha: 6cb8efc96e791cfa
 ---
 
 # Подписка Premium
@@ -37,7 +37,7 @@ Premium — это подписка для продавцов, которые т
 | Обучение на образовательной платформе — получите доступ к эксклюзивным курсам и новым материалам, которые мы будем выпускать. | _ | ✔ |
 | **Аналитика в подписках от ООО «Озон Технологии»** |  |  |
 | Данные об оборотах ближайших конкурентов — в расширенном отчёте [«Конкуренты»](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position). | _ | Сравнение до 2 конкурентов. |
-| Доступ к программному обеспечению «Расширенная аналитика»: [Продажи моих товаров](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/charts);[Акции](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/promo);[Тренды](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/trends);[Конкуренты](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position);[Поисковые запросы](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/poiskovye-zaprosy);[Распродано](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/rasprodano). | В ограниченной конфигурации, для 2 сотрудников  с ролью «[Аналитик](https://seller-edu.ozon.ru/libra/personal-account/user-management#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%82-%D1%80%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5)». | В базовой конфигурации, для 2 сотрудников с ролью «[Аналитик](https://seller-edu.ozon.ru/libra/personal-account/user-management#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%82-%D1%80%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5)». |
+| Доступ к программному обеспечению «Расширенная аналитика»: [Продажи моих товаров](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/prodaji/grafiki);[Акции](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/promo);[Тренды](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/trends);[Конкуренты](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position);[Поисковые запросы](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/poiskovye-zaprosy);[Распродано](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/rasprodano). | В ограниченной конфигурации, для 2 сотрудников  с ролью «[Аналитик](https://seller-edu.ozon.ru/libra/personal-account/user-management#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%82-%D1%80%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5)». | В базовой конфигурации, для 2 сотрудников с ролью «[Аналитик](https://seller-edu.ozon.ru/libra/personal-account/user-management#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%82-%D1%80%D0%BE%D0%BB%D0%B8-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5)». |
 | [Аналитика витрин магазина](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/analitika-vitrin). | _ | ✔ |
 
 Если курсы не появились:

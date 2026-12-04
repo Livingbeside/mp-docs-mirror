@@ -5,11 +5,11 @@ method: POST
 path: /v1/finance/balance
 operation_id: GetFinanceBalanceV1
 tags:
-  - BetaMethod
+  - ReportAPI
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: fe623f862c17d1cf
+content_sha: 7ce5ce2d4d94d67a
 ---
 
 # Получить отчёт о балансе
@@ -17,8 +17,6 @@ content_sha: fe623f862c17d1cf
 `POST /v1/finance/balance`
 
 Соответствует разделу **Финансы → Баланс** в личном кабинете.
-
-Вы можете оставить обратную связь по этому методу в комментариях к [обсуждению](https://dev.ozon.ru/community/1732-Novyi-metod-polucheniia-dannykh-po-balansu/) в сообществе разработчиков Ozon for dev.
 
 ## Запрос
 

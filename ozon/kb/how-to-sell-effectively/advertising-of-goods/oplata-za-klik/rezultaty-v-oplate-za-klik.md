@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/advertising-of-goods/oplata-za-klik/rezultaty-v-oplate-za-klik
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/oplata-za-klik/rezultaty-v-oplate-za-klik"
-updated: "2026-11-05 13:41:07"
+updated: "2026-12-03 13:47:11"
 doc_id: 34457
-fetched_at: "2026-11-06T06:05:06Z"
-content_sha: 0b9c4f0a514d5a9f
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: d7c8454b9d232c18
 ---
 
 # Как посмотреть результаты по кампании в «Оплате за клик»
@@ -123,7 +123,7 @@ _Главная / Продвижение / Продвижение товаров
 
 # Как улучшить показатели в кампании
 
-**Пройдите ****[бесплатный курc на образовательной платформе](/courses/program/1009135-tovarnoe-prodvizhenie)**** по товарному продвижению**, чтобы узнать: как увеличить кликабельность карточек, повысить конверсию в добавление в корзину и получить максимум от продвижения.
+**Пройдите ****[бесплатный курc на образовательной платформе](https://seller-edu.ozon.ru/courses/program/1009135-tovarnoe-prodvizhenie)**** по товарному продвижению**, чтобы узнать: как увеличить кликабельность карточек, повысить конверсию в добавление в корзину и получить максимум от продвижения.
 
 Узнайте, что ещё влияет на [эффективность продвижения.](https://seller-edu.ozon.ru/how-to-sell-effectively/advertising-of-goods/reklama-tovarov#%D1%87%D1%82%D0%BE-%D0%B2%D0%BB%D0%B8%D1%8F%D0%B5%D1%82-%D0%BD%D0%B0-%D1%8D%D1%84%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F)
 

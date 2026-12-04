@@ -8,13 +8,17 @@ tags:
   - ReportAPI
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
-deprecated: false
-content_sha: be0b73b5e9258100
+deprecated: true
+content_sha: 7f776ed7323d7ed4
 ---
 
 # Финансовый отчёт
 
 `POST /v1/finance/cash-flow-statement/list`
+
+> ⚠️ Метод помечен как **deprecated**.
+
+3 февраля 2027 года метод будет отключён. Переключитесь на [/v1/finance/balance](#operation/GetFinanceBalanceV1).
 
 Метод для получения финансового отчёта за периоды с 01 по 15 и с 16 по 31. 
 Запросить отчёт за отдельные дни не получится. 

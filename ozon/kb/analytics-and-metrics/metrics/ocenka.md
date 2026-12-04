@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /analytics-and-metrics/metrics/ocenka
 source: "https://seller-edu.ozon.ru/libra/analytics-and-metrics/metrics/ocenka"
-updated: "2026-07-14 17:07:25"
+updated: "2026-12-03 13:36:41"
 doc_id: 13733
-fetched_at: "2026-08-28T12:11:15Z"
-content_sha: d04ca11dec249662
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: e479ed88f22911ca
 ---
 
 # Оценка товаров
@@ -163,7 +163,7 @@ _Главная / Аналитика / Качество работы_
 
 Эти инструменты продвижения помогут увеличить продажи, выделиться среди конкурентов и собрать вокруг бренда лояльную аудиторию:
 
-«[Закрепление отзыва](/how-to-sell-effectively/loyalty/reviews/pinned-reviews)» — закрепите отзыв, который считаете полезным для покупателей. Они увидят его в карточке первым и смогут сразу оценить достоинства товара.
+«[Закрепление отзыва](https://seller-edu.ozon.ru/work-with-byuers/otzyvy/zakreplenie-otzyvov)» — закрепите отзыв, который считаете полезным для покупателей. Они увидят его в карточке первым и смогут сразу оценить достоинства товара.
 
 «[Ускоренный сбор отзывов](https://seller-edu.ozon.ru/work-with-byuers/otzyvy-za-bally/chto-takoe-otzyvy-za-baly)» — будем мотивировать покупателей оставлять отзывы на ваши товары с помощью рассылок и пуш-уведомлений, в том числе с предложениями баллов за отзыв, а также продвижения в подборках.
 

@@ -9,7 +9,7 @@ tags:
 spec_version: general
 source: "https://dev.wildberries.ru/docs/openapi/api-information"
 deprecated: false
-content_sha: db202853049e6075
+content_sha: afd998182bbdd5d9
 ---
 
 # Получить список активных или приглашённых пользователей продавца
@@ -61,9 +61,9 @@ content_sha: db202853049e6075
   - `phone` — string **обязательный**. Номер телефона пользователя
   - `email` — string **обязательный**. Email пользователя
   - `isOwner` — boolean **обязательный**. Является ли пользователь владельцем профиля продавца
-  - `firstName` — string **обязательный**. Имя пользователя
-  - `secondName` — string **обязательный**. Фамилия пользователя
-  - `patronymic` — string **обязательный**. Отчество пользователя
+  - `firstName` — string **обязательный**. Имя пользователя. Поле будет отключено [21 декабря](/release-notes?id=619)
+  - `secondName` — string **обязательный**. Фамилия пользователя. Поле будет отключено [21 декабря](/release-notes?id=619)
+  - `patronymic` — string **обязательный**. Отчество пользователя. Поле будет отключено [21 декабря](/release-notes?id=619)
   - `goodsReturn` — boolean **обязательный**. Может ли пользователь одобрять возвраты товаров
   - `isInvitee` — boolean **обязательный**. Приглашён ли пользователь
   - `inviteeInfo` — object **обязательный**. Информация о приглашении, если пользователь приглашён

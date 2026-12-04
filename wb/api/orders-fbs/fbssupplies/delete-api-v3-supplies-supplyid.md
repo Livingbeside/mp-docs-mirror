@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 4d29f19441a5842e
+content_sha: 0c625dbe316e1039
 ---
 
 # Удалить поставку{{ /api/v3/supplies/{supplyId} }}
@@ -19,6 +19,8 @@ content_sha: 4d29f19441a5842e
 Описание метода
 
 Метод удаляет [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId), если она активна и за ней не закреплено ни одно [сборочное задание](./orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders).
+
+ Добавленная к поставке ЭТрН удаляется вместе с поставкой
 
 Лимит запросов на один профиль продавца для методов сборочных заданий, поставок, пропусков и настроек автовозврата FBS:
 

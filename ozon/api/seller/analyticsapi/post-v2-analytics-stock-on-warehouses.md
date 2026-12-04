@@ -8,15 +8,17 @@ tags:
   - AnalyticsAPI
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
-deprecated: false
-content_sha: 4ab2c81fa3a80a3c
+deprecated: true
+content_sha: 840b1f07145decca
 ---
 
 # Отчёт по остаткам и товарам
 
 `POST /v2/analytics/stock_on_warehouses`
 
-В будущем метод будет отключён. Переключитесь на [/v1/analytics/stocks](#operation/AnalyticsAPI_AnalyticsStocks).
+> ⚠️ Метод помечен как **deprecated**.
+
+28 декабря 2026 года отключим метод. Переключитесь на [/v1/analytics/stocks](#operation/AnalyticsAPI_AnalyticsStocks).
 
 Метод для получения отчёта по остаткам и товарам в перемещении по складам Ozon.
 

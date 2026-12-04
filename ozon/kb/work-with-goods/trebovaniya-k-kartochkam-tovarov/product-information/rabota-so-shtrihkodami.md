@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/rabota-so-shtrihkodami
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/rabota-so-shtrihkodami"
-updated: "2026-11-16 16:10:47"
+updated: "2026-12-03 09:38:02"
 doc_id: 718
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: a1efc3d8bd20b087
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: f7ba13f30a795685
 ---
 
 # Штрихкоды
@@ -239,7 +239,9 @@ SKU — 1234567891. Система сгенерирует штрихкод OZN12
 
 # Изменить или удалить штрихкод в личном кабинете
 
-Непринятые или штрихкоды на проверке можно удалить или изменить в любой момент.
+Непринятые или штрихкоды на проверке можно удалить или изменить в любой момент. В [некоторых случаях](https://seller-edu.ozon.ru/libra/work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/rabota-so-shtrihkodami#%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BD%D0%B5-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%81%D1%8F-%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C-%D0%B8-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4) действующий штрихкод не получится отредактировать и удалить.
+
+Не удаляйте штрихкод у товаров, которые есть в заявке на поставку — иначе его могут не принять на складе. Найти такие товары можно в разделе **[FBO → Заявки на поставку](https://seller.ozon.ru/app/supply/orders)**.
 
 1. Перейдите на страницу **[Товары → Добавить товары](https://seller.ozon.ru/app/products/create)** и нажмите **Обновить штрихкоды **или **[Товары → Список товаров](https://seller.ozon.ru/app/products?filter=all)**.
 2. Найдите товар и нажмите на его штрихкод.
@@ -276,7 +278,7 @@ SKU — 1234567891. Система сгенерирует штрихкод OZN12
 
 ## Когда не получится удалить и изменить штрихкод
 
-Действующий штрихкод нельзя отредактировать и удалить, если товар продавался по схеме FBO и его остатки закончились меньше, чем 6 месяцев назад.
+Действующий штрихкод не получится отредактировать и удалить, если у товара есть остатки на складе Ozon — дождитесь, когда товар распродадут, или [вывезите его со склада](https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vyvozy-so-stoka-i-postavki/zabrat-so-stoka#%D0%BA%D0%B0%D0%BA-%D0%B2%D1%8B%D0%B2%D0%B5%D0%B7%D1%82%D0%B8-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%8B-%D1%81%D0%BE-%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0-ozon-%D0%B8%D0%BB%D0%B8-%D0%BF%D0%B2%D0%B7).
 
 Нельзя отредактировать штрихкоды, сгенерированные автоматически. Пример такого штрихкода: OZN32322342.
 

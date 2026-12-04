@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /contract-for-sellers/regulations-promotion/izmeneniya-reglament-uslug-po-prodvizheniu
 source: "https://seller-edu.ozon.ru/libra/contract-for-sellers/regulations-promotion/izmeneniya-reglament-uslug-po-prodvizheniu"
-updated: "2026-11-25 17:03:22"
+updated: "2026-12-03 07:46:01"
 doc_id: 670
-fetched_at: "2026-11-27T02:44:48Z"
-content_sha: 26d776c997cce99e
+fetched_at: "2026-12-04T02:44:15Z"
+content_sha: b1a3ee99854dbead
 ---
 
 # Все версии регламента оказания услуг по продвижению на Ozon
@@ -81,7 +81,7 @@ _Главная / Договоры для Продавцов на платфор
 | 03.07.2023 (опубликовано 19.06.2023) | Скорректировали названия кнопок, нажимая на которые вы соглашаетесь с условиями акции «Баллы за отзывы» (пп. 1.3 и 1.5 раздела 14). Теперь они соответствуют интерфейсу личного кабинета. | [Регламент оказания услуг по продвижению на Ozon_03072023.pdf](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-03072023_1688461980.pdf) |
 | 08.06.2023 (опубликовано 01.06.2023) | Уточнили, что вы полностью соглашаетесь со сроками и условиями акции, если оставляете в ней товары, которые система добавила автоматически (п. 13 (в)). | [Регламент оказания услуг по продвижению на Ozon_07062023.pdf](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-08062023_1685716189.pdf) |
 | 30.05.2023 (опубликовано 16.05.2023) | Обновили правила предоставления скидок продавцом (п. 1.2 раздела 14). | [Регламент оказания услуг по продвижению на Ozon_01032023.pdf](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-30052023_1684865352.pdf) |
-| 01.05.2023 (опубликовано 24.04.2023) | Добавили условия для акций (п. 1.2 (в) раздела 14). | [Регламент оказания услуг по продвижению на Ozon_01052023.pdf](hhttps://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-01052023_1684865351.pdf) |
+| 01.05.2023 (опубликовано 24.04.2023) | Добавили условия для акций (п. 1.2 (в) раздела 14). | [Регламент оказания услуг по продвижению на Ozon_01052023.pdf](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-01052023_1684865351.pdf) |
 | 01.03.2023 (опубликовано 27.02.2023) | Обновили правила услуги Premium (п.1.1 раздела 12). | [Регламент оказания услуг по продвижению на Ozon_01032023.pdf](https://ir.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-01032023_1677512477.pdf) |
 | 17.12.2022 (опубликовано 16.12.2022) | Уточнили, что вознаграждение за пользование акцией «Баллы за отзывы» составляет сумму в рублях и рассчитывается по формуле, установленной в разделе «Комиссии и тарифы Ozon» (п. 2 раздела 15). | [Регламент оказания услуг по продвижению на Ozon_17122022.pdf](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-17122022_1671447118.pdf) |
 | 08.11.2022 (опубликовано 07.11.2022) | Уточнили, что бонусами Ozon можно оплатить не более 99% стоимости услуги Медийная реклама (п. 3.4 раздела 2) | [Регламент оказания услуг по продвижению на Ozon_08112022.pdf](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/contract-for-sellers/reglament-po-prodvizheniu/reglament-po-prodvizheniu-08112022_1667806881.pdf) |

@@ -5,12 +5,23 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: a92ee5f14bd9e9a2
+content_sha: 1b87f190b50f0a8c
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 3 декабря 2026
+
+| Метод | Изменение |
+|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| [/v2/analytics/stock_on_warehouses](#operation/AnalyticsAPI_AnalyticsGetStockOnWarehousesV2) | Метод устаревает и будет отключён 28 декабря 2026. Переключитесь на [/v1/analytics/stocks](#operation/AnalyticsAPI_AnalyticsStocks). |
+| [/v2/posting/fbs/package-label](#operation/PostingAPI_PostingFBSPackageLabel) | Обновили описание метода. |
+| [/v1/finance/cash-flow-statement/list](#operation/FinanceAPI_FinanceCashFlowStatementList) | Метод устаревает и будет отключён 3 февраля 2026 года. Переключитесь на [/v1/finance/balance](#operation/GetFinanceBalanceV1). |
+| [/v1/finance/balance](#operation/GetFinanceBalanceV1) | Перенесли методы из бета-раздела в основной. |
+| [/v1/posting/fbp/get](#operation/GetFbpPosting) | Обновили описание параметров `status` и `substatus` в ответе метода. |
+| [/v1/posting/fbp/list](#operation/PostingFbpList) | Обновили описание параметра `status` в ответе метода. |
 
 ## 1 декабря 2026
 

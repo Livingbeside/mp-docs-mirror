@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 47defd0fb8ed60a2
+content_sha: 69dec7453fb8f4fe
 ---
 
 # Получить список отправлений
@@ -95,7 +95,7 @@ content_sha: 47defd0fb8ed60a2
       - `currency` — string. Валюта.
     - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.
   - `provider_id` — integer<int64>. Идентификатор службы доставки.
-  - `status` — string. Статус отправления.
+  - `status` — string. Статус отправления: - `acceptance_in_progress` — идёт приёмка; - `arbitration` — арбитраж; - `awaiting_approve` — ожидает подтверждения; - `awaiting_deliver` — ожидает отгрузки; - `awaiting_packaging` — ожидает упаковки; - `awaiting_registration` — ожидает регистрации; - `cancelled` — отменено; - `client_arbitration` — клиентский арбитраж доставки; - `delivered` — доставлено; - `delivering` — доставляется; - `driver_pickup` — у водителя; - `not_accepted` — не принято на сортировочном центре.
 
 **400** — Неверный параметр
 

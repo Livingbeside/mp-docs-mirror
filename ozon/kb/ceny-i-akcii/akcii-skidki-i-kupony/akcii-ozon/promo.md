@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo"
-updated: "2026-11-05 17:11:59"
+updated: "2026-12-03 09:32:16"
 doc_id: 18849
-fetched_at: "2026-11-06T06:05:06Z"
-content_sha: 2f1564de737200e9
+fetched_at: "2026-12-04T02:44:16Z"
+content_sha: 0292fd91d541a055
 ---
 
 # Типы акций от Ozon
@@ -116,7 +116,7 @@ _Главная / Цены и акции / Акции, скидки и пром�
 
 цена равна или ниже той, которую мы просим в акциях текущей распродажи,
 
-[индекс цены](https://seller-edu.ozon.ru/seller-rating/metrics/price-index) выгодный — сравним вашу цену с учётом скидки, которую добавляем от себя и компенсируем вам баллами, с ценой таких же товаров со скидками от других площадок.
+[индекс цены](https://seller-edu.ozon.ru/seller-rating/metrics/price-index) выгодный — сравним вашу цену на сайте с ценой таких же товаров со скидками от других площадок.
 
 Цены на товары проверяем каждый день. Если выполняется хотя бы одно условие, товар автоматически получает:
 

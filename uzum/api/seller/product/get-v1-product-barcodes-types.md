@@ -9,7 +9,7 @@ tags:
 spec_version: 1.0.0
 source: "https://api-seller.uzum.uz/api/seller-openapi/swagger/swagger-ui/swagger-ui/index.html"
 deprecated: false
-content_sha: 811c7f7e0626e511
+content_sha: e2fac71ad46274ff
 ---
 
 # Справочник размеров (типов) этикеток
@@ -28,6 +28,8 @@ content_sha: 811c7f7e0626e511
   - `id` — integer<int64>. Идентификатор размера этикетки (используется как barcodeTypeId)
   - `title` — string. Название размера этикетки
   - `printType` — string. Тип печати
+  - `length` — number<double>. Длина этикетки (горизонтальная сторона), мм
+  - `width` — number<double>. Ширина этикетки (вертикальная сторона), мм
 
 **401** — Заголовок Authorization отсутствует или пуст. Передайте Authorization: API_TOKEN без префикса Bearer; заголовок token не используется.
 
