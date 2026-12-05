@@ -5,12 +5,18 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 1b87f190b50f0a8c
+content_sha: a0bfb73d16d5decc
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 4 декабря 2026
+
+| Метод | Изменение |
+|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [/v2/delivery/checkout](#operation/DeliveryCheckout) | Пометили обязательными параметры `delivery_type.courier.coordinates`, `delivery_type.courier.coordinates.latitude`, `delivery_type.courier.coordinates.longitude`, `items`, `items.offer_id`, `items.quantity` и `items.sku` в запросе метода. |
 
 ## 3 декабря 2026
 

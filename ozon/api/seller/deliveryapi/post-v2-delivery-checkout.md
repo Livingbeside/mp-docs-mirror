@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: bdba3b41a5229a5e
+content_sha: 010a469819dc029a
 ---
 
 # Получить доступные варианты доставки
@@ -28,15 +28,12 @@ content_sha: bdba3b41a5229a5e
 - `delivery_schema` — string (MIX, FBO, FBS). Схема доставки: - `MIX` — на выбор Ozon; - `FBO` — FBO; - `FBS` — FBS. По умолчанию: `MIX`.
 - `delivery_type` — object. Способ доставки.
   - `courier` — object. Доставка курьером.
-    - `coordinates` — object. Координаты точки доставки.
-      - `latitude` — number<double>. Широта.
-      - `longitude` — number<double>. Долгота.
+    - `coordinates` — object **обязательный**. Координаты точки доставки.
+      - `latitude` — number<double> **обязательный**. Широта. Не может быть равна нулю.
+      - `longitude` — number<double> **обязательный**. Долгота. Не может быть равна нулю.
   - `pick_up` — object. Самовывоз.
     - `map_point_id` — integer<int64>. Идентификатор пункта самовывоза.
-- `items` — array[object]. Информация о товарах.
-  - `offer_id` — string. Идентификатор товара в системе продавца — артикул.
-  - `quantity` — integer<int64>. Количество товара.
-  - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.
+- `items` — array[object] **обязательный**. Информация о товарах.
 
 ## Ответы
 

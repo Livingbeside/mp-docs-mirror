@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/media-advertising/izmenit-kampaniu-mediinaya-reklama
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/media-advertising/izmenit-kampaniu-mediinaya-reklama"
-updated: "2026-12-03 13:43:42"
+updated: "2026-12-04 14:11:25"
 doc_id: 27933
-fetched_at: "2026-12-04T02:44:15Z"
-content_sha: b7770bf3856e3b1b
+fetched_at: "2026-12-05T02:47:21Z"
+content_sha: b820772ccd60d362
 ---
 
 # Как отредактировать и отключить кампанию в «Медийной рекламе»
@@ -19,8 +19,6 @@ _Главная / Продвижение / «Медийная реклама»_
 Рассказываем как изменить кампанию в «Медийной рекламе» на Ozon. Подробнее о том, что это такое и какие форматы есть в инструменте, можно узнать в [статье](/how-to-sell-effectively/media-advertising/mediinaya-reklama).
 
 # Как добавить баннер
-
-Если в кампанию уже добавлен баннер с местом размещения «Оффервол», добавить баннеры с другими местами размещения не получится. И наоборот, если в кампании уже есть баннеры с другими местами размещения, «Оффервол» добавить будет нельзя.
 
 1. На странице **[Продвижение → Медийная реклама](https://seller.ozon.ru/app/advertisement/!#/media)** откройте нужную кампанию.
 2. Нажмите **Добавить баннер**.

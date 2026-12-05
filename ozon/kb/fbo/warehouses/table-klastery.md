@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/warehouses/table-klastery
 source: "https://seller-edu.ozon.ru/libra/fbo/warehouses/table-klastery"
-updated: "2026-11-10 10:34:58"
+updated: "2026-12-04 16:03:18"
 doc_id: 690
-fetched_at: "2026-11-11T02:47:12Z"
-content_sha: be7ef4dfb026a82b
+fetched_at: "2026-12-05T02:47:21Z"
+content_sha: 945ff621e35e552c
 ---
 
 # Кластеры доставки
@@ -168,9 +168,11 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 
 Адыгейск РФЦ Ювелирный
 
+Краснодар Южный РФЦ
+
 Краснодар-2 РФЦ
 
-Краснодар РФЦ Негабарит
+Копанской РФЦ
 
 Новороссийск МРФЦ
 
