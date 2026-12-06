@@ -4,10 +4,10 @@ marketplace: ozon
 kind: section
 path: /account-brand
 source: "https://seller-edu.ozon.ru/libra/account-brand"
-updated: "2025-11-20 13:37:09"
+updated: "2026-12-05 17:07:19"
 doc_id: 1006
-fetched_at: "2026-11-27T02:44:47Z"
-content_sha: c1f321cd1d7da8fc
+fetched_at: "2026-12-06T02:47:12Z"
+content_sha: 827d1612679aae1d
 ---
 
 # Кабинет бренда
@@ -23,7 +23,6 @@ _Главная_
 - [Список продавцов бренда](https://seller-edu.ozon.ru/libra/account-brand/brand-sellers)
 - [Отзывы покупателей на товары бренда](https://seller-edu.ozon.ru/libra/account-brand/customer-reviews)
 - [Вопросы и ответы покупателей бренда](https://seller-edu.ozon.ru/libra/account-brand/vopros-otvet-kabinet-brenda)
-- [Вопросы и ответы о кабинете бренда](https://seller-edu.ozon.ru/libra/account-brand/faq)
 - [Подписка Premium Brand](https://seller-edu.ozon.ru/libra/account-brand/podpiska-premium-brand)
 - [Официальная витрина бренда](https://seller-edu.ozon.ru/libra/account-brand/oficialnaya-vitrina-brenda)
 - [Подборки товаров бренда](https://seller-edu.ozon.ru/libra/account-brand/podborki-tovarov-brenda)

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/oformlenie-magazina/store-name
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/oformlenie-magazina/store-name"
-updated: "2026-12-01 06:28:32"
+updated: "2026-12-05 16:56:18"
 doc_id: 1035
-fetched_at: "2026-12-02T02:48:40Z"
-content_sha: 21de5111ac2ac449
+fetched_at: "2026-12-06T02:47:12Z"
+content_sha: e19d4c65c85eb4a7
 ---
 
 # Изменить название или логотип магазина
@@ -63,6 +63,10 @@ _Главная / Работа с товарами / Оформление маг
 другие реквизиты — напишите в [поддержку](https://seller.ozon.ru/app/messenger?channel=SCRM): **Главное меню → Финансы и Кредитование → Финансы → Изменить реквизиты**. [Подробнее о смене реквизитов](/personal-account/vopros-otvet-rabota-v-kabinete#%D0%BA%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8?)
 
 email или телефон для уведомлений — отредактируйте их самостоятельно в [настройках](/personal-account/settings).
+
+Можно ли использовать название магазина по ранее расторгнутому договору
+
+Если вы расторгли с нами договор и заключили новый — можете использовать прежнее название магазина.
 
 # Как поменять логотип
 
