@@ -1,5 +1,5 @@
 ---
-title: Обновление таймера актуальности минимальной цены
+title: Обновить таймер актуальности ограничений для акций и стратегий
 api: ozon-seller
 method: POST
 path: /v1/product/action/timer/update
@@ -9,10 +9,10 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: f3519d87fa212d23
+content_sha: 236e548a995836b9
 ---
 
-# Обновление таймера актуальности минимальной цены
+# Обновить таймер актуальности ограничений для акций и стратегий
 
 `POST /v1/product/action/timer/update`
 

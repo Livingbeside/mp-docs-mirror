@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: d3131ac1c87c5fec
+content_sha: 6f6c200f4fbc1f55
 ---
 
 # Изменение статуса одного заказа
@@ -144,7 +144,7 @@ content_sha: d3131ac1c87c5fec
       - `phoneExtension` — string. Добавочный номер телефона.
       - `vehicleNumber` — string. Номер транспортного средства.
       - `vehicleDescription` — string. Описание транспортного средства. Например, модель и цвет.
-    - `dates` — object **обязательный**. Диапазон дат доставки.
+    - `dates` — object. Диапазон дат доставки.
       - `fromDate` — string<date-dd-MM-yyyy> **обязательный**. Ближайшая дата доставки. Формат даты: `ДД-ММ-ГГГГ`.
       - `toDate` — string<date-dd-MM-yyyy>. Самая поздняя дата доставки. Если `toDate` не указан, считается дата в параметре `fromDate`. Формат даты: `ДД-ММ-ГГГГ`.
       - `fromTime` — string<time>. Начало интервала времени доставки. Передается только вместе с параметром `type=DELIVERY`. Формат времени: 24-часовой, `ЧЧ:ММ`. Вместо `ММ` всегда указывайте `00` (исключение — `23:59`). Минимальное значение: `00:00`.

@@ -4,7 +4,7 @@ api: ozon-seller
 spec_version: 2.1
 operations: 500
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 8fd9e1f999576526
+content_sha: 2c2a346b61d667a5
 ---
 
 # Документация Ozon Seller API
@@ -18,7 +18,7 @@ content_sha: 8fd9e1f999576526
 
 > [Информационная платформа и сообщество разработчиков Ozon for dev](https://dev.ozon.ru/)
 
-[](https://seller-edu.ozon.ru/webinars/5940/)
+[](https://dev.ozon.ru/event/223-Obnovleniia-vitriny-Servisy-dlia-biznesa/)
 
 Версия спеки: `2.1` · методов: **500** · разделов справки: **29**
 
@@ -243,7 +243,7 @@ content_sha: 8fd9e1f999576526
 | `POST` | `/v1/pricing-strategy/strategy-ids-by-product-ids` | PricingStrategyAPI | [Список идентификаторов стратегий](pricingstrategyapi/post-v1-pricing-strategy-strategy-ids-by-product-ids.md) |
 | `POST` | `/v1/pricing-strategy/update` | PricingStrategyAPI | [Обновить стратегию](pricingstrategyapi/post-v1-pricing-strategy-update.md) |
 | `POST` | `/v1/product/action/timer/status` | Prices&StocksAPI | [Получить статус установленного таймера](prices-stocksapi/post-v1-product-action-timer-status.md) |
-| `POST` | `/v1/product/action/timer/update` | Prices&StocksAPI | [Обновление таймера актуальности минимальной цены](prices-stocksapi/post-v1-product-action-timer-update.md) |
+| `POST` | `/v1/product/action/timer/update` | Prices&StocksAPI | [Обновить таймер актуальности ограничений для акций и стратегий](prices-stocksapi/post-v1-product-action-timer-update.md) |
 | `POST` | `/v1/product/archive` | ProductAPI | [Перенести товар в архив](productapi/post-v1-product-archive.md) |
 | `POST` | `/v1/product/attributes/update` | ProductAPI | [Обновить характеристики товара](productapi/post-v1-product-attributes-update.md) |
 | `POST` | `/v1/product/certificate/bind` | CertificationAPI | [Привязать сертификат к товару](certificationapi/post-v1-product-certificate-bind.md) |

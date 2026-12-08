@@ -2,14 +2,14 @@
 title: Информация об одном заказе в магазине
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrder.md"
-fetched_at: "2026-12-03T03:15:15Z"
-content_sha: bcc3e94eede79799
+fetched_at: "2026-12-08T02:59:50Z"
+content_sha: 16c05b8ee5c5fd92
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.71.0
+    content: Diplodoc Platform v5.72.0
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/orders/getOrder.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrder.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrder.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
 
 <!-- source: ru/api/orders/getOrder.md -->
 <div class="openapi">
@@ -2870,29 +2870,6 @@ alternate:
   || **Name** | **Description** ||
   ||
   
-  _dates_{.json-schema-reset .json-schema-property .json-schema-required}
-  {.table-cell}|
-  **Type**: [OrderDeliveryDatesDTO](#entity-OrderDeliveryDatesDTO)
-  
-  Диапазон дат доставки.
-  
-  {% cut "**Example**" %}{.json-schema-example}
-  
-  ```json translate=no
-  {
-    "fromDate": "23-09-2022",
-    "toDate": null,
-    "fromTime": "12:00:00",
-    "toTime": "12:00:00",
-    "realDeliveryDate": null
-  }
-  ```
-  
-  {% endcut %}
-  {.table-cell}
-  ||
-  ||
-  
   _deliveryPartnerType_{.json-schema-reset .json-schema-property .json-schema-required}
   {.table-cell}|
   **Type**: [OrderDeliveryPartnerType](#entity-OrderDeliveryPartnerType)
@@ -3014,6 +2991,29 @@ alternate:
     "phoneExtension": "example",
     "vehicleNumber": "example",
     "vehicleDescription": "example"
+  }
+  ```
+  
+  {% endcut %}
+  {.table-cell}
+  ||
+  ||
+  
+  _dates_{.json-schema-reset .json-schema-property}
+  {.table-cell}|
+  **Type**: [OrderDeliveryDatesDTO](#entity-OrderDeliveryDatesDTO)
+  
+  Диапазон дат доставки.
+  
+  {% cut "**Example**" %}{.json-schema-example}
+  
+  ```json translate=no
+  {
+    "fromDate": "23-09-2022",
+    "toDate": null,
+    "fromTime": "12:00:00",
+    "toTime": "12:00:00",
+    "realDeliveryDate": null
   }
   ```
   

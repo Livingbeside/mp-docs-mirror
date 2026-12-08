@@ -2,14 +2,14 @@
 title: Отчет по бусту продаж
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBoostConsolidatedReport.md"
-fetched_at: "2026-12-03T03:15:01Z"
-content_sha: bdee4403fa202299
+fetched_at: "2026-12-08T02:59:36Z"
+content_sha: fe24bec3ea60c72f
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.71.0
+    content: Diplodoc Platform v5.72.0
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/reports/generateBoostConsolidatedReport.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBoostConsolidatedReport.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBoostConsolidatedReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -480,6 +480,22 @@ alternate:
   
   <div class="openapi-entity">
   
+  ### ReportId {#entity-ReportId}
+  
+  Идентификатор отчета или документа, полученный после запуска генерации.
+  
+  **Type**: string
+  
+  _Min length:_{.json-schema-reset .json-schema-assertion} `1`
+  
+  _Max length:_{.json-schema-reset .json-schema-assertion} `255`
+  
+  _Example:_{.json-schema-reset .json-schema-example} `example`
+  
+  </div>
+  
+  <div class="openapi-entity">
+  
   ### GenerateReportDTO {#entity-GenerateReportDTO}
   
   Идентификатор, который понадобится для отслеживания статуса генерации и получения готового отчета или документа.
@@ -499,9 +515,13 @@ alternate:
   
   _reportId_{.json-schema-reset .json-schema-property .json-schema-required}
   {.table-cell}|
-  **Type**: string
+  **Type**: [ReportId](#entity-ReportId)
   
-  Идентификатор, который понадобится для отслеживания статуса генерации и получения готового отчета или документа.
+  Идентификатор отчета или документа, полученный после запуска генерации.
+  
+  _Min length:_{.json-schema-reset .json-schema-assertion} `1`
+  
+  _Max length:_{.json-schema-reset .json-schema-assertion} `255`
   
   _Example:_{.json-schema-reset .json-schema-example} `example`
   {.table-cell}
@@ -950,14 +970,14 @@ alternate:
       required: false
       schema:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+          /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
     - name: sourceType
       in: query
       required: false
       description: "Признак типа кабинета, от имени которого вызывается метод:\n{% if audience == \"partner\" %}\n\n- `SELLER` — продавец.\n\n{% endif %}\n\n- `ADVERTISER` — рекламодатель.\n\n{% if audience == \"advertiser\" %}\n\n{% note info \"Обязательно указывайте sourceType=ADVERTISER в каждом запросе.\" %}\n\n\_\n\n{% endnote %}\n\n{% endif %}\n"
       schema:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SourceType
+          /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SourceType
         default: SELLER
   headers: []
   body: |-

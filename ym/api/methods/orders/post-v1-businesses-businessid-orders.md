@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 633fb32639db9909
+content_sha: ce2181e84fcdc946
 ---
 
 # Информация о заказах в кабинете
@@ -167,7 +167,7 @@ content_sha: 633fb32639db9909
     - `warehouseId` — string. Идентификатор склада в системе магазина, на который сформирован заказ.
     - `deliveryPartnerType` — string (SHOP, YANDEX_MARKET, UNKNOWN) **обязательный**. Тип сотрудничества со службой доставки в рамках указанного заказа.
     - `dispatchType` — string (UNKNOWN, BUYER, MARKET_BRANDED_OUTLET, SHOP_OUTLET). Способ доставки: * `BUYER` — курьерская доставка покупателю. * `MARKET_BRANDED_OUTLET` — доставка в пункт выдачи заказов Маркета. * `SHOP_OUTLET` — доставка в пункт выдачи заказов магазина. * `UNKNOWN` — неизвестный тип.
-    - `dates` — object **обязательный**. Диапазон дат доставки.
+    - `dates` — object. Диапазон дат доставки.
       - `fromDate` — string<date> **обязательный**. Ближайшая дата доставки. Формат даты: `ГГГГ-ММ-ДД`.
       - `toDate` — string<date>. Самая поздняя дата доставки. Если `toDate` не указан, считается дата в параметре `fromDate`. Формат даты: `ГГГГ-ММ-ДД`.
       - `fromTime` — string<time>. Начало интервала времени доставки. Передается только вместе с параметром `type=DELIVERY`. Формат времени: 24-часовой, `ЧЧ:ММ`. Вместо `ММ` всегда указывайте `00` (исключение — `23:59`). Минимальное значение: `00:00`.

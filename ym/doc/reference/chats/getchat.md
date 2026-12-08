@@ -2,14 +2,14 @@
 title: Получение чата по идентификатору
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/chats/getChat.md"
-fetched_at: "2026-12-03T03:15:08Z"
-content_sha: b222ae3a7995a6d7
+fetched_at: "2026-12-08T02:59:44Z"
+content_sha: 7a357ee1d9377af8
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.71.0
+    content: Diplodoc Platform v5.72.0
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/chats/getChat.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/chats/getChat.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/chats/getChat.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
 
 <!-- source: ru/api/chats/getChat.md -->
 <div class="openapi">

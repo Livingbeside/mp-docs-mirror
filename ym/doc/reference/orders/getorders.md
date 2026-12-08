@@ -2,14 +2,14 @@
 title: Информация о заказах в магазине
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md"
-fetched_at: "2026-12-03T03:15:16Z"
-content_sha: f93ca85eb4ee2e1f
+fetched_at: "2026-12-08T02:59:51Z"
+content_sha: 078ebf84d9a753ad
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.71.0
+    content: Diplodoc Platform v5.72.0
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/orders/getOrders.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
 
 <!-- source: ru/api/orders/getOrders.md -->
 <div class="openapi">
@@ -3426,29 +3426,6 @@ alternate:
   || **Name** | **Description** ||
   ||
   
-  _dates_{.json-schema-reset .json-schema-property .json-schema-required}
-  {.table-cell}|
-  **Type**: [OrderDeliveryDatesDTO](#entity-OrderDeliveryDatesDTO)
-  
-  Диапазон дат доставки.
-  
-  {% cut "**Example**" %}{.json-schema-example}
-  
-  ```json translate=no
-  {
-    "fromDate": "23-09-2022",
-    "toDate": null,
-    "fromTime": "12:00:00",
-    "toTime": "12:00:00",
-    "realDeliveryDate": null
-  }
-  ```
-  
-  {% endcut %}
-  {.table-cell}
-  ||
-  ||
-  
   _deliveryPartnerType_{.json-schema-reset .json-schema-property .json-schema-required}
   {.table-cell}|
   **Type**: [OrderDeliveryPartnerType](#entity-OrderDeliveryPartnerType)
@@ -3570,6 +3547,29 @@ alternate:
     "phoneExtension": "example",
     "vehicleNumber": "example",
     "vehicleDescription": "example"
+  }
+  ```
+  
+  {% endcut %}
+  {.table-cell}
+  ||
+  ||
+  
+  _dates_{.json-schema-reset .json-schema-property}
+  {.table-cell}|
+  **Type**: [OrderDeliveryDatesDTO](#entity-OrderDeliveryDatesDTO)
+  
+  Диапазон дат доставки.
+  
+  {% cut "**Example**" %}{.json-schema-example}
+  
+  ```json translate=no
+  {
+    "fromDate": "23-09-2022",
+    "toDate": null,
+    "fromTime": "12:00:00",
+    "toTime": "12:00:00",
+    "realDeliveryDate": null
   }
   ```
   
@@ -5615,7 +5615,7 @@ alternate:
         uniqueItems: true
         items:
           $ref: >-
-            /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderStatusType
+            /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderStatusType
     - description: >
         Этап обработки заказа (статус `PROCESSING`) или причина отмены заказа
         (статус `CANCELLED`).
@@ -5697,7 +5697,7 @@ alternate:
         uniqueItems: true
         items:
           $ref: >-
-            /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderSubstatusType
+            /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderSubstatusType
     - description: >
         Начальная дата для фильтрации заказов по дате оформления.
   
@@ -5830,7 +5830,7 @@ alternate:
       required: false
       schema:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderDeliveryDispatchType
+          /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderDeliveryDispatchType
     - description: |
         Фильтрация заказов по типам:
   
@@ -5846,8 +5846,8 @@ alternate:
     - description: >
         Фильтр для получения заказов, в которых есть хотя бы один товар с кодом
         идентификации в системе [«Честный ЗНАК»](https://честныйзнак.рф/) или
-        [«ASL BELGISI»](https://aslbelgisi.uz) (для продавцов Market
-        Yandex Go):
+        [«ASL BELGISI»](https://aslbelgisi.uz) (для продавцов :no-translate[Market
+        Yandex Go]):
   
   
         * `true` — да.
@@ -5892,7 +5892,7 @@ alternate:
       required: false
       schema:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderBuyerType
+          /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderBuyerType
     - name: page
       description: >
         {% note warning "Параметр устарел и будет отключен 05.10.2026." %}

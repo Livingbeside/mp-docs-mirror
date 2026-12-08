@@ -2,14 +2,14 @@
 title: Информация о заказах в кабинете
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getBusinessOrders.md"
-fetched_at: "2026-12-03T03:14:29Z"
-content_sha: 75087c32f461ecaa
+fetched_at: "2026-12-08T02:59:02Z"
+content_sha: 46c0feed5de75083
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.71.0
+    content: Diplodoc Platform v5.72.0
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/orders/getBusinessOrders.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getBusinessOrders.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getBusinessOrders.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
 
 <!-- source: ru/api/orders/getBusinessOrders.md -->
 <div class="openapi">
@@ -3888,29 +3888,6 @@ alternate:
   || **Name** | **Description** ||
   ||
   
-  _dates_{.json-schema-reset .json-schema-property .json-schema-required}
-  {.table-cell}|
-  **Type**: [BusinessOrderDeliveryDatesDTO](#entity-BusinessOrderDeliveryDatesDTO)
-  
-  Диапазон дат доставки.
-  
-  {% cut "**Example**" %}{.json-schema-example}
-  
-  ```json translate=no
-  {
-    "fromDate": "2025-01-01",
-    "toDate": "2025-01-01",
-    "fromTime": "12:00:00",
-    "toTime": "12:00:00",
-    "realDeliveryDate": "2025-01-01"
-  }
-  ```
-  
-  {% endcut %}
-  {.table-cell}
-  ||
-  ||
-  
   _deliveryPartnerType_{.json-schema-reset .json-schema-property .json-schema-required}
   {.table-cell}|
   **Type**: [OrderDeliveryPartnerType](#entity-OrderDeliveryPartnerType)
@@ -4047,6 +4024,29 @@ alternate:
       "type": "OTHER",
       "parent": null
     }
+  }
+  ```
+  
+  {% endcut %}
+  {.table-cell}
+  ||
+  ||
+  
+  _dates_{.json-schema-reset .json-schema-property}
+  {.table-cell}|
+  **Type**: [BusinessOrderDeliveryDatesDTO](#entity-BusinessOrderDeliveryDatesDTO)
+  
+  Диапазон дат доставки.
+  
+  {% cut "**Example**" %}{.json-schema-example}
+  
+  ```json translate=no
+  {
+    "fromDate": "2025-01-01",
+    "toDate": "2025-01-01",
+    "fromTime": "12:00:00",
+    "toTime": "12:00:00",
+    "realDeliveryDate": "2025-01-01"
   }
   ```
   
@@ -6526,7 +6526,7 @@ alternate:
             - OTHER
         minItems: 1
     $defs:
-      /home/sandbox/.ya/build/build_root/qhco/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/api/getBusinessOrders.yaml#/OrderDatesFilterDTO:
+      /home/sandbox/.ya/build/build_root/whbg/00000b/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/api/getBusinessOrders.yaml#/OrderDatesFilterDTO:
         type: object
         description: Фильтр по датам заказов.
         properties:

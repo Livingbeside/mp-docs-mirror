@@ -6,8 +6,8 @@ path: /digest
 source: "https://seller-edu.ozon.ru/libra/digest"
 updated: "2026-01-16 15:26:37"
 doc_id: 34908
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: f485e77646dfff9c
+fetched_at: "2026-12-08T02:55:42Z"
+content_sha: 6ebf5558fb8ec79e
 ---
 
 # Дайджест изменений
@@ -15,7 +15,6 @@ content_sha: f485e77646dfff9c
 _Главная_
 
 ## Вложенные разделы
-- [Что нового в Базе знаний: 19–23 января](https://seller-edu.ozon.ru/libra/digest/chto-novogo-19-23-jan)
 - [Что нового в Базе знаний: 26–30 января](https://seller-edu.ozon.ru/libra/digest/chto-novogo-26-30-jan)
 - [Что нового в Базе знаний: 2–6 февраля](https://seller-edu.ozon.ru/libra/digest/chto-novogo-2-6-feb)
 - [Что нового в Базе знаний: 9–13 февраля](https://seller-edu.ozon.ru/libra/digest/chto-novogo-9-13-feb)
@@ -60,3 +59,4 @@ _Главная_
 - [Что нового в Базе знаний: 9-13 ноября](https://seller-edu.ozon.ru/libra/digest/chto-novogo-9-13-noyabrya)
 - [Что нового в Базе знаний: 16-20 ноября](https://seller-edu.ozon.ru/libra/digest/chto-novogo-16-20-noyabrya26)
 - [Что нового в Базе знаний: 23-27 ноября](https://seller-edu.ozon.ru/libra/digest/chto-novogo-23-27-noyabrya)
+- [Что нового в Базе знаний: 30 ноября — 4 декабря](https://seller-edu.ozon.ru/libra/digest/chto-novogo-v-baze-znanii-30-noyabrya--4-dekabrya)

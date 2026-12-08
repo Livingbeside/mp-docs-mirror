@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/warehouses/adresa-skladov-fbo
 source: "https://seller-edu.ozon.ru/libra/fbo/warehouses/adresa-skladov-fbo"
-updated: "2026-12-04 15:58:23"
+updated: "2026-12-07 11:12:57"
 doc_id: 13009
-fetched_at: "2026-12-05T02:47:21Z"
-content_sha: 4f4dcab9e42b2177
+fetched_at: "2026-12-08T02:55:42Z"
+content_sha: 5fbd7e6e23c75c1f
 ---
 
 # Адреса и реквизиты складов и пунктов приёма Ozon
@@ -2580,6 +2580,12 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 **ИНН / КПП склада:** 7704217370 / 504445008
 
 **График приёма поставок: **с 08:00 до 20:00
+
+## МО Шарапово
+
+Открыт для записи и приёма поставок с 7 декабря 2026 года.
+
+**Название в системе:** МО_ШАРАПОВО_1_ХАБ
 
 ## МО Щербинка
 

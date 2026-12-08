@@ -2,14 +2,14 @@
 title: Получение листа сборки
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md"
-fetched_at: "2026-12-03T03:14:38Z"
-content_sha: 5051793029fba79d
+fetched_at: "2026-12-08T02:59:16Z"
+content_sha: 784770fe248fa870
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.71.0
+    content: Diplodoc Platform v5.72.0
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/reports/generateShipmentListDocumentReport.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22437305
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
 
 <!-- source: ru/api/reports/generateShipmentListDocumentReport.md -->
 <div class="openapi">
@@ -334,6 +334,22 @@ alternate:
   
   <div class="openapi-entity">
   
+  ### ReportId {#entity-ReportId}
+  
+  Идентификатор отчета или документа, полученный после запуска генерации.
+  
+  **Type**: string
+  
+  _Min length:_{.json-schema-reset .json-schema-assertion} `1`
+  
+  _Max length:_{.json-schema-reset .json-schema-assertion} `255`
+  
+  _Example:_{.json-schema-reset .json-schema-example} `example`
+  
+  </div>
+  
+  <div class="openapi-entity">
+  
   ### GenerateReportDTO {#entity-GenerateReportDTO}
   
   Идентификатор, который понадобится для отслеживания статуса генерации и получения готового отчета или документа.
@@ -353,9 +369,13 @@ alternate:
   
   _reportId_{.json-schema-reset .json-schema-property .json-schema-required}
   {.table-cell}|
-  **Type**: string
+  **Type**: [ReportId](#entity-ReportId)
   
-  Идентификатор, который понадобится для отслеживания статуса генерации и получения готового отчета или документа.
+  Идентификатор отчета или документа, полученный после запуска генерации.
+  
+  _Min length:_{.json-schema-reset .json-schema-assertion} `1`
+  
+  _Max length:_{.json-schema-reset .json-schema-assertion} `255`
   
   _Example:_{.json-schema-reset .json-schema-example} `example`
   {.table-cell}
