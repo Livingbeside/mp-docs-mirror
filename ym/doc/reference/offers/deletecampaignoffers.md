@@ -2,14 +2,14 @@
 title: Удаление товаров из ассортимента магазина
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/offers/deleteCampaignOffers.md"
-fetched_at: "2026-12-08T02:58:53Z"
-content_sha: eabef95090af69e8
+fetched_at: "2026-12-09T02:47:04Z"
+content_sha: 1aed478a5bed62b5
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.72.0
+    content: Diplodoc Platform v5.73.1
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/offers/deleteCampaignOffers.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/offers/deleteCampaignOffers.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/offers/deleteCampaignOffers.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22539340
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22539340
 
 <!-- source: ru/api/offers/deleteCampaignOffers.md -->
 <div class="openapi">

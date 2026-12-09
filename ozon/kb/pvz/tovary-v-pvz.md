@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /pvz/tovary-v-pvz
 source: "https://seller-edu.ozon.ru/libra/pvz/tovary-v-pvz"
-updated: "2026-11-11 14:32:08"
+updated: "2026-12-08 10:10:33"
 doc_id: 85093
-fetched_at: "2026-11-12T02:52:27Z"
-content_sha: 96d5f92b811183ca
+fetched_at: "2026-12-09T02:43:46Z"
+content_sha: 30aacf8cc5a15d69
 ---
 
 # Размещение товаров в ПВЗ
@@ -58,7 +58,9 @@ _Главная / Поставка на ПВЗ_
 
 # Как сделать поставку в ПВЗ
 
-Перейдите в раздел **[FBO → Заявки на поставку](https://seller.ozon.ru/app/supply/orders)**** **и нажмите **Создать поставку в ПВЗ**.
+В личном кабинете на сайте: перейдите в раздел **[FBO → Заявки на поставку](https://seller.ozon.ru/app/supply/orders)**** **и нажмите **Создать поставку в ПВЗ**.
+
+В мобильном приложении Ozon Seller: нажмите** Меню → FBO → Заявки на поставку → Создать поставку в ПВЗ**.
 
 [Как создать заявку на поставку в ПВЗ](https://seller-edu.ozon.ru/libra/pvz/sozdanie-zayavki-na-postavku-v-pvz)
 
@@ -101,8 +103,6 @@ _Главная / Поставка на ПВЗ_
 # Какие товары не получится разместить в ПВЗ
 
 Не сможем принять в ПВЗ товары:
-
-несортируемые;
 
 крупногабаритные;
 

@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: f7dc9b0de19d3b48
+content_sha: d4de481a75307b34
 ---
 
 # Детальная информация по заказам
@@ -78,6 +78,7 @@ content_sha: f7dc9b0de19d3b48
       - `shopServiceType` — string (INSTALLATION, ASSEMBLY, UTILIZATION). Тип услуги магазина. Возвращается для отдельной позиции установки, сборки или утилизации по модели DBS.
       - `marketSku` — integer<int64>. Идентификатор карточки товара на Маркете.
       - `shopSku` — string. Ваш SKU — идентификатор товара в вашей системе. Правила использования SKU: * У каждого товара SKU должен быть свой. * Уже заданный SKU нельзя освободить и использовать заново для другого товара. Каждый товар должен получать новый идентификатор, до того никогда не использовавшийся в вашем каталоге. SKU товара можно изменить в кабинете продавца на Маркете. О том, как это сделать, читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/assortment/operations/edit-sku). {% note warning %} Пробельные символы в начале и конце значения автоматически удаляются. Например, `" SKU123 "` и `"SKU123"` будут обработаны как одинаковые значения. {% endnote %} [Что такое SKU и как его назначать](https://yandex.ru/support/marketplace/assortment/add/index.html#fields)
+      - `orderType` — string (PERSON, BUSINESS, EXTERNAL_PERSON, EXTERNAL_BUSINESS, EXPROPRIATION). Тип заказа для позиции товара.
       - `count` — integer<int32>. Количество единиц товара или услуги магазина с учетом удаленных или отмененных единиц. Если из заказа удалены все единицы товара или полностью отменена услуга, позиция попадет только в список `initialItems`.
       - `prices` — array[object]. Цена или скидки на товар или услугу магазина.
         - `type` — string (BUYER, CASHBACK, MARKETPLACE). Тип скидки или цена товара.
@@ -101,6 +102,7 @@ content_sha: f7dc9b0de19d3b48
       - `shopServiceType` — string (INSTALLATION, ASSEMBLY, UTILIZATION). Тип услуги магазина. Возвращается для отдельной позиции установки, сборки или утилизации по модели DBS.
       - `marketSku` — integer<int64>. Идентификатор карточки товара на Маркете.
       - `shopSku` — string. Ваш SKU — идентификатор товара в вашей системе. Правила использования SKU: * У каждого товара SKU должен быть свой. * Уже заданный SKU нельзя освободить и использовать заново для другого товара. Каждый товар должен получать новый идентификатор, до того никогда не использовавшийся в вашем каталоге. SKU товара можно изменить в кабинете продавца на Маркете. О том, как это сделать, читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/assortment/operations/edit-sku). {% note warning %} Пробельные символы в начале и конце значения автоматически удаляются. Например, `" SKU123 "` и `"SKU123"` будут обработаны как одинаковые значения. {% endnote %} [Что такое SKU и как его назначать](https://yandex.ru/support/marketplace/assortment/add/index.html#fields)
+      - `orderType` — string (PERSON, BUSINESS, EXTERNAL_PERSON, EXTERNAL_BUSINESS, EXPROPRIATION). Тип заказа для позиции товара.
       - `count` — integer<int32>. Количество единиц товара или услуги магазина с учетом удаленных или отмененных единиц. Если из заказа удалены все единицы товара или полностью отменена услуга, позиция попадет только в список `initialItems`.
       - `prices` — array[object]. Цена или скидки на товар или услугу магазина.
         - `type` — string (BUYER, CASHBACK, MARKETPLACE). Тип скидки или цена товара.

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/rabota-so-stokom/upravlenie-ostatkami-i-likvidnost-tovarov
 source: "https://seller-edu.ozon.ru/libra/fbo/rabota-so-stokom/upravlenie-ostatkami-i-likvidnost-tovarov"
-updated: "2026-11-13 12:49:04"
+updated: "2026-12-08 14:13:01"
 doc_id: 21142
-fetched_at: "2026-11-14T02:49:09Z"
-content_sha: b182c6a2ebb17fcb
+fetched_at: "2026-12-09T02:43:46Z"
+content_sha: eb10c393b57759c2
 ---
 
 # Управление остатками и ликвидность товаров
@@ -15,6 +15,8 @@ content_sha: b182c6a2ebb17fcb
 _Главная / Продажа со склада Ozon (FBO) / Работа с остатками_
 
 Где посмотреть остатки и ликвидность товаров
+
+# Видео «Управление остатками»
 
 # Где посмотреть остатки товаров
 

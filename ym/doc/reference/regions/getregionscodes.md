@@ -2,14 +2,14 @@
 title: Список допустимых кодов стран
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/regions/getRegionsCodes.md"
-fetched_at: "2026-12-08T02:59:49Z"
-content_sha: acb41c6f9a3092b7
+fetched_at: "2026-12-09T02:48:00Z"
+content_sha: fb9257a693293e36
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.72.0
+    content: Diplodoc Platform v5.73.1
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/regions/getRegionsCodes.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/regions/getRegionsCodes.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/regions/getRegionsCodes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22539340
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22519792
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22539340
 
 <!-- source: ru/api/regions/getRegionsCodes.md -->
 <div class="openapi">
