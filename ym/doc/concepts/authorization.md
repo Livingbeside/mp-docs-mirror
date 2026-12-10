@@ -2,8 +2,8 @@
 title: Авторизация
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/authorization.md"
-fetched_at: "2026-12-09T02:46:26Z"
-content_sha: 95aa6bd4be07b3d7
+fetched_at: "2026-12-10T02:53:34Z"
+content_sha: 46c08ba3bba938a7
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/authorization.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22539340
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22567679
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22539340
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22567679
 
 # Авторизация
 

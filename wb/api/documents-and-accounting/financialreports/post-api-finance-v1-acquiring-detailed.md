@@ -9,7 +9,7 @@ tags:
 spec_version: finances
 source: "https://dev.wildberries.ru/docs/openapi/documents-and-accounting"
 deprecated: false
-content_sha: 19521286c2fa1ebb
+content_sha: 73c09ddf102e2a57
 ---
 
 # Детализации к отчётам об издержках на приём платежей за период
@@ -20,7 +20,8 @@ content_sha: 19521286c2fa1ebb
 
  Метод [доступен](./api-information#tag/authorization/Pravila-ispolzovaniya-tokenov-dostupa-k-API) по
  Персональному токену, 
- Сервисному токену
+ Сервисному токену, 
+ Базовому токену с секретом
 
 Метод возвращает детализации к [отчётам об издержках на приём платежей](https://seller.wildberries.ru/suppliers-mutual-settlements/reports-implementations/acquiring-reports) за указанный период.
 

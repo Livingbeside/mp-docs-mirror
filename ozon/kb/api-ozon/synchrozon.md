@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /api-ozon/synchrozon
 source: "https://seller-edu.ozon.ru/libra/api-ozon/synchrozon"
-updated: "2026-11-16 09:46:39"
+updated: "2026-12-09 15:46:11"
 doc_id: 982
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: de9363f254ec428f
+fetched_at: "2026-12-10T02:50:34Z"
+content_sha: 8c051ddd239cc5a2
 ---
 
 # Synchrozon для 1C
@@ -69,7 +69,7 @@ Synchrozon — это бесплатная подсистема для 1С, ко
 
 Скачать мастер установки — [SynchrozonInstallAndUpdate (ZIP)](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/api-ozon/synchrozon/SynchrozonInstallAndUpdate-0-2-11_1732270220.zip).
 
-Актуальная версия модуля 0.3.3 от 12.11.2026. Посмотреть информацию о последних изменениях в модуле Synchrozon для [1С УНФ](/api-ozon/versii-synchrozon) и [1С УТ/КА/ERP](/api-ozon/versii-synchrozon-erp).
+Актуальная версия модуля 0.4 от 09.12.2026. Посмотреть информацию о последних изменениях в модуле Synchrozon для [1С УНФ](/api-ozon/versii-synchrozon) и [1С УТ/КА/ERP](/api-ozon/versii-synchrozon-erp).
 
 # Как установить Synchrozon
 

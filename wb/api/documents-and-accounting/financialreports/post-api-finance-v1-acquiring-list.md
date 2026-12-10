@@ -9,7 +9,7 @@ tags:
 spec_version: finances
 source: "https://dev.wildberries.ru/docs/openapi/documents-and-accounting"
 deprecated: false
-content_sha: 0ad97d33a772f405
+content_sha: 37974293f6dd6329
 ---
 
 # Список отчётов об издержках на приём платежей
@@ -20,7 +20,8 @@ content_sha: 0ad97d33a772f405
 
  Метод [доступен](./api-information#tag/authorization/Pravila-ispolzovaniya-tokenov-dostupa-k-API) по
  Персональному токену, 
- Сервисному токену
+ Сервисному токену, 
+ Базовому токену с секретом
 
 Метод возвращает список отчётов об издержках на приём платежей по формату [таблицы отчётов](https://seller.wildberries.ru/suppliers-mutual-settlements/reports-implementations/acquiring-reports).
 

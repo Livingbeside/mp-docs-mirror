@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-start/self-employed
 source: "https://seller-edu.ozon.ru/libra/how-to-start/self-employed"
-updated: "2026-09-07 09:45:36"
+updated: "2026-12-09 10:29:19"
 doc_id: 1038
-fetched_at: "2026-09-08T01:39:31Z"
-content_sha: cbace3780ffce895
+fetched_at: "2026-12-10T02:50:34Z"
+content_sha: f0c60a7b40371885
 ---
 
 # Самозанятые продавцы: ИП и физлица на НПД
@@ -164,19 +164,11 @@ _Главная / Начало работы на Ozon_
 
 Вам не нужно сдавать декларацию. Вместо этого самозанятые пробивают чеки НПД в приложении «Мой налог». По ним формируется сумма налога к уплате. Отчётные документы загружаем в течение 5 рабочих дней следующего месяца, а сформировать чек НПД нужно не позднее 9 числа следующего за тем, в котором производились расчёты с покупателями.
 
-На какую сумму мне формировать чек НПД? Из какой графы какого отчёта брать данные?
+На какую сумму и по каким документам мне необходимо формировать чеки на НПД?
 
-Формируйте чек НПД с помощью приложения «Мой налог» для физлица (или юрлица, если речь про премии и другие доплаты от Ozon) на сумму равную сумме продаж по итогам месяца до 9 числа следующего месяца.
+Формируйте чек НПД с помощью приложения «Мой налог» для физлица (или юрлица, если речь о премии и других доплатах от Ozon) на сумму равную сумме продаж по итогам месяца до 9 числа следующего месяца.
 
-Чтобы посмотреть сумму проданных товаров, перейдите в раздел **[Финансы ](https://seller.ozon.ru/app/finances/documents?type=realizationReports&year=2025)**[→](https://seller.ozon.ru/app/finances/documents?type=realizationReports&year=2025)**[ Документы ](https://seller.ozon.ru/app/finances/documents?type=realizationReports&year=2025)**[→](https://seller.ozon.ru/app/finances/documents?type=realizationReports&year=2025)**[ Отчёты о реализации](https://seller.ozon.ru/app/finances/documents?type=realizationReports&year=2025)** и скачайте [отчёт о реализации](/finances-documents/documents/otchet-o-realizacii-tovarov) товаров. Нужное значение указано в столбце **Реализовано на сумму**.** **Значение в столбце **Баллы за скидки** учитывать не нужно. Сумму полученной предоплаты за товары вы сможете найти в отчёте по предоплатам в разделе **[Финансы](https://seller.ozon.ru/app/finances/documents?type=analyticalReports&year=2025)**[ → ](https://seller.ozon.ru/app/finances/documents?type=analyticalReports&year=2025)**[Документы](https://seller.ozon.ru/app/finances/documents?type=analyticalReports&year=2025)**[ → ](https://seller.ozon.ru/app/finances/documents?type=analyticalReports&year=2025)**[Аналитические отчёты](https://seller.ozon.ru/app/finances/documents?type=analyticalReports&year=2025)**.
-
-Нужно ли мне учитывать баллы за скидки в чеке НПД?
-
-Нет.
-
-Нужно ли мне формировать чек НПД на премию за неиспользованные баллы?
-
-Премия — доход, который вы получили от нас, поэтому вам нужно создать отдельный чек НПД на реализацию юридическому лицу на сумму премии и указать в нём ИНН Ozon.
+Список документов, по которым нужно формировать чеки, можно найти в таблице. [Какие данные из документов нужны для налоговой декларации](https://seller-edu.ozon.ru/libra/finances-documents/documents/reporting-documents#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8%D0%B7-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D1%83%D0%B6%D0%BD%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D0%B8-%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
 
 Когда мне нужно формировать чек НПД?
 

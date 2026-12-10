@@ -2,7 +2,7 @@
 title: Инструкция для продавцов Uzum Market — оглавление
 marketplace: uzum
 source: "https://seller.uzum.uz/manual/"
-content_sha: 776ac214d422cc22
+content_sha: 078afda3457dd291
 ---
 
 # Инструкция для продавцов Uzum Market
@@ -70,6 +70,12 @@ content_sha: 776ac214d422cc22
   - 1.1 Принципы работы Uzum Market
   - 1.2 Как работает фулфилмент Uzum
 - [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-11-09/uz.md)
+  - 1.1 Uzum Market ning ishlash printsiplari
+  - 1.2 Uzum fulfilment qanday ishlaydi
+- [1. Как работает Uzum Market для продавцов](editions/2026-11-20.md)
+  - 1.1 Принципы работы Uzum Market
+  - 1.2 Как работает фулфилмент Uzum
+- [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-11-20/uz.md)
   - 1.1 Uzum Market ning ishlash printsiplari
   - 1.2 Uzum fulfilment qanday ishlaydi
 - [2. Требования к товарам и поставщикам](2-seller-requirements.md)
@@ -260,8 +266,12 @@ content_sha: 776ac214d422cc22
   - 3.1.2 Срочный вывод денег
   - 3.1.3 Список выводов
   - 3.2 Тарифы маркетплейса
-  - 3.2.1 Особенности расчётов в рамках проекта EDBS
-  - 3.3 Отчеты и закрывающие документы
+  - 3.2.1 Комиссия за продажу и логистический сбор
+  - 3.2.2 Плата за хранение товаров на складе
+  - 3.2.3 Особенности расчётов в рамках проекта EDBS
+  - 3.3 Список прочих доступных услуг маркетплейса
+  - 3.4 Список возможных штрафов маркетплейса
+  - 3.5 Отчеты и закрывающие документы
 - [3. Тарифы и вывод выручки](editions/2022-11-25/3-tariffs.md)
   - 3.1 Вывод денежных средств
   - 3.2 Тарифы маркетплейса
@@ -1049,9 +1059,7 @@ content_sha: 776ac214d422cc22
   - 6.4 Регламент поставок: таймслоты, приёмка, расхождения
   - 6.5 Подготовка товара к сдаче на склад
   - 6.6 Отправка товара на склад
-  - 6.7 Условия хранения товара на складе
-  - 6.8 Компенсация за утерянный или поврежденный товар
-  - 6.9 Центр подготовки товаров
+  - 6.7 Центр подготовки товаров
 - [6. Подготовка и отправка товаров на склад](editions/2022-11-25/6-product-preparation.md)
   - 6.1 Проверка и упаковка товара
   - 6.2 Формирование и печать штрихкода
@@ -1533,6 +1541,24 @@ content_sha: 776ac214d422cc22
   - 7.6 Tоvar kartоchkasini blоklash
   - 7.7 SKU blokirovkasi
   - 7.8 Qaytarish aktlari boʻyicha tovarlar utilizatsiyasi
+- [7. Работа с площадкой](editions/2026-11-20/7-work.md)
+  - 7.1 Работа с карточкой товара и редактирование
+  - 7.2 Отзывы
+  - 7.3 Чат с покупателем
+  - 7.4 Возвраты товаров покупателями и брак
+  - 7.5 Возвраты товаров со склада
+  - 7.6 Блокировка карточки товара
+  - 7.7 Блокировка SKU
+  - 7.8 Утилизация товаров по возвратным накладным
+- [7. Maydon bilan ishlash](editions/2026-11-20/uz/7-work.md)
+  - 7.1 Tоvar kartоchkasi bilan ishlash va tahrirlash
+  - 7.2 Fikr-mulоhazalar
+  - 7.3 Хaridоr bilan chat
+  - 7.4 Хaridоrlar tоmоnidan tоvarlarning qaytarib berilishi va yarоqsiz mahsulоtlar
+  - 7.5 Tоvarlarni оmbоrdan qaytarish
+  - 7.6 Tоvar kartоchkasini blоklash
+  - 7.7 SKU blokirovkasi
+  - 7.8 Qaytarish aktlari boʻyicha tovarlar utilizatsiyasi
 - [8. Работа с заказами по схеме FBS](8-fbs.md)
   - 8.1 Как начать продавать по FBS
   - 8.2 Как создать и настроить склад
@@ -1705,6 +1731,12 @@ content_sha: 776ac214d422cc22
   - 9.4 Как работают возвраты DBS
   - 9.5 Что такое рейтинг продавца по DBS
 - [9. DBS sxemasi bo‘yicha buyurtmalar bilan ishlash](editions/2025-02-28/uz/9-dbs.md)
+  - 9.1 DBS bo‘yicha sotish qanday boshlanadi
+  - 9.2 Ombor qanday yaratiladi va sozlanadi
+  - 9.3 DBS buyurtmarlari bilan qanday ishlanadi
+  - 9.4 DBS qaytarishlari qanday ishlaydi
+  - 9.5 Sotuvchining DBS bo‘yicha reytingi nima
+- [9. DBS sxemasi bo‘yicha buyurtmalar bilan ishlash](editions/2026-11-20/uz/9-dbs.md)
   - 9.1 DBS bo‘yicha sotish qanday boshlanadi
   - 9.2 Ombor qanday yaratiladi va sozlanadi
   - 9.3 DBS buyurtmarlari bilan qanday ishlanadi

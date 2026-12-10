@@ -9,7 +9,7 @@ tags:
 spec_version: finances
 source: "https://dev.wildberries.ru/docs/openapi/documents-and-accounting"
 deprecated: false
-content_sha: dc5554dfa4d454c1
+content_sha: b2c515d2ae0d8790
 ---
 
 # Список отчётов реализации
@@ -20,7 +20,8 @@ content_sha: dc5554dfa4d454c1
 
  Метод [доступен](./api-information#tag/authorization/Pravila-ispolzovaniya-tokenov-dostupa-k-API) по
  Персональному токену, 
- Сервисному токену
+ Сервисному токену, 
+ Базовому токену с секретом
 
 Метод возвращает список отчётов релизации по формату [таблицы отчётов](https://seller.wildberries.ru/suppliers-mutual-settlements).
 

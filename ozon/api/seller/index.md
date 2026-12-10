@@ -4,10 +4,12 @@ api: ozon-seller
 spec_version: 2.1
 operations: 500
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 2c2a346b61d667a5
+content_sha: c1420bf9bfda7da7
 ---
 
 # Документация Ozon Seller API
+
+Спецификация Seller API в формате OpenAPI: [swagger.json](swagger.json).
 
 По вопросам работы с Seller API обращайтесь в поддержку через личный кабинет.
 
@@ -115,7 +117,7 @@ content_sha: 2c2a346b61d667a5
 | `POST` | `/v1/cluster/list` | FboSupplyRequest | [Информация о кластерах и их складах](fbosupplyrequest/post-v1-cluster-list.md) |
 | `POST` | `/v1/delivery-method/list` | WarehouseAPI | [Список методов доставки склада](warehouseapi/post-v1-delivery-method-list.md) |
 | `POST` | `/v1/delivery-method/return/settings/get` | WarehouseAPI | [Получить информацию по возвратным настройкам rFBS и rFBS Express](warehouseapi/post-v1-delivery-method-return-settings-get.md) |
-| `POST` | `/v1/delivery/check` | DeliveryAPI | [Проверить доступность доставки для покупателя](deliveryapi/post-v1-delivery-check.md) |
+| `POST` | `/v1/delivery/check` | DeliveryAPI | [Проверить необходимость указания электронной почты покупателя](deliveryapi/post-v1-delivery-check.md) |
 | `POST` | `/v1/delivery/map` | DeliveryAPI | [Отрисовать точки на карте](deliveryapi/post-v1-delivery-map.md) |
 | `POST` | `/v1/delivery/point/info` | DeliveryAPI | [Получить информацию о точке самовывоза](deliveryapi/post-v1-delivery-point-info.md) |
 | `POST` | `/v1/delivery/point/list` | DeliveryAPI | [Получить список точек самовывоза](deliveryapi/post-v1-delivery-point-list.md) |
