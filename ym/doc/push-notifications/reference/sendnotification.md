@@ -2,14 +2,14 @@
 title: Получение уведомлений
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/push-notifications/reference/sendNotification.md"
-fetched_at: "2026-12-10T02:55:06Z"
-content_sha: b0247333a4d3bba2
+fetched_at: "2026-12-11T02:41:02Z"
+content_sha: 9d3577af3f3700e8
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.73.1
+    content: Diplodoc Platform v5.73.3
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/push-notifications/reference/sendNotification.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/push-notifications/reference/sendNotification.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/push-notifications/reference/sendNotification.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22567679
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22567679
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
 
 <!-- source: ru/pushapi-notification/notification/sendNotification.md -->
 <div class="openapi">

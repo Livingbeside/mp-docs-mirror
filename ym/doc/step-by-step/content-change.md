@@ -2,14 +2,14 @@
 title: Изменение категорийных характеристик
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/content-change.md"
-fetched_at: "2026-12-10T02:53:44Z"
-content_sha: 7e4d0a5cb22cefc0
+fetched_at: "2026-12-11T02:39:33Z"
+content_sha: fb6ed87acf1dd6fc
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.73.1
+    content: Diplodoc Platform v5.73.3
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/step-by-step/content-change.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/content-change.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/content-change.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22567679
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22567679
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
 
 # Изменение категорийных характеристик
 

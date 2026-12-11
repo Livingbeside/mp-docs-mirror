@@ -3,17 +3,24 @@ title: Уведомления Seller API
 marketplace: ozon
 kind: changelog
 chat_type: SELLER_API_NOTIFICATIONS
-messages: 5
+messages: 6
 source: "https://api-seller.ozon.ru/v3/chat/history (OAuth через fbs-hub)"
-fetched_at: "2026-11-25T07:18:15Z"
-content_sha: 7680eab6d82c1a29
+fetched_at: "2026-12-11T02:37:46Z"
+content_sha: 76932a750b1f4c2d
 ---
 
 # Уведомления Seller API
 
 _уведомления по API_
 
-Служебный чат кабинета продавца, `chat_type: SELLER_API_NOTIFICATIONS`. Сообщений: 5.
+Служебный чат кабинета продавца, `chat_type: SELLER_API_NOTIFICATIONS`. Сообщений: 6.
+
+## 2026-12-10 13:02:16
+
+**Вебинар: Обновления витрины «Сервисы для бизнеса»**  
+Уже в эфире: рассказываем про обновления «Сервисов для бизнеса» и переход на OAuth 2.0.  
+[Присоединяйтесь по ссылке](https://lp.ozon.ru/stream/view/6072?lpPublicToken=3cb59a8b-839c-4e1a-8182-a94c52f36f15)  
+Запись будет доступна по окончании трансляции.
 
 ## 2026-11-16 12:05:22
 
