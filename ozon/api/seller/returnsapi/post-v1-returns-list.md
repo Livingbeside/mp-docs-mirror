@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: b6f27eefaf64e3fb
+content_sha: 71154c8a770ed90c
 ---
 
 # Информация о возвратах FBO и FBS
@@ -54,7 +54,7 @@ content_sha: b6f27eefaf64e3fb
   - `id` — integer<int64>. Идентификатор возврата.
   - `company_id` — integer<int64>. Идентификатор продавца.
   - `return_reason_name` — string. Причина возврата или отмены.
-  - `type` — string. Тип возврата: `Cancellation` - отмена (до вручения); `FullReturn` - полный отказ при вручении; `PartialReturn` - частичный отказ при вручении; `ClientReturn` - клиентский возврат (после вручения); `Unknown` - технический возврат.
+  - `type` — string. Тип возврата: `Cancellation` — отмена до вручения; `FullReturn` — полный отказ при вручении; `PartialReturn` — частичный отказ при вручении; `ClientReturn` — клиентский возврат после вручения; `Unknown` — технический возврат.
   - `schema` — string. Схема возврата: `FBS`; `FBO`.
   - `order_id` — integer<int64>. Идентификатор заказа.
   - `order_number` — string. Номер заказа.

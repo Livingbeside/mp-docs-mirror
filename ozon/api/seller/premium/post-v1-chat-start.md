@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: bbe6ab08db664faa
+content_sha: 3c6f2f133ccbfff2
 ---
 
 # Создать новый чат
@@ -18,7 +18,7 @@ content_sha: bbe6ab08db664faa
 
 Доступно для продавцов с подпиской [Premium Plus](https://seller-edu.ozon.ru/seller-rating/about-rating/subscription-premium-plus) или [Premium Pro](https://seller-edu.ozon.ru/seller-rating/about-rating/podpiska-premium-pro).
 
-Создает новый чат с покупателем по отправлению. Например, чтобы уточнить адрес или модель товара. 
+Создаёт новый чат с покупателем по отправлению. Например, чтобы уточнить адрес или модель товара. 
 
 Для отправлений:
 - FBO — начать чат может только покупатель.

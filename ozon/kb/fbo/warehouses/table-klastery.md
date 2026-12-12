@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/warehouses/table-klastery
 source: "https://seller-edu.ozon.ru/libra/fbo/warehouses/table-klastery"
-updated: "2026-12-04 16:03:18"
+updated: "2026-12-11 14:18:34"
 doc_id: 690
-fetched_at: "2026-12-05T02:47:21Z"
-content_sha: 945ff621e35e552c
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 847613cc32c92e27
 ---
 
 # Кластеры доставки
@@ -176,6 +176,8 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 
 Новороссийск МРФЦ
 
+Новороссийск-2 РФЦ
+
 Южный Обход РФЦ Негабарит
 
 Красноярск
@@ -227,6 +229,8 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 Самара
 
 Самара РФЦ
+
+Самара РФЦ СФН
 
 Самара РФЦ Ювелирный
 

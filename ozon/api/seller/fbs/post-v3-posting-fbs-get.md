@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 44fd3e14a4f8ad51
+content_sha: 8641139fcce16018
 ---
 
 # Получить информацию об отправлении по идентификатору
@@ -36,7 +36,7 @@ content_sha: 44fd3e14a4f8ad51
   - `financial_data` — boolean. Добавить в ответ финансовые данные.
   - `legal_info` — boolean. Добавить в ответ юридическую информацию.
   - `product_exemplars` — boolean. Добавить в ответ данные о продуктах и их экземплярах.
-  - `related_postings` — boolean. Добавить в ответ номера связанных отправлений. Связанные отправления — те, на которое было разделено родительское отправление при сборке.
+  - `related_postings` — boolean. Добавить в ответ номера связанных отправлений. Связанные отправления — те, на которые было разделено родительское отправление при сборке.
   - `translit` — boolean. Выполнить транслитерацию возвращаемых значений.
 
 ## Ответы
@@ -66,7 +66,7 @@ content_sha: 44fd3e14a4f8ad51
     - `warehouse_id` — integer<int64>. Идентификатор склада.
     - `client_delivery_date_begin` — string<date-time>. Дата и время начала доставки. Только для отправлений, оформленных через [Ozon Доставку](#tag/OzonLogistics).
     - `client_delivery_date_end` — string<date-time>. Ожидаемая дата, до которой заказ будет доставлен. Только для отправлений, оформленных через [Ozon Доставку](#tag/OzonLogistics).
-  - `available_actions` — ?. Доступные действия и информация об отправлении: - `arbitration` — открыть спор; - `awaiting_delivery` — перевести в статус «Ожидает отгрузки»; - `can_create_chat` — начать чат с покупателем; - `cancel` — отменить отправление; - `click_track_number` — просмотреть по трек-номеру историю изменения статусов в личном кабинете; - `customer_phone_available` — телефон покупателя; - `has_weight_products` — весовые товары в отправлении; - `hide_region_and_city` — скрыть регион и город покупателя в отчёте; - `invoice_get` — получить информацию из счёта-фактуры; - `invoice_send` — создать счёт-фактуру; - `invoice_update` — отредактировать счёт-фактуру; - `label_download_big` — скачать большую этикетку; - `label_download_small` — скачать маленькую этикетку; - `label_download` — скачать этикетку; - `non_int_delivered` — перевести в статус «Условно доставлен»; - `non_int_delivering` — перевести в статус «Доставляется»; - `non_int_last_mile` — перевести в статус «Курьер в пути»; - `product_cancel` — отменить часть товаров в отправлении; - `set_cutoff` — необходимо указать дату отгрузки, воспользуйтесь методом [/v1/posting/cutoff/set](#operation/PostingAPI_SetPostingCutoff); - `set_timeslot` — изменить время доставки покупателю; - `set_track_number` — указать или изменить трек-номер; - `ship_async_in_process` — отправление собирается; - `ship_async_retry` — собрать отправление повторно после ошибки сборки; - `ship_async` — собрать отправление; - `ship_with_additional_info` — необходимо заполнить дополнительную информацию; - `ship` — собрать отправление; - `update_cis` — изменить дополнительную информацию; - `edit_seal_number` — изменить номера пломб товаров в отправлении; - `set_seal_number` — указать номера пломб товаров в отправлении.
+  - `available_actions` — ?. Доступные действия и информация об отправлении: - `arbitration` — открыть спор; - `awaiting_delivery` — перевести в статус «Ожидает отгрузки»; - `can_create_chat` — начать чат с покупателем; - `cancel` — отменить отправление; - `click_track_number` — просмотреть по трек-номеру историю изменения статусов в личном кабинете; - `customer_phone_available` — телефон покупателя; - `has_weight_products` — весовые товары в отправлении; - `hide_region_and_city` — скрыть регион и город покупателя в отчёте; - `invoice_get` — получить информацию из счёта-фактуры; - `invoice_send` — создать счёт-фактуру; - `invoice_update` — отредактировать счёт-фактуру; - `label_download_big` — скачать большую этикетку; - `label_download_small` — скачать маленькую этикетку; - `label_download` — скачать этикетку; - `non_int_delivered` — перевести в статус «Условно доставлен»; - `non_int_delivering` — перевести в статус «Доставляется»; - `non_int_last_mile` — перевести в статус «Курьер в пути»; - `product_cancel` — отменить часть товаров в отправлении; - `set_cutoff` — необходимо указать дату отгрузки — воспользуйтесь методом [/v1/posting/cutoff/set](#operation/PostingAPI_SetPostingCutoff); - `set_timeslot` — изменить время доставки покупателю; - `set_track_number` — указать или изменить трек-номер; - `ship_async_in_process` — отправление собирается; - `ship_async_retry` — собрать отправление повторно после ошибки сборки; - `ship_async` — собрать отправление; - `ship_with_additional_info` — необходимо заполнить дополнительную информацию; - `ship` — собрать отправление; - `update_cis` — изменить дополнительную информацию; - `edit_seal_number` — изменить номера пломб товаров в отправлении; - `set_seal_number` — указать номера пломб товаров в отправлении.
   - `barcodes` — object. Штрихкоды отправления.
     - `lower_barcode` — string. Нижний штрихкод на маркировке отправления.
     - `upper_barcode` — string. Верхний штрихкод на маркировке отправления.
@@ -75,7 +75,7 @@ content_sha: 44fd3e14a4f8ad51
     - `cancel_reason` — string. Причина отмены.
     - `cancel_reason_id` — integer<int64>. Идентификатор причины отмены отправления.
     - `cancellation_initiator` — string. Инициатор отмены: - `Продавец`, - `Клиент` или `покупатель`, - `Ozon`, - `Система`, - `Служба доставки`.
-    - `cancellation_type` — string. Тип отмены отправления: - `seller` — отменено продавцом; - `client` или `customer` — отменено покупателем; - `ozon` — отменено Ozon; - `system`— отменено системой; - `delivery` — отменено службой доставки.
+    - `cancellation_type` — string. Тип отмены отправления: - `seller` — отменено продавцом; - `client` или `customer` — отменено покупателем; - `ozon` — отменено Ozon; - `system` — отменено системой; - `delivery` — отменено службой доставки.
     - `cancelled_after_ship` — boolean. Если отмена произошла после сборки отправления — `true`.
   - `courier` — object. Данные о курьере.
     - `car_model` — string. Модель автомобиля.
@@ -122,7 +122,7 @@ content_sha: 44fd3e14a4f8ad51
     - `cluster_to` — string. Код региона, куда доставляется заказ.
     - `products` — array[object]. Список товаров в заказе.
       - `actions` — array[string]. Список акций.
-      - `currency_code` — string. Валюта ваших цен. Cовпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань.
+      - `currency_code` — string. Валюта ваших цен. Совпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань.
       - `customer_currency_code` — string. Код валюты покупателя.
       - `commission_amount` — number<double>. Размер комиссии за товар.
       - `commission_percent` — integer<int64>. Процент комиссии.
@@ -195,7 +195,7 @@ content_sha: 44fd3e14a4f8ad51
     - `related_posting_numbers` — ?. Список номеров связанных отправлений.
   - `related_weight_postings` — array[string]. Список номеров связанных весовых отправлений.
   - `require_blr_traceable_attrs` — boolean. `true`, если нужно заполнить атрибуты прослеживаемости.
-  - `requirements` — object. Cписок продуктов, для которых нужно передать страну-изготовителя, номер грузовой таможенной декларации (ГТД), регистрационный номер партии товара (РНПТ), маркировку «Честный ЗНАК», другие маркировки или вес, чтобы перевести отправление в следующий статус.
+  - `requirements` — object. Список продуктов, для которых нужно передать страну-изготовителя, номер грузовой таможенной декларации (ГТД), регистрационный номер партии товара (РНПТ), маркировку «Честный ЗНАК», другие маркировки или вес, чтобы перевести отправление в следующий статус.
     - `products_requiring_change_country` — array[string<int64>]. Список идентификаторов товаров (SKU), для которых нужно изменить страну-изготовитель. Чтобы изменить страну-изготовитель, используйте методы [/v2/posting/fbs/product/country/list](#operation/PostingAPI_ListCountryProductFbsPostingV2) и [/v2/posting/fbs/product/country/set](#operation/PostingAPI_SetCountryProductFbsPostingV2).
     - `products_requiring_gtd` — array[string<int64>]. Список идентификаторов товаров (SKU), для которых нужно передать номера таможенной декларации (ГТД). До сборки отправления передайте для всех перечисленных товаров номер таможенной декларации или информацию о том, что номера нет, методом [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6).
     - `products_requiring_country` — array[string<int64>]. Список идентификаторов товаров (SKU), для которых нужно передать информацию о стране-изготовителе. Для сборки отправления передайте информацию о стране-изготовителе для всех перечисленных товаров с помощью метода [/v2/posting/fbs/product/country/set](#operation/PostingAPI_SetCountryProductFbsPostingV2).

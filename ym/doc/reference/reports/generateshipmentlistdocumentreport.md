@@ -2,8 +2,8 @@
 title: Получение листа сборки
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md"
-fetched_at: "2026-12-11T02:40:25Z"
-content_sha: 2a53369e789d26b4
+fetched_at: "2026-12-12T02:52:06Z"
+content_sha: 5515f3eaa8e85641
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22616400
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22616400
 
 <!-- source: ru/api/reports/generateShipmentListDocumentReport.md -->
 <div class="openapi">
@@ -344,6 +344,8 @@ alternate:
   
   _Max length:_{.json-schema-reset .json-schema-assertion} `255`
   
+  _Pattern:_{.json-schema-reset .json-schema-assertion} `^[A-Za-z0-9_-]+$`
+  
   _Example:_{.json-schema-reset .json-schema-example} `example`
   
   </div>
@@ -376,6 +378,8 @@ alternate:
   _Min length:_{.json-schema-reset .json-schema-assertion} `1`
   
   _Max length:_{.json-schema-reset .json-schema-assertion} `255`
+  
+  _Pattern:_{.json-schema-reset .json-schema-assertion} `^[A-Za-z0-9_-]+$`
   
   _Example:_{.json-schema-reset .json-schema-example} `example`
   {.table-cell}

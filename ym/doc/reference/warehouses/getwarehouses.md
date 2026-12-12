@@ -2,8 +2,8 @@
 title: Список складов и групп складов
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/warehouses/getWarehouses.md"
-fetched_at: "2026-12-11T02:41:00Z"
-content_sha: ef6c0bedda42e2e7
+fetched_at: "2026-12-12T02:52:44Z"
+content_sha: 1e0ccf8dc8e5a0b8
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/warehouses/getWarehouses.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22616400
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22586079
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22616400
 
 <!-- source: ru/api/warehouses/getWarehouses.md -->
 <div class="openapi">

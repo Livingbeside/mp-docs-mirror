@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 78c8f5ff4891758d
+content_sha: 4d0fecc119d496f1
 ---
 
 # Получить подробную информацию о заявке на поставку
@@ -44,7 +44,7 @@ content_sha: 78c8f5ff4891758d
   - `is_virtual` — boolean. `true`, если заявка на поставку виртуальная.
   - `original_supply_id` — integer<int64>. Идентификатор исходной поставки.
   - `product_super_fbo` — boolean. `true`, если в заявке на поставку есть Super-товары.
-- `state` — string (UNSPECIFIED, DATA_FILLING, READY_TO_SUPPLY, ACCEPTED_AT_SUPPLY_WAREHOUSE, IN_TRANSIT, ACCEPTANCE_AT_STORAGE_WAREHOUSE, REPORTS_CONFIRMATION_AWAITING, REPORT_REJECTED, COMPLETED, REJECTED_AT_SUPPLY_WAREHOUSE, CANCELLED, OVERDUE). Статус заявки на поставку: - `UNSPECIFIED` — не определён; - `DATA_FILLING` — заполнение данных; - `READY_TO_SUPPLY` — готова к отгрузке; - `ACCEPTED_AT_SUPPLY_WAREHOUSE` — принята на точке отгрузки; - `IN_TRANSIT` — в пути; - `ACCEPTANCE_AT_STORAGE_WAREHOUSE` — приёмка на складе; - `REPORTS_CONFIRMATION_AWAITING` — согласование актов; - `REPORT_REJECTED` — спор; - `COMPLETED` — завершена; - `REJECTED_AT_SUPPLY_WAREHOUSE` — отказано в приемке; - `CANCELLED` — отменена; - `OVERDUE` — просрочена. По умолчанию: `UNSPECIFIED`.
+- `state` — string (UNSPECIFIED, DATA_FILLING, READY_TO_SUPPLY, ACCEPTED_AT_SUPPLY_WAREHOUSE, IN_TRANSIT, ACCEPTANCE_AT_STORAGE_WAREHOUSE, REPORTS_CONFIRMATION_AWAITING, REPORT_REJECTED, COMPLETED, REJECTED_AT_SUPPLY_WAREHOUSE, CANCELLED, OVERDUE). Статус заявки на поставку: - `UNSPECIFIED` — не определён; - `DATA_FILLING` — заполнение данных; - `READY_TO_SUPPLY` — готова к отгрузке; - `ACCEPTED_AT_SUPPLY_WAREHOUSE` — принята на точке отгрузки; - `IN_TRANSIT` — в пути; - `ACCEPTANCE_AT_STORAGE_WAREHOUSE` — приёмка на складе; - `REPORTS_CONFIRMATION_AWAITING` — согласование актов; - `REPORT_REJECTED` — спор; - `COMPLETED` — завершена; - `REJECTED_AT_SUPPLY_WAREHOUSE` — отказано в приёмке; - `CANCELLED` — отменена; - `OVERDUE` — просрочена. По умолчанию: `UNSPECIFIED`.
 - `state_updated_date` — string<date-time>. Дата обновления статуса заявки на поставку.
 - `supplies` — array[object]. Информация о поставках.
   - `cancellation_allowability` — object. Возможность отмены.

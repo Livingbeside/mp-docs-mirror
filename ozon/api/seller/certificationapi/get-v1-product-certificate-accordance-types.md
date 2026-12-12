@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 48018a646d6d1a71
+content_sha: 69325cf423942ebc
 ---
 
 # Список типов соответствия требованиям (версия 1)
@@ -25,7 +25,7 @@ content_sha: 48018a646d6d1a71
 
 ## Ответы
 
-**200** — Cправочник типов соответствия требованиям
+**200** — Справочник типов соответствия требованиям
 
 - `result` — array[object]. Список типов и названий сертификатов.
   - `name` — string. Название документа.

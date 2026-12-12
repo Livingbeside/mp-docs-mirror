@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 4878a0fd9292e74f
+content_sha: 3d59be0dbd5667c8
 ---
 
 # Получить информацию о поставке{{ /api/v3/supplies/{supplyId} }}
@@ -57,6 +57,8 @@ content_sha: 4878a0fd9292e74f
 - `shippingType` — string (selfShipping, transportCompany) **обязательный**. Способ доставки до пункта отгрузки: - `selfShipping` — доставка силами продавца - `transportCompany` — доставка через транспортную компанию. Для этого способа обязательно укажите ID ЭТрН — электронной транспортной накладной — в поле `waybillUuid`
 - `waybillUuid` — string **обязательный**. ID ЭТрН — электронной транспортной накладной. Обязателен при `"shippingType":"transportCompany"`
 - `spotAvailable` — boolean **обязательный**. Доступен ли СПОТ для этой поставки: - `true` — да - `false` — нет
+- `rejectDt` — string<date-time>. Дата и время отклонения поставки на складе в формате RFC3339
+- `rejectReason` — string. Причина отклонения поставки на складе
 
 **400** — Неправильный запрос
 

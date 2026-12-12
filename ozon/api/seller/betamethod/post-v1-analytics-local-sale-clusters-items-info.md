@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: a564f5afc7a75c12
+content_sha: 1d789f00df7e660c
 ---
 
 # Получить информацию о локальности продаж по кластерам
@@ -48,7 +48,7 @@ content_sha: a564f5afc7a75c12
 - `limit` — integer<int64> **обязательный**. Количество товаров в ответе.
 - `offset` — integer<int64>. Количество элементов, которое будет пропущено в ответе. Например, если `offset = 10`, то ответ начнётся с 11-го найденного элемента.
 - `sort_by` — string (IMPACT_SHARE, LOCALITY, OVERPAYMENT_TOTAL, OVERPAYMENT_NON_LOCAL, OVERPAYMENT_DELTA). Параметр, по которому будут отсортированы товары: - `IMPACT_SHARE` — доля влияния на переплату; - `LOCALITY` — доля локальных продаж; - `OVERPAYMENT_TOTAL` — общая переплата за логистику; - `OVERPAYMENT_NON_LOCAL` — наценка за нелокальную продажу; - `OVERPAYMENT_DELTA` — разница с тарифом для локальной продажи.
-- `sort_dir` — string (ASC, DESC). Направление сортировки: - `ASC` — во возрастанию; - `DESC` — по убыванию.
+- `sort_dir` — string (ASC, DESC). Направление сортировки: - `ASC` — по возрастанию; - `DESC` — по убыванию.
 
 ## Ответы
 

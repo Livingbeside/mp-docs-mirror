@@ -5,7 +5,7 @@ tag: push_types
 group: Пуш-уведомления
 kind: guide
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: f3f0ce467cc7b561
+content_sha: 5fde326076567313
 ---
 
 # Уведомления, которые отправляет Ozon
@@ -420,7 +420,7 @@ content_sha: f3f0ce467cc7b561
  "created_at": "2022-07-18T20:58:04.528Z",
  "user": {
  "id": "115568",
- "type": "Сustomer"
+ "type": "Customer"
  },
  "data": [
  "Текст сообщения"
@@ -455,7 +455,7 @@ content_sha: f3f0ce467cc7b561
  "updated_at": "2022-07-18T20:59:04.528Z",
  "user": {
  "id": "115568",
- "type": "Сustomer"
+ "type": "Customer"
  },
  "data": [
  "Текст сообщения"
@@ -490,7 +490,7 @@ content_sha: f3f0ce467cc7b561
  "created_at": "2022-07-18T20:58:04.528Z", 
  "user": {
  "id": "115568",
- "type": "Сustomer"
+ "type": "Customer"
  },
  "last_read_message_id": "3000000000817031942",
  "seller_id": "7"
@@ -520,7 +520,7 @@ content_sha: f3f0ce467cc7b561
  "chat_type": "Buyer_Seller",
  "user": {
  "id": "115568",
- "type": "Сustomer"
+ "type": "Customer"
  },
  "seller_id": "7"
 }

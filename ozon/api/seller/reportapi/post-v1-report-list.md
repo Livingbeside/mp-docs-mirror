@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 00fedeb05e647d2d
+content_sha: 7959c82fa5b6f2a9
 ---
 
 # Список отчётов
@@ -30,7 +30,7 @@ content_sha: 00fedeb05e647d2d
 **Тело запроса** (`application/json`):
 
 - `page` — integer<int32> **обязательный**. Номер страницы.
-- `page_size` — integer<int32> **обязательный**. Количество значений на странице: - по умолчанию — 100, - маĸсимальное значение — 1000.
+- `page_size` — integer<int32> **обязательный**. Количество значений на странице: - по умолчанию — 100, - максимальное значение — 1000.
 - `report_type` — string. Тип отчёта: - `ALL` — все отчёты; - `SELLER_PRODUCTS` — отчёт по товарам; - `SELLER_STOCK` — отчёт об остатках товаров; - `SELLER_RETURNS` — отчёт о возвратах; - `SELLER_POSTINGS` — отчёт об отправлениях; - `SELLER_DISCOUNTED` — отчёт об уценённых товарах; - `MUTUAL_SETTLEMENT` — отчёт о взаиморасчётах; - `DOCUMENT_B2B_SALES` — отчёт о продажах юридическим лицам; - `COMPENSATION_REPORT` — отчёт о компенсациях; - `DECOMPENSATION_REPORT` — отчёт о декомпенсациях; - `MARKED_PRODUCTS_SALES` — отчёт по продажам маркированных товаров; - `SELLER_PLACEMENT_BY_PRODUCTS` — отчёт о стоимости размещения по товарам; - `SELLER_PLACEMENT_BY_SUPPLIES` — отчёт о стоимости размещения по поставкам; - `FINANCE_REALIZATION_NUMBER` — отчёт о реализации товаров; - `FINANCE_REALIZATION_NUMBER_POSTING` — позаказный отчёт о реализации товаров. По умолчанию: `ALL`.
 
 ## Ответы

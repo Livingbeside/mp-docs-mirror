@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/advertising-of-goods/analitika-prodvizheniya
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/analitika-prodvizheniya"
-updated: "2026-09-28 15:04:34"
+updated: "2026-12-11 07:52:20"
 doc_id: 14111
-fetched_at: "2026-09-29T02:06:17Z"
-content_sha: ec93f5943858f7cf
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 808eab5efc0d8c35
 ---
 
 # «Аналитика продвижения»
@@ -93,7 +93,7 @@ _Главная / Продвижение / Продвижение товаров
 
 Вы можете посмотреть информацию:
 
-В отчёте. [Как скачать отчёт](https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/analitika-prodvizheniya#%D0%BA%D0%B0%D0%BA-%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D1%83-%D0%BF%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F)
+В отчёте. [Как скачать отчёт](#как-скачать-«аналитику-продвижения»)
 
 В [разрезе данных](https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/analitika-prodvizheniya#%D1%88%D0%B0%D0%B3-2-%D0%B2%D1%8B%D0%B1%D0%B5%D1%80%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D0%B7-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85) по товару. Справа от товара нажмите  — отобразим показатели по каждой объединённой модели.
 

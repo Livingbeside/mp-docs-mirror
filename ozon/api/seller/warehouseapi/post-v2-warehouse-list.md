@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 64df58404b5ae8b6
+content_sha: c5b9d2c36734ecc8
 ---
 
 # Список складов
@@ -56,7 +56,7 @@ content_sha: 64df58404b5ae8b6
     - `timeslot_id` — integer<int64>. Идентификатор таймслота.
     - `timeslot_to` — string. Время окончания таймслота.
     - `type` — string (UNSPECIFIED, PICK_UP, DROP_OFF). Тип первой мили — `PICK_UP` или `DROP_OFF`. По умолчанию: `UNSPECIFIED`.
-  - `has_entrusted_acceptance` — boolean. Признак подключения доверительной приемки.
+  - `has_entrusted_acceptance` — boolean. Признак подключения доверительной приёмки.
   - `has_postings_limit` — boolean. Признак наличия лимита минимального количества заказов. `true`, если лимит есть.
   - `is_auto_assembly` — boolean. Признак включённой автосборки.
   - `is_comfort` — boolean. Признак доставки comfort. Время доставки до покупателя от 60 минут.

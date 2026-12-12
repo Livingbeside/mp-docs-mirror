@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: true
-content_sha: 7f776ed7323d7ed4
+content_sha: 534cd2661a2db019
 ---
 
 # Финансовый отчёт
@@ -36,8 +36,8 @@ content_sha: 7f776ed7323d7ed4
 **Тело запроса** (`application/json`):
 
 - `date` — object **обязательный**. Период формирования отчёта.
-  - `from` — string<date-time> **обязательный**. Дата, с ĸоторой рассчитывается отчёт.
-  - `to` — string<date-time> **обязательный**. Дата, по ĸоторую рассчитывается отчёт.
+  - `from` — string<date-time> **обязательный**. Дата, с которой рассчитывается отчёт.
+  - `to` — string<date-time> **обязательный**. Дата, по которую рассчитывается отчёт.
 - `page` — integer<int32> **обязательный**. Номер страницы, возвращаемой в запросе.
 - `with_details` — boolean. `true`, если нужно добавить дополнительные параметры в ответ.
 - `page_size` — integer<int32> **обязательный**. Количество элементов на странице.

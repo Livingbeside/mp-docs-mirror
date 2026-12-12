@@ -4,7 +4,7 @@ api: ozon-seller
 spec_version: 2.1
 operations: 500
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: c1420bf9bfda7da7
+content_sha: b0f5fa827e604a87
 ---
 
 # Документация Ozon Seller API
@@ -74,7 +74,7 @@ content_sha: c1420bf9bfda7da7
 | `POST` | `/v1/cargoes/delete` | FboSupplyRequest | [Удалить грузоместо в заявке на поставку](fbosupplyrequest/post-v1-cargoes-delete.md) |
 | `POST` | `/v1/cargoes/get` | FboSupplyRequest | [Получить информацию о грузоместах](fbosupplyrequest/post-v1-cargoes-get.md) |
 | `POST` | `/v1/cargoes/label/transport-by-order/create` | FBOTransport | [Сгенерировать этикетки для транспортных грузомест по идентификатору поставки](fbotransport/post-v1-cargoes-label-transport-by-order-create.md) |
-| `POST` | `/v1/cargoes/label/transport-by-order/status` | FBOTransport | [Получить статус генерации этикеток для транспортных грузомеcт по идентификатору поставки](fbotransport/post-v1-cargoes-label-transport-by-order-status.md) |
+| `POST` | `/v1/cargoes/label/transport-by-order/status` | FBOTransport | [Получить статус генерации этикеток для транспортных грузомест по идентификатору поставки](fbotransport/post-v1-cargoes-label-transport-by-order-status.md) |
 | `POST` | `/v1/cargoes/label/transport/create` | FBOTransport | [Сгенерировать этикетки транспортных грузомест по идентификатору грузоместа](fbotransport/post-v1-cargoes-label-transport-create.md) |
 | `POST` | `/v1/cargoes/label/transport/status` | FBOTransport | [Получить статус генерации этикеток транспортных грузомест по идентификатору грузоместа](fbotransport/post-v1-cargoes-label-transport-status.md) |
 | `POST` | `/v1/cargoes/rules/get` | FboSupplyRequest | [Чек-лист по установке грузомест FBO](fbosupplyrequest/post-v1-cargoes-rules-get.md) |
@@ -161,7 +161,7 @@ content_sha: c1420bf9bfda7da7
 | `POST` | `/v1/fbp/draft/pick-up/dlv/edit` | DraftPickupFBP | [Изменить черновик заявки на pick-up поставку](draftpickupfbp/post-v1-fbp-draft-pick-up-dlv-edit.md) |
 | `POST` | `/v1/fbp/draft/pick-up/product/validate` | DraftPickupFBP | [Провалидировать список товаров для pick-up поставки](draftpickupfbp/post-v1-fbp-draft-pick-up-product-validate.md) |
 | `POST` | `/v1/fbp/draft/pick-up/registrate` | DraftPickupFBP | [Перевести черновик в действующую поставку](draftpickupfbp/post-v1-fbp-draft-pick-up-registrate.md) |
-| `POST` | `/v1/fbp/label/create` | DeliveryFBP | [Cоздать задание на генерацию этикеток](deliveryfbp/post-v1-fbp-label-create.md) |
+| `POST` | `/v1/fbp/label/create` | DeliveryFBP | [Создать задание на генерацию этикеток](deliveryfbp/post-v1-fbp-label-create.md) |
 | `POST` | `/v1/fbp/label/get` | DeliveryFBP | [Получить статус задания на генерацию этикеток](deliveryfbp/post-v1-fbp-label-get.md) |
 | `POST` | `/v1/fbp/order/direct/cancel` | OrderDirectFBP | [Отменить поставку](orderdirectfbp/post-v1-fbp-order-direct-cancel.md) |
 | `POST` | `/v1/fbp/order/direct/seller-dlv/edit` | OrderDirectFBP | [Обновить информацию о доставке силами продавца](orderdirectfbp/post-v1-fbp-order-direct-seller-dlv-edit.md) |
@@ -465,7 +465,7 @@ content_sha: c1420bf9bfda7da7
 | `POST` | `/v2/posting/fbs/act/get-barcode/text` | DeliveryFBS | [Значение штрихкода для отгрузки отправления](deliveryfbs/post-v2-posting-fbs-act-get-barcode-text.md) |
 | `POST` | `/v2/posting/fbs/act/get-barcode` | DeliveryFBS | [Штрихкод для отгрузки отправления](deliveryfbs/post-v2-posting-fbs-act-get-barcode.md) |
 | `POST` | `/v2/posting/fbs/act/get-container-labels` | DeliveryFBS | [Этикетки для грузового места](deliveryfbs/post-v2-posting-fbs-act-get-container-labels.md) |
-| `POST` | `/v2/posting/fbs/act/get-pdf` | DeliveryFBS | [Получить PDF c документами](deliveryfbs/post-v2-posting-fbs-act-get-pdf.md) |
+| `POST` | `/v2/posting/fbs/act/get-pdf` | DeliveryFBS | [Получить PDF с документами](deliveryfbs/post-v2-posting-fbs-act-get-pdf.md) |
 | `POST` | `/v2/posting/fbs/act/get-postings` | DeliveryFBS | [Список отправлений в акте](deliveryfbs/post-v2-posting-fbs-act-get-postings.md) |
 | `POST` | `/v2/posting/fbs/act/list` | DeliveryFBS | [Список актов по отгрузкам](deliveryfbs/post-v2-posting-fbs-act-list.md) |
 | `POST` | `/v2/posting/fbs/arbitration` | FBS | [Открыть спор по отправлению](fbs/post-v2-posting-fbs-arbitration.md) |

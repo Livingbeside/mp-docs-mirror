@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: eb7a60377c524364
+content_sha: 491ffbce591bd432
 ---
 
 # Информация о возвратной отгрузке
@@ -41,7 +41,7 @@ content_sha: eb7a60377c524364
   - `barcodes` — array[object]. Штрихкоды товара.
     - `type` — string. Тип штрихкода: - `BT_DATA_MATRIX` — контрольный идентификационный знак (КИЗ); - `BT_SCAN_IT` — штрихкод ScanIt с этикетки; - `BT_LOZON_ID`, `BT_BARCODE` — штрихкод с этикетки.
     - `value` — string. Значение штрихкода.
-  - `delivery_schema` — string. Cхема доставки: - `GIVEOUT_DELIVERY_SCHEMA_UNSPECIFIED` — не определёна, напишите в поддержку. - `GIVEOUT_DELIVERY_SCHEMA_FBO` — FBO. - `GIVEOUT_DELIVERY_SCHEMA_FBS` — FBS.
+  - `delivery_schema` — string. Схема доставки: - `GIVEOUT_DELIVERY_SCHEMA_UNSPECIFIED` — не определена, напишите в поддержку. - `GIVEOUT_DELIVERY_SCHEMA_FBO` — FBO. - `GIVEOUT_DELIVERY_SCHEMA_FBS` — FBS.
   - `name` — string. Название товара.
   - `seller_id` — integer<int64>. Идентификатор продавца.
   - `type` — string (UNSPECIFIED, EXEMPLAR, POSTING, TRANSIT_BOX). Тип возврата: - `UNSPECIFIED` — не указан; - `EXEMPLAR` — экземпляр товара; - `POSTING` — отправление; - `TRANSIT_BOX` — транзитная коробка. По умолчанию: `UNSPECIFIED`.

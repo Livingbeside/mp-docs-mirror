@@ -9,14 +9,14 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 7364aa512f52c1e9
+content_sha: 5bb154f54430a353
 ---
 
 # Получить список ролей и методов по API-ключу
 
 `POST /v1/roles`
 
-Метод для получения информации и ролях и методах, привязанных к API-ключу.
+Метод для получения информации о ролях и методах, привязанных к API-ключу.
 
 ## Параметры
 

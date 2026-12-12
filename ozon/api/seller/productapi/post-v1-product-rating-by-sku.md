@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: ccfa8c4949b7d777
+content_sha: 941f54789e02929c
 ---
 
 # Получить контент-рейтинг товаров по SKU
@@ -47,7 +47,7 @@ content_sha: ccfa8c4949b7d777
       - `fulfilled` — boolean. Признак, что условие выполнено.
       - `key` — string. Идентификатор условия.
     - `improve_at_least` — integer. Количество атрибутов, которые нужно заполнить для получения максимального балла в этой группе характеристик.
-    - `improve_attributes` — ?. Cписок атрибутов, заполнение которых может увеличить контент-рейтинг товара.
+    - `improve_attributes` — ?. Список атрибутов, заполнение которых может увеличить контент-рейтинг товара.
       - `id` — integer<int64>. Идентификатор атрибута.
       - `name` — string. Название атрибута.
     - `key` — string. Идентификатор группы.

@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: e9bd199945c10d69
+content_sha: 3a2f9acd2c5d4253
 ---
 
 # Список методов доставки realFBS-склада
@@ -60,7 +60,7 @@ content_sha: e9bd199945c10d69
     - `code` — string. Код drop-off пункта в системе транспортной компании.
     - `name` — string. Название drop-off пункта.
   - `tpl_integration_type` — string. Тип интеграции со службой доставки: - `aggregator` — доставка внешней службой, Ozon регистрирует заказ; - `3pl_tracking` — доставка внешней службой, продавец регистрирует заказ; - `non_integrated` — доставка силами продавца; - `hybrid` — гибридная интеграция.
-  - `updated_at` — string<date-time>. Дата и время последнего обновления метода метода доставки.
+  - `updated_at` — string<date-time>. Дата и время последнего обновления метода доставки.
   - `warehouse_id` — integer<int64>. Идентификатор склада.
 
 **400** — Неверный параметр

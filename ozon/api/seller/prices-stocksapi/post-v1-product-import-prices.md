@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 0ce7e5d5dcf7977e
+content_sha: 87e5a182699f7bd9
 ---
 
 # Обновить цену
@@ -63,7 +63,7 @@ content_sha: 0ce7e5d5dcf7977e
     - `message` — string. Причина ошибки.
   - `offer_id` — string. Идентификатор товара в системе продавца — артикул.
   - `product_id` — integer<int64>. Идентификатор товара в системе Ozon — `product_id`.
-  - `updated` — boolean. Если информации о товаре успешно обновлена — `true`.
+  - `updated` — boolean. Если информация о товаре успешно обновлена — `true`.
 
 **400** — Неверный параметр
 

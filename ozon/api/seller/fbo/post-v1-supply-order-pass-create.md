@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: bd92d4d5ed255d6c
+content_sha: e7141c362bde5a52
 ---
 
 # Указать данные о водителе и автомобиле
@@ -38,7 +38,7 @@ content_sha: bd92d4d5ed255d6c
 
 **200** — Данные указаны
 
-- `error_reasons` — array[string (SET_VEHICLE_ERROR_UNSPECIFIED, SET_VEHICLE_ERROR_INVALID_ORDER_STATE, SET_VEHICLE_ERROR_VEHICLE_NOT_REQUIRED, SET_VEHICLE_ERROR_ORDER_NOT_BELONG_CONTRACTOR, SET_VEHICLE_ERROR_ORDER_NOT_BELONG_COMPANY)]. Причина ошибки: - `UNSPECIFIED` — статус заявки не указан; - `INVALID_ORDER_STATE` — неверный статус заявки; - `VEHICLE_NOT_REQUIRED` — указывать данные автомобиля необязательно; - `ORDER_NOT_BELONG_CONTRACTOR` — заявка создана другим юридическом лицом, работать с ней не получится; - `ORDER_NOT_BELONG_COMPANY` — заявка не принадлежит вашему кабинету, работать с ней не получится.
+- `error_reasons` — array[string (SET_VEHICLE_ERROR_UNSPECIFIED, SET_VEHICLE_ERROR_INVALID_ORDER_STATE, SET_VEHICLE_ERROR_VEHICLE_NOT_REQUIRED, SET_VEHICLE_ERROR_ORDER_NOT_BELONG_CONTRACTOR, SET_VEHICLE_ERROR_ORDER_NOT_BELONG_COMPANY)]. Причина ошибки: - `UNSPECIFIED` — статус заявки не указан; - `INVALID_ORDER_STATE` — неверный статус заявки; - `VEHICLE_NOT_REQUIRED` — указывать данные автомобиля необязательно; - `ORDER_NOT_BELONG_CONTRACTOR` — заявка создана другим юридическим лицом, работать с ней не получится; - `ORDER_NOT_BELONG_COMPANY` — заявка не принадлежит вашему кабинету, работать с ней не получится.
 - `operation_id` — string. Идентификатор операции.
 
 **default** — Ошибка

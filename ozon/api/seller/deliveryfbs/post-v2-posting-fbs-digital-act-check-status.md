@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: true
-content_sha: 08786c8468184177
+content_sha: 4322f9437e8d3d5a
 ---
 
 # Статус формирования накладной
@@ -38,7 +38,7 @@ content_sha: 08786c8468184177
 **200** — Статус формирования накладной
 
 - `id` — integer<int64>. Номер задания на формирование документов.
-- `status` — string. Cтатус формирования документов: - `FORMING` — ещё не готовы, - `FORMED` — сформированы успешно, - `CONFIRMED` — подписаны Ozon, - `CONFIRMED_WITH_MISMATCH` — подписаны Ozon с расхождениями, - `NOT_FOUND` — документы не найдены, - `UNKNOWN_ERROR` — произошла ошибка.
+- `status` — string. Статус формирования документов: - `FORMING` — ещё не готовы, - `FORMED` — сформированы успешно, - `CONFIRMED` — подписаны Ozon, - `CONFIRMED_WITH_MISMATCH` — подписаны Ozon с расхождениями, - `NOT_FOUND` — документы не найдены, - `UNKNOWN_ERROR` — произошла ошибка.
 
 **400** — Неверный параметр
 

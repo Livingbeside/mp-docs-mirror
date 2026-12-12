@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 5efb49c542decc01
+content_sha: 48eb445da8a46842
 ---
 
 # Создайте полигон доставки
@@ -47,7 +47,7 @@ content_sha: 5efb49c542decc01
 - `details` — array[object]. Информация об ошибке.
   - `typeUrl` — string. Тип протокола передачи данных.
   - `value` — string<byte>. Значение ошибки.
-- `message` — string. Сообщение об ошибке: - `coordinates not provided` — координаты не переданы; - `invalid coordinates, must have two points in coordinate` — в какой-то точке передана только широта или долгота, нужно передать две точки; - `the first and last points in loop must be same` — первая и последняя точка не совпадают (по стандартным правилам geojson точки должны совпадать); - `non-full loops must have at least 4 unique vertices for polygons` — для полигона передано менее четырех точек.
+- `message` — string. Сообщение об ошибке: - `coordinates not provided` — координаты не переданы; - `invalid coordinates, must have two points in coordinate` — в какой-то точке передана только широта или долгота, нужно передать две точки; - `the first and last points in loop must be same` — первая и последняя точка не совпадают (по стандартным правилам geojson точки должны совпадать); - `non-full loops must have at least 4 unique vertices for polygons` — для полигона передано менее четырёх точек.
 
 **403** — Доступ запрещён
 

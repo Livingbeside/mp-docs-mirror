@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: true
-content_sha: 1bb39681f27bb711
+content_sha: d8ae12b30821a56a
 ---
 
 # Получить файл с этикетками
@@ -18,7 +18,7 @@ content_sha: 1bb39681f27bb711
 
 > ⚠️ Метод помечен как **deprecated**.
 
-C 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
+С 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
 
 [Подробнее о новых этикетках в Базе знаний продавца](https://seller-edu.ozon.ru/libra/fbs/logistics-settings/metody#тестовыи-формат-этикетки)
 

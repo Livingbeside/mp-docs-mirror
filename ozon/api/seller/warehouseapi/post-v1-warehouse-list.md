@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 78234b4879f23004
+content_sha: b827cc31e9a55a23
 ---
 
 # Список складов
@@ -63,7 +63,7 @@ content_sha: 78234b4879f23004
   - `min_postings_limit` — integer<int32>. Минимальное значение лимита — количество заказов, которые можно привезти в одной поставке.
   - `postings_limit` — integer<int32>. Значение лимита. `-1`, если лимита нет.
   - `min_working_days` — integer<int64>. Количество рабочих дней склада.
-  - `status` — string. Статус склада. Соответствие статусов склада со статусами с личном кабинете: | Статус Seller&nbsp;API | Статус в личном кабинете | |---|---| | `new` | Активируется | | `created` | Активный | | `disabled` | В архиве | | `blocked` | Заблокирован | | `disabled_due_to_limit` | На паузе | | `error` | Ошибка |
+  - `status` — string. Статус склада. Соответствие статусов склада статусам в личном кабинете: | Статус Seller&nbsp;API | Статус в личном кабинете | |---|---| | `new` | Активируется | | `created` | Активный | | `disabled` | В архиве | | `blocked` | Заблокирован | | `disabled_due_to_limit` | На паузе | | `error` | Ошибка |
   - `working_days` — ?. Рабочие дни склада.
 
 **400** — Неверный параметр

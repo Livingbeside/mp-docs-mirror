@@ -9,14 +9,14 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: de72272fe5808eca
+content_sha: f8ce28512c2915e4
 ---
 
 # Напечатать этикетку
 
 `POST /v2/posting/fbs/package-label`
 
-C 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
+С 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
 
 [Подробнее о новых этикетках в Базе знаний продавца](https://seller-edu.ozon.ru/libra/fbs/logistics-settings/metody#тестовыи-формат-этикетки)
 

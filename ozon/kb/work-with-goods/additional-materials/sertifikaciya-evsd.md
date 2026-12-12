@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/additional-materials/sertifikaciya-evsd
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/additional-materials/sertifikaciya-evsd"
-updated: "2026-12-01 07:12:16"
+updated: "2026-12-10 15:43:45"
 doc_id: 706
-fetched_at: "2026-12-02T02:48:40Z"
-content_sha: 6fc151d3bddea4be
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 89efd14237fb9d8e
 ---
 
 # Обязательная сертификация в системе «Меркурий»
@@ -58,9 +58,9 @@ _Главная / Работа с товарами / Дополнительны�
 Когда вы оформляете эВСД, укажите сведения об объекте. Для этого:
 
 1. В поле **Вид объекта** укажите **Предприятия по ввозу/вывозу, хранению и реализации подконтрольной продукции**.
-2. В поле **Название** укажите правильное наименование нашей площадки, как в [файле](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/communications/osnovnye-sklady_1781017178.xlsx): например, ПСЦ «Санкт-Петербург Софийская».
+2. В поле **Название** укажите правильное наименование нашей площадки, как в [файле](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/communications/osnovnye-sklady-122026_ddw_TghwtT.xlsx): например, ПСЦ «Санкт-Петербург Софийская».
 3. В поле **Виды деятельности объекта** укажите **Перевозка подконтрольной продукции, реализация подконтрольной продукции, хранение подконтрольной продукции**.
-4. В блоке **Площадка** нажмите **Поиск площадки**, укажите номер предприятия в ИС «Цербер» — как в [файле](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/communications/osnovnye-sklady_1781017178.xlsx) — и найдите наш склад.
+4. В блоке **Площадка** нажмите **Поиск площадки**, укажите номер предприятия в ИС «Цербер» — как в [файле](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/communications/osnovnye-sklady-122026_ddw_TghwtT.xlsx) — и найдите наш склад.
 
 # Как создать транзакцию
 

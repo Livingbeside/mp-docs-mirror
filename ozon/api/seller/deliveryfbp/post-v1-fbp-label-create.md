@@ -1,5 +1,5 @@
 ---
-title: Cоздать задание на генерацию этикеток
+title: Создать задание на генерацию этикеток
 api: ozon-seller
 method: POST
 path: /v1/fbp/label/create
@@ -9,10 +9,10 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 9dbfc874676a5dd8
+content_sha: 652c11defb409a64
 ---
 
-# Cоздать задание на генерацию этикеток
+# Создать задание на генерацию этикеток
 
 `POST /v1/fbp/label/create`
 

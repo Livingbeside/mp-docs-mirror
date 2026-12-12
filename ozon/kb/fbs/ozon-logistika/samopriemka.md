@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/samopriemka
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/samopriemka"
-updated: "2026-12-08 13:02:23"
+updated: "2026-12-10 16:09:51"
 doc_id: 1780
-fetched_at: "2026-12-09T02:43:46Z"
-content_sha: 52c6e63260cc661a
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: f9ab2df6677dbf36
 ---
 
 # Самоприёмка отправлений
@@ -137,8 +137,6 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Набережные Челны — Нариманова (СЦ)](/fbs/punkty-priema/regiony#%D0%BD%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5-%D1%87%D0%B5%D0%BB%D0%BD%D1%8B-%D0%BD%D0%B0%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0-%D1%81%D1%86)
 
 [Невинномысск — Приозёрная (СЦ)](/fbs/punkty-priema/regiony#%D0%BD%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA-%D0%BF%D1%80%D0%B8%D0%BE%D0%B7%D1%91%D1%80%D0%BD%D0%B0%D1%8F-%D1%81%D1%86)
-
-[Нижневартовск — Западная (СЦ)](/fbs/punkty-priema/regiony#%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B2%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D1%81%D0%BA-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F%C2%A0-%D1%81%D1%86)
 
 [Нижневартовск — Индустриальная (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#нижневартовск-индустриальная-сц)
 

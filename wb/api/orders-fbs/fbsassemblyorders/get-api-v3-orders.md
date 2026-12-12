@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: b92055a5f81e2eb5
+content_sha: b3619b81a90c6cb5
 ---
 
 # Получить информацию о сборочных заданиях
@@ -78,6 +78,7 @@ content_sha: b92055a5f81e2eb5
   - `comment` — string **обязательный**. Комментарий покупателя
   - `isZeroOrder` — boolean **обязательный**. Признак заказа товара с нулевым остатком: - `false` — заказ сделан на товар с ненулевым остатком - `true` — заказ сделан на товар с нулевым остатком. Такой заказ можно отменить без штрафа за отмену
   - `trackNumber` — string **обязательный**. Трек-номер для трансграничной поставки
+  - `isPickupPointShipmentAllowed` — boolean. Не используется
   - `options` — object **обязательный**. Опции заказа
     - `isB2B` — boolean **обязательный**. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
 

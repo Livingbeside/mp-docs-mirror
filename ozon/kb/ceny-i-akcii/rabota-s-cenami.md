@@ -4,15 +4,17 @@ marketplace: ozon
 kind: section
 path: /ceny-i-akcii/rabota-s-cenami
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/rabota-s-cenami"
-updated: "2024-08-29 13:44:07.131591"
+updated: "2026-12-11 08:01:06"
 doc_id: 15311
-fetched_at: "2026-09-01T01:56:12Z"
-content_sha: 2a4a71ecdff70345
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: b81ff73e11fed3f0
 ---
 
 # Работа с ценами
 
 _Главная / Цены и акции_
+
+Как эффективно управлять ценами на товары, чтобы они не попали в карантин
 
 ## Вложенные разделы
 - [Индекс цен](https://seller-edu.ozon.ru/libra/ceny-i-akcii/rabota-s-cenami/indeks-cen)

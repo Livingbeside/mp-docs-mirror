@@ -4,15 +4,17 @@ marketplace: ozon
 kind: section
 path: /ceny-i-akcii/akcii-skidki-i-kupony
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/akcii-skidki-i-kupony"
-updated: "2026-01-13 12:52:21"
+updated: "2026-12-11 08:07:36"
 doc_id: 15312
-fetched_at: "2026-12-01T02:53:06Z"
-content_sha: a2fd3f5f5a5114f1
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 6ea34063d0b68501
 ---
 
 # Акции, скидки и промокоды
 
 _Главная / Цены и акции_
+
+Как управлять товарами в акциях и участвовать в распродажах
 
 ## Вложенные разделы
 - [Большие распродажи Ozon](https://seller-edu.ozon.ru/libra/ceny-i-akcii/akcii-skidki-i-kupony/globalnye-akcii-ozon)

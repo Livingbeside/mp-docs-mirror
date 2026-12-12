@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 7ce5ce2d4d94d67a
+content_sha: 1e005c46e55135ec
 ---
 
 # Получить отчёт о балансе
@@ -64,7 +64,7 @@ content_sha: 7ce5ce2d4d94d67a
     - `amount` — object. Сумма начислений за другие услуги.
       - `currency_code` — string. Валюта.
       - `value` — number<double>. Сумма.
-    - `name` — string. Cистемное название услуги.
+    - `name` — string. Системное название услуги.
 - `total` — object. Общие данные по балансу за период.
   - `accrued` — object. Начислено за период.
     - `currency_code` — string. Валюта.

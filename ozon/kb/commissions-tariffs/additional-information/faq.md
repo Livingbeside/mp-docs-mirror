@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/additional-information/faq
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/additional-information/faq"
-updated: "2026-12-02 10:14:55"
+updated: "2026-12-11 13:15:57"
 doc_id: 687
-fetched_at: "2026-12-03T02:55:38Z"
-content_sha: f3df5b4df86df5d6
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 0236e8031ad03dfc
 ---
 
 # Вопросы и ответы о начислениях
@@ -140,7 +140,7 @@ Ozon работает по модели маркетплейса. Структу
 
 ### Изменится ли вознаграждение за продажу, если товар купили по акции?
 
-Вознаграждение Ozon рассчитывается от установленной продавцом цены товара, включающей применимый НДС, с учётом всех указанных вами скидок и акций, за исключением [дополнительных скидок за Баллы](https://seller-edu.ozon.ru/finances-documents/additional-information/bally-za-skidki).
+Вознаграждение Ozon рассчитывается по [формуле](https://seller-edu.ozon.ru/libra/commissions-tariffs/legal-information/full-actual-commissions) с учётом предельной цены товара и переменных/коэффициентов. Если цена продажи товара больше предельной цены, установленной в ЛК, разница учитывается при расчёте вознаграждения за продажу.
 
 ### Если создали заявку на поставку, а через 2 дня её отредактировали, какое вознаграждение за продажу вы начислите?
 

@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 2a03b24b4867e34f
+content_sha: ae5220ffbc440f99
 ---
 
 # Получить маркировки экземпляров из отправления
@@ -33,7 +33,7 @@ content_sha: 2a03b24b4867e34f
 - `invalid_postings` — array[string]. Список неверных идентификаторов отправлений.
 - `issued_exemplars` — array[object]. Список выданных покупателям экземпляров товаров.
   - `exemplar_id` — integer<int64>. Идентификатор экземпляра.
-  - `mandatory_marks` — array[string]. Cписок маркировок выданных покупателям экземпляров.
+  - `mandatory_marks` — array[string]. Список маркировок выданных покупателям экземпляров.
   - `posting_number` — string. Идентификатор отправления.
   - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.
 - `non_issued_exemplars` — array[object]. Список не выданных покупателям экземпляров товаров.

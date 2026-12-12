@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: true
-content_sha: 88e730d3bdbda0b0
+content_sha: f0be17b34c2794ed
 ---
 
 # Создать задание на формирование этикеток
@@ -18,7 +18,7 @@ content_sha: 88e730d3bdbda0b0
 
 > ⚠️ Метод помечен как **deprecated**.
 
-C 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
+С 5 октября 2026 года метод возвращает новые этикетки для отправлений FBS.
 
 [Подробнее о новых этикетках в Базе знаний продавца](https://seller-edu.ozon.ru/libra/fbs/logistics-settings/metody#тестовыи-формат-этикетки)
 

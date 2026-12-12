@@ -9,14 +9,14 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 7748f8121ad8de88
+content_sha: e8fdf502c834445e
 ---
 
 # Передать отправление к отгрузке
 
 `POST /v2/posting/fbs/awaiting-delivery`
 
-Передает спорные заказы к отгрузке. Статус отправления изменится на `awaiting_deliver`.
+Передаёт спорные заказы к отгрузке. Статус отправления изменится на `awaiting_deliver`.
 
 ## Параметры
 

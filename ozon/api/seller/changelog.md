@@ -5,7 +5,7 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 7436b18d1963c814
+content_sha: 3b2f51919d747316
 ---
 
 # Обновления
@@ -109,7 +109,7 @@ content_sha: 7436b18d1963c814
  |
 | [/v2/posting/fbs/get-by-barcode](#operation/PostingAPI_GetFbsPostingByBarcode) | Обновили описание параметра `barcode` в запросе метода.<br>Добавили параметр `result.products.exemplars` в ответ метода. |
 | [/v6/fbs/posting/product/exemplar/create-or-get](#operation/PostingAPI_FbsPostingProductExemplarCreateOrGetV6)<br>[/v5/fbs/posting/product/exemplar/status](#operation/PostingAPI_FbsPostingProductExemplarStatusV5) | В ответе методов:добавили значение `seal_number` параметра `products.exemplars.marks.mark_type`;
-добавили парамер `products.sealing_allowed`.
+добавили параметр `products.sealing_allowed`.
  |
 | [/v6/fbs/posting/product/exemplar/set](#operation/PostingAPI_FbsPostingProductExemplarSetV6) | Добавили значение `seal_number` параметра `products.exemplars.marks.mark_type` в запросе метода. |
 | [/v5/fbs/posting/product/exemplar/validate](#operation/PostingAPI_FbsPostingProductExemplarValidateV5) | Добавили значение `seal_number` параметра `products.exemplars.marks.mark_type` в запросе и ответе метода. |
@@ -520,7 +520,7 @@ content_sha: 7436b18d1963c814
 
 | Метод | Изменение |
 |-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| [/v1/product/info/stocks-by-warehouse/fbo](#operation/GetProductInfoStocksByWarehouseFbo) | Добавили новый метод для для получения информации о стоках на складах FBO. |
+| [/v1/product/info/stocks-by-warehouse/fbo](#operation/GetProductInfoStocksByWarehouseFbo) | Добавили новый метод для получения информации о стоках на складах FBO. |
 
 ## 1 июля 2026
 
@@ -1208,7 +1208,7 @@ content_sha: 7436b18d1963c814
 | Метод | Изменение |
 |--------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
 | [/v1/delivery-method/return/settings/get](#operation/GetDeliveryMethodReturnSettingsV1) | Добавили бета-метод для получения информации по возвратным настройкам rFBS и rFBS Express. | 
-| — | В разделах [**Работа со складами rFBS Express → Доставка «Партнёры Ozon**](#section/Rabota-so-skladami-rFBS-Express/Dostavka-Partnyory-Ozon) и [**Работа со складами rFBS Express → Доставка «Вы или сторонняя служба»**](#section/Rabota-so-skladami-rFBS-Express/Dostavka-Vy-ili-storonnyaya-sluzhba) обновили порядок работы со складами rFBS Express.|
+| — | В разделах [**Работа со складами rFBS Express → Доставка «Партнёры Ozon»**](#section/Rabota-so-skladami-rFBS-Express/Dostavka-Partnyory-Ozon) и [**Работа со складами rFBS Express → Доставка «Вы или сторонняя служба»**](#section/Rabota-so-skladami-rFBS-Express/Dostavka-Vy-ili-storonnyaya-sluzhba) обновили порядок работы со складами rFBS Express.|
 
 ## 4 декабря 2025
 
@@ -1219,7 +1219,7 @@ content_sha: 7436b18d1963c814
 | [/v1/warehouse/fbs/create/return-point/list](#operation/WarehouseFBSCreateReturnPointList) <br> [/v1/warehouse/fbs/update/return-point/list](#operation/WarehouseFBSUpdateReturnPointList) <br> [/v1/warehouse/fbs/return-mile/info](#operation/WarehouseFBSReturnMileInfo) <br> [/v1/warehouse/fbs/return-mile/check](#operation/WarehouseFbsReturnMileCheck) | Добавили бета-методы для работы с FBS-складами. |
 | [/v1/warehouse/fbs/create](#operation/WarehouseAPI_CreateWarehouseFBS) <br> [/v1/warehouse/unarchive](#operation/UnarchiveWarehouseFBS) <br> [/v1/warehouse/archive](#operation/ArchiveWarehouseFBS) <br> [/v1/warehouse/fbs/first-mile/update](#operation/UpdateWarehouseFBSFirstMile)| Добавили параметр `return_point_id` в запрос метода. |
 | [/v1/analytics/manage/stocks](#operation/AnalyticsAPI_ManageStocks) | Метод устаревает и будет отключён 22 декабря 2025 года. Переключитесь на [/v1/analytics/stocks](#operation/AnalyticsAPI_AnalyticsStocks). | 
-| — | В разделе [**Порядок работы с методами → Работа с FBS-складами**](#section/Rabota-s-FBS-skladami) обновили порядок работы с с FBS-складами. |
+| — | В разделе [**Порядок работы с методами → Работа с FBS-складами**](#section/Rabota-s-FBS-skladami) обновили порядок работы с FBS-складами. |
 
 ## 2 декабря 2025
 
@@ -1411,7 +1411,7 @@ content_sha: 7436b18d1963c814
 |--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 | [/v1/warehouse/fbs/create/drop-off/timeslot/list](#operation/WarehouseFbsCreateDropOffTimeslotList) <br> [/v1/warehouse/fbs/update/drop-off/timeslot/list](#operation/WarehouseFbsUpdateDropOffTimeslotList) <br> [/v1/warehouse/fbs/create/pick-up/timeslot/list](#operation/WarehouseFbsCreatePickUpTimeslotList) <br> [/v1/warehouse/fbs/update/pick-up/timeslot/list](#operation/WarehouseFbsUpdatePickUpTimeslotList)| Добавили бета-методы для работы с таймслотами. |
 |[/v2/warehouse/list](#operation/WarehouseListV2) | Добавили параметры `warehouses.cut_in_time`, `warehouses.warehouse_type`, `warehouses.is_comfort` и `warehouses.is_express` в ответ метода. |
-| [/v1/warehouse/fbs/create](#operation/WarehouseAPI_CreateWarehouseFBS) <br> [/v1/warehouse/fbs/first-mile/update](#operation/UpdateWarehouseFBSFirstMile)| Добавили параметры `сut_in_time` и `timeslot_id` в запрос методов. | 
+| [/v1/warehouse/fbs/create](#operation/WarehouseAPI_CreateWarehouseFBS) <br> [/v1/warehouse/fbs/first-mile/update](#operation/UpdateWarehouseFBSFirstMile)| Добавили параметры `cut_in_time` и `timeslot_id` в запрос методов. | 
 
 ## 10 октября 2025
 
@@ -2004,7 +2004,7 @@ content_sha: 7436b18d1963c814
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|
 | [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3) | В ответе метода:<br>• добавили параметр `result.optional.products_with_possible_mandatory_mark`,<br>• пометили устаревшим параметр `result.products.mandatory_mark`. |
 | [/v3/posting/fbs/list](#operation/PostingAPI_GetFbsPostingListV3)<br>[/v3/posting/fbs/unfulfilled/list](#operation/PostingAPI_GetFbsPostingUnfulfilledList) | В ответе методов:<br>• добавили параметр `result.postings.optional.products_with_possible_mandatory_mark`,<br>• пометили устаревшим параметр `result.postings.products.mandatory_mark`. |
-| [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3)<br>[/v3/posting/fbs/list](#operation/PostingAPI_GetFbsPostingListV3)<br>[/v3/posting/fbs/unfulfilled/list](#operation/PostingAPI_GetFbsPostingUnfulfilledList) | Значения кодов маркировки можно получить через метод [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3) c `with.product_exemplars: true` в запросе или метод [/v6/fbs/posting/product/exemplar/create-or-get](#operation/PostingAPI_FbsPostingProductExemplarCreateOrGetV6). |
+| [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3)<br>[/v3/posting/fbs/list](#operation/PostingAPI_GetFbsPostingListV3)<br>[/v3/posting/fbs/unfulfilled/list](#operation/PostingAPI_GetFbsPostingUnfulfilledList) | Значения кодов маркировки можно получить через метод [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3) с `with.product_exemplars: true` в запросе или метод [/v6/fbs/posting/product/exemplar/create-or-get](#operation/PostingAPI_FbsPostingProductExemplarCreateOrGetV6). |
 
 ## 28 февраля 2025
 

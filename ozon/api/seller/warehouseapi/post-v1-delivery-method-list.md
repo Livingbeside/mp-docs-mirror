@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: ab552b7d8de08b65
+content_sha: 338e957f8e3a7ddc
 ---
 
 # Список методов доставки склада
@@ -51,7 +51,7 @@ content_sha: ab552b7d8de08b65
   - `sla_cut_in` — integer<int64>. Минимальное время на сборку заказа в минутах в соответствии с настройками склада.
   - `status` — string. Статус метода доставки: - `NEW` — создан, - `EDITED` — редактируется, - `ACTIVE` — активный, - `DISABLED` — неактивный.
   - `template_id` — integer<int64>. Идентификатор услуги по доставке заказа.
-  - `updated_at` — string<date-time>. Дата и время последнего обновления метода метода доставки.
+  - `updated_at` — string<date-time>. Дата и время последнего обновления метода доставки.
   - `warehouse_id` — integer<int64>. Идентификатор склада.
 
 **400** — Неверный параметр

@@ -9,14 +9,14 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 2e4f757392242abc
+content_sha: 218b8e875e32570b
 ---
 
 # Этикетки для грузового места
 
 `POST /v2/posting/fbs/act/get-container-labels`
 
-Метод создает этикетки для грузового места.
+Метод создаёт этикетки для грузового места.
 
 ## Параметры
 

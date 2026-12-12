@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: ec7060640a31e19b
+content_sha: fb31a8d8a2f47155
 ---
 
 # Получить список заявок на отмену rFBS
@@ -35,7 +35,7 @@ content_sha: ec7060640a31e19b
 
 **200** — Список заявок на отмену
 
-- `counter` — integer<int64>. Cчётчик заявок в статусе `ON_APPROVAL`.
+- `counter` — integer<int64>. Счётчик заявок в статусе `ON_APPROVAL`.
 - `last_id` — integer<int64>. Идентификатор последнего значения на странице. Чтобы получить следующие значения, передайте полученное значение в следующем запросе в параметре `last_id`.
 - `result` — array[object]. Информация о заявках на отмену.
   - `approve_comment` — string. Комментарий, оставленный при подтверждении или отклонении заявки на отмену.

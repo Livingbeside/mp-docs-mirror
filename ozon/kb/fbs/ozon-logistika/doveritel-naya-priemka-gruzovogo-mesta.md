@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta
 source: "https://seller-edu.ozon.ru/libra/fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta"
-updated: "2026-12-08 13:01:57"
+updated: "2026-12-10 16:09:25"
 doc_id: 811
-fetched_at: "2026-12-09T02:43:46Z"
-content_sha: 8a3ff9b7df0a47ca
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 8318e61eaa911401
 ---
 
 # Доверительная приёмка грузового места
@@ -139,8 +139,6 @@ _Главная / Продажа со своего склада (FBS) / Отгр
 [Набережные Челны — Нариманова (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#набережные-челны-нариманова-сц)
 
 [Невинномысск — Приозёрная (СЦ)](/fbs/punkty-priema/regiony#%D0%BD%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA-%D0%BF%D1%80%D0%B8%D0%BE%D0%B7%D1%91%D1%80%D0%BD%D0%B0%D1%8F-%D1%81%D1%86)
-
-[Нижневартовск — Западная (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#нижневартовск-западная -сц)
 
 [Нижневартовск — Индустриальная (СЦ)](https://seller-edu.ozon.ru/fbs/punkty-priema/regiony#нижневартовск-индустриальная-сц)
 

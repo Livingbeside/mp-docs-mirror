@@ -1159,6 +1159,11 @@
             "nullable": false,
             "type": "integer"
           },
+          "isPickupPointShipmentAllowed": {
+            "description": "Не используется\n",
+            "example": false,
+            "type": "boolean"
+          },
           "isZeroOrder": {
             "description": "Признак заказа товара с нулевым остатком:\n  - `false` — заказ сделан на товар с ненулевым остатком\n  - `true` — заказ сделан на товар с нулевым остатком. Такой заказ можно отменить без штрафа за отмену\n",
             "example": false,
@@ -1527,6 +1532,13 @@
             },
             "nullable": false,
             "type": "array"
+          },
+          "userId": {
+            "description": "ID для группировки заказов одного покупателя в одну посылку.<br>\nВозвращается при подключенной [тарифной опции](https://seller.wildberries.ru/tariff-constructor)\n",
+            "example": 1598765,
+            "format": "uint64",
+            "nullable": true,
+            "type": "integer"
           },
           "warehouseId": {
             "description": "ID склада продавца, на который поступило сборочное задание",
@@ -1961,10 +1973,22 @@
             "description": "ID грузоместа",
             "example": "WB-TRBX-1234567",
             "type": "string"
+          },
+          "orders": {
+            "description": "ID сборочных заданий грузоместа",
+            "example": [
+              1234567,
+              2345678
+            ],
+            "items": {
+              "type": "integer"
+            },
+            "type": "array"
           }
         },
         "required": [
-          "id"
+          "id",
+          "orders"
         ],
         "type": "object"
       },
@@ -7501,7 +7525,26 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Supply"
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Supply"
+                    },
+                    {
+                      "properties": {
+                        "rejectDt": {
+                          "description": "Дата и время отклонения поставки на складе в формате RFC3339",
+                          "format": "date-time",
+                          "type": "string"
+                        },
+                        "rejectReason": {
+                          "description": "Причина отклонения поставки на складе",
+                          "example": "Вес короба более 25 кг",
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  ]
                 }
               }
             },

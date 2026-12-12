@@ -1,5 +1,5 @@
 ---
-title: Получить PDF c документами
+title: Получить PDF с документами
 api: ozon-seller
 method: POST
 path: /v2/posting/fbs/act/get-pdf
@@ -9,15 +9,15 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 9bc1abf6aa723568
+content_sha: efdfa6b7261d1a51
 ---
 
-# Получить PDF c документами
+# Получить PDF с документами
 
 `POST /v2/posting/fbs/act/get-pdf`
 
 С помощью метода можно получить:
-- продацам из России — лист отгрузки и транспортную накладную;
+- продавцам из России — лист отгрузки и транспортную накладную;
 - продавцам из СНГ — акт и транспортную накладную.
 
 Получите список доступных документов для отгрузки в параметре `available_actions` метода [/v1/carriage/get](#operation/CarriageGet).

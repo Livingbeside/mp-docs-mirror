@@ -1,5 +1,5 @@
 ---
-title: Получить статус генерации этикеток для транспортных грузомеcт по идентификатору поставки
+title: Получить статус генерации этикеток для транспортных грузомест по идентификатору поставки
 api: ozon-seller
 method: POST
 path: /v1/cargoes/label/transport-by-order/status
@@ -9,10 +9,10 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: b5f55ad760348370
+content_sha: a4abb74ca9ad7cf8
 ---
 
-# Получить статус генерации этикеток для транспортных грузомеcт по идентификатору поставки
+# Получить статус генерации этикеток для транспортных грузомест по идентификатору поставки
 
 `POST /v1/cargoes/label/transport-by-order/status`
 

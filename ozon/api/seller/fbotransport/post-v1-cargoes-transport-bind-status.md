@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: bba9790a3185b633
+content_sha: 740125d535af987b
 ---
 
 # Получить статус связывания или отвязывания грузомест и транспортных грузомест
@@ -33,7 +33,7 @@ content_sha: bba9790a3185b633
 
 **200** — Статус
 
-- `error_reasons` — array[string (OPERATION_NOT_FOUND, OPERATION_FAILED, SUPPLY_NOT_FOUND, SUPPLY_DOES_NOT_BELONG_TO_COMPANY, SUPPLY_DOES_NOT_BELONG_TO_CONTRACTOR, TRANSPORT_CARGOES_NOT_ENABLED_FOR_SUPPLY, INVALID_SUPPLY_STATE, SUPPLY_IS_FINALIZED, CARGO_IDS_NOT_FOUND, TRANSPORT_CARGO_IDS_NOT_FOUND, ETTN_IS_UPLOADED)]. Ошибки связывания или отвязывания грузомест: - `OPERATION_NOT_FOUND` — операция не найдена; - `OPERATION_FAILED` — операция завершилась с ошибкой; - `SUPPLY_NOT_FOUND` — поставка не найдена; - `SUPPLY_DOES_NOT_BELONG_TO_COMPANY` — заявка на поставку не принадлежит продавцу; - `SUPPLY_DOES_NOT_BELONG_TO_CONTRACTOR` — поставка не принадлежит юридическому лицу; - `TRANSPORT_CARGOES_NOT_ENABLED_FOR_SUPPLY` — для поставки не включены транспортные грузоместа; - `INVALID_SUPPLY_STATE` — неверный статус поставки; - `SUPPLY_IS_FINALIZED` — нельзя редактировать поставку; - `CARGO_IDS_NOT_FOUND` — грузоместа не найдены; - `TRANSPORT_CARGO_IDS_NOT_FOUND` — траспортные грузоместа не найдены; - `ETTN_IS_UPLOADED` — нельзя редактировать поставку с загруженной эТТН.
+- `error_reasons` — array[string (OPERATION_NOT_FOUND, OPERATION_FAILED, SUPPLY_NOT_FOUND, SUPPLY_DOES_NOT_BELONG_TO_COMPANY, SUPPLY_DOES_NOT_BELONG_TO_CONTRACTOR, TRANSPORT_CARGOES_NOT_ENABLED_FOR_SUPPLY, INVALID_SUPPLY_STATE, SUPPLY_IS_FINALIZED, CARGO_IDS_NOT_FOUND, TRANSPORT_CARGO_IDS_NOT_FOUND, ETTN_IS_UPLOADED)]. Ошибки связывания или отвязывания грузомест: - `OPERATION_NOT_FOUND` — операция не найдена; - `OPERATION_FAILED` — операция завершилась с ошибкой; - `SUPPLY_NOT_FOUND` — поставка не найдена; - `SUPPLY_DOES_NOT_BELONG_TO_COMPANY` — заявка на поставку не принадлежит продавцу; - `SUPPLY_DOES_NOT_BELONG_TO_CONTRACTOR` — поставка не принадлежит юридическому лицу; - `TRANSPORT_CARGOES_NOT_ENABLED_FOR_SUPPLY` — для поставки не включены транспортные грузоместа; - `INVALID_SUPPLY_STATE` — неверный статус поставки; - `SUPPLY_IS_FINALIZED` — нельзя редактировать поставку; - `CARGO_IDS_NOT_FOUND` — грузоместа не найдены; - `TRANSPORT_CARGO_IDS_NOT_FOUND` — транспортные грузоместа не найдены; - `ETTN_IS_UPLOADED` — нельзя редактировать поставку с загруженной эТТН.
 - `status` — string (SUCCESS, IN_PROGRESS, FAILED). Статус связывания или отвязывания грузомест: - `SUCCESS` — успешно; - `IN_PROGRESS` — в процессе; - `FAILED` — ошибка.
 
 **400** — Неверный параметр

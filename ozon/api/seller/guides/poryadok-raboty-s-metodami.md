@@ -5,7 +5,7 @@ tag: Process
 group: Общее описание
 kind: guide
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 1c9bc62d1ad61810
+content_sha: 0df8813a1f388f32
 ---
 
 # Порядок работы с методами
@@ -345,7 +345,7 @@ Ozon, товар не будет создан или обновлён.
 
 Обработайте заказы в зависимости от схемы работы:
 
-- [cхема FBO](#section/Upravlyajte-zakazami-FBO-FBS-rFBS-i-FBP/Shema-FBO)
+- [схема FBO](#section/Upravlyajte-zakazami-FBO-FBS-rFBS-i-FBP/Shema-FBO)
 - [стандартная схема FBS](#section/Upravlyajte-zakazami-FBO-FBS-rFBS-i-FBP/Shema-FBS-Standart)
 - [схема FBS PickUp с подключённой доверительной приёмкой](#section/Upravlyajte-zakazami-FBO-FBS-rFBS-i-FBP/Shema-FBS-PickUp-s-doveritelnoj-priyomkoj)
 - [Ozon Доставка](#section/Upravlyajte-zakazami-FBO-FBS-rFBS-i-FBP/Ozon-Dostavka)
@@ -1309,7 +1309,7 @@ Ozon, товар не будет создан или обновлён.
  
  • [/v1/fbp/draft/direct/timeslot/edit](#operation/FbpDraftDirectTimeslotEdit) — измените таймслот для поставки в черновике заявки.
  
- • [/v1/fbp/draft/direct/tpl-dlv/edit](#operation/FbpAPI_FbpDraftDirectTplDlvEdit) — обновите информацию о доставке силами сторонней траспортной компании в черновике заявки.
+ • [/v1/fbp/draft/direct/tpl-dlv/edit](#operation/FbpAPI_FbpDraftDirectTplDlvEdit) — обновите информацию о доставке силами сторонней транспортной компании в черновике заявки.
 
  
 
@@ -1498,7 +1498,7 @@ summary {
 
 - [/v1/analytics/data](#operation/AnalyticsAPI_AnalyticsGetData) — получите данные аналитики.
 
- Если укажете период и метрики, которые нужно рассчитать, в ответе будет аналитиĸа, сгруппированная по параметру
+ Если укажете период и метрики, которые нужно рассчитать, в ответе будет аналитика, сгруппированная по параметру
  `dimensions`.
 
 - [/v1/analytics/stocks](#operation/AnalyticsAPI_AnalyticsStocks) — получите аналитику по остаткам товаров на складах.

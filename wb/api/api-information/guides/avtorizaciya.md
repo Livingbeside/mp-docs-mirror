@@ -5,7 +5,7 @@ tag: authorization
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/api-information"
-content_sha: 6f60fc2623484e06
+content_sha: 227bb84223113e5a
 ---
 
 # Авторизация
@@ -127,6 +127,7 @@ content_sha: 6f60fc2623484e06
 | **s** | uint | Битовая маска свойств токена |
 | **sid** | UUIDv4 | Уникальный ID продавца на Wildberries, которому принадлежит токен |
 | **exp** | uint | Время жизни токена. Соответствует стандарту [RFC 7519: JSON Web Token (JWT)](https://www.rfc-editor.org/rfc/rfc7519#section-4.1.4) |
+| **c** | string | Страна регистрации продавца в формате [ISO 3166-1 Alpha-2](https://www.iban.com/country-codes). Значение передаётся в нижнем регистре — `cn` |
 
 Остальные поля `payload` служебные и могут быть удалены.
 

@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 19e0abe198b05eab
+content_sha: e10f6780c2a1859b
 ---
 
 # Получить информацию об отправлении по идентификатору
@@ -61,7 +61,7 @@ content_sha: 19e0abe198b05eab
         - `amount` — string. Сумма.
         - `currency` — string. Валюта.
       - `old_price` — number<double>. Цена до учёта скидок. На карточке товара отображается зачёркнутой.
-      - `posting_commission` — object. Коммисия за отправление.
+      - `posting_commission` — object. Комиссия за отправление.
         - `amount` — number<double>. Сумма.
         - `payout` — number<double>. Выплата.
         - `percent` — number<double>. Процент комиссии.

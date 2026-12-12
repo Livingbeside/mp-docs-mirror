@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fintech/ozon-invest/biznes-ipoteka
 source: "https://seller-edu.ozon.ru/libra/fintech/ozon-invest/biznes-ipoteka"
-updated: "2026-10-06 09:41:11"
+updated: "2026-12-11 12:22:35"
 doc_id: 24294
-fetched_at: "2026-10-07T02:15:44Z"
-content_sha: b4830b2159ed2589
+fetched_at: "2026-12-12T02:48:26Z"
+content_sha: 6a63431712aad313
 ---
 
 # Бизнес-ипотека
@@ -73,9 +73,13 @@ _Главная / Финансовые услуги / Кредиты, займы
 
 Все документы по займу находятся в [личном кабинете финансирования](https://invest.ozon.ru/borrower/cabinet?perehod=sellerEdu_article_b2b_mkkCreditMortgage_biznes-ipoteka).
 
+Договор займа
+
 Чтобы скачать договор, откройте нужный заём и выберите вкладку **Документы**.
 
 Для скачивания договора с электронной подписью потребуется КриптоПро.
+
+Справки
 
 Чтобы скачать справку об остатке ссудной задолженности или справку об отсутствии ссудной задолженности и погашении:
 

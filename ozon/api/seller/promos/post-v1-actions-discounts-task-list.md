@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 70390c4015876558
+content_sha: 100a75b1e363c7ef
 ---
 
 # Список заявок на скидку
@@ -66,7 +66,7 @@ content_sha: 70390c4015876558
   - `approved_quantity_max` — integer<uint64>. Максимальное одобренное количество товаров.
   - `requested_quantity_min` — integer<uint64>. Запрошенное минимальное количество товаров.
   - `requested_quantity_max` — integer<uint64>. Запрошенное максимальное количество товаров.
-  - `requested_price_with_fee` — number<double>. Цена по заявке c региональной наценкой.
+  - `requested_price_with_fee` — number<double>. Цена по заявке с региональной наценкой.
   - `approved_price_with_fee` — number<double>. Одобренная цена с региональной наценкой.
   - `approved_price_fee_percent` — number<double>. Региональная наценка в процентах.
 
