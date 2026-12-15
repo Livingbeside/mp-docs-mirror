@@ -8,17 +8,19 @@ tags:
   - dbwAssemblyOrders
 spec_version: ordersdbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
-deprecated: false
-content_sha: c993b727a8b29f9c
+deprecated: true
+content_sha: 798d458018ddca6a
 ---
 
 # Отменить сборочное задание{{ /api/v3/dbw/orders/{orderId}/cancel }}
 
 `PATCH /api/v3/dbw/orders/{orderId}/cancel`
 
+> ⚠️ Метод помечен как **deprecated**.
+
 Описание метода
 
-Метод отменяет [сборочное задание](./orders-dbw#tag/dbwAssemblyOrders) и переводит в [статус](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatus) `cancel` — отменено продавцом.
+Метод будет отключен [8 февраля](https://dev.wildberries.ru/release-notes?id=623).
 
 Лимит запросов на один профиль продавца для методов DBW:
 

@@ -9,7 +9,7 @@ tags:
 spec_version: ordersdbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
 deprecated: false
-content_sha: ec20845108fc7fe3
+content_sha: eb9a63b965601863
 ---
 
 # Получить статусы сборочных заданий
@@ -27,11 +27,11 @@ content_sha: ec20845108fc7fe3
 | Статус | Описание | Как перевести сборочное задание в данный статус |
 | ------- | --------- | --------------------------------------|
 | `new` | **Новое сборочное задание** | |
-| `confirm` | **На сборке** | [Перевести сборочное задание на сборку](./orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm)
+| `confirm` | **На сборке** | [Перевести сборочные задания на сборку](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
 | `complete` | **В доставке** | [Перевести сборочное задание в доставку](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusDeliver) |
 | `receive` | **Получено покупателем**| Переводится курьером
 | `reject` | **Отказ покупателя при получении**| Переводится курьером
-| `cancel` | **Отменено продавцом** | [Отменить сборочное задание](./orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel)
+| `cancel` | **Отменено продавцом** | [Отменить сборочные задания](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
 | `cancel_missed_call` | **Отмена по причине недозвона**<br> | Статус меняется автоматически |
 
 `wbStatus` — статус системы Wildberries.

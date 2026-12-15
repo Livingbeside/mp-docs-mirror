@@ -5,7 +5,7 @@ tag: dbwAssemblyOrders
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
-content_sha: 16b69fd145d5e993
+content_sha: 90b74f326a952712
 ---
 
 # Сборочные задания DBW
@@ -13,8 +13,8 @@ content_sha: 16b69fd145d5e993
 Для доступа к методам используйте [токен](./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token) для категории Маркетплейс
 
 Для работы со сборочными заданиями DBW:
-1. Получите [новое] сборочное задание(./orders-dbw#tag/dbwAssemblyOrders/operation/getV3DbwOrdersNew).
-2. Переведите его [на сборку](./orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm).
+1. Получите [новое сборочное задание](./orders-dbw#tag/dbwAssemblyOrders/operation/getV3DbwOrdersNew).
+2. Переведите его [на сборку](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCnfirm).
 3. Получите [информацию о курьере](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersCourier) (телефон, номер автомобиля).
 
 Чтобы курьер мог связаться с вами [привяжите](./item-management#tag/sellerWarehouses/operation/putV3DbwWarehousesWarehouseIdContacts) свои контакты к складу. Вы так же можете [получить](./item-management#tag/sellerWarehouses/operation/getV3DbwWarehousesWarehouseIdContacts) текущий список своих контактов.

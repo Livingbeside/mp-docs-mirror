@@ -8,17 +8,19 @@ tags:
   - dbwAssemblyOrders
 spec_version: ordersdbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
-deprecated: false
-content_sha: de6295ac140a6926
+deprecated: true
+content_sha: 379897b0ec331fdd
 ---
 
 # Перевести на сборку{{ /api/v3/dbw/orders/{orderId}/confirm }}
 
 `PATCH /api/v3/dbw/orders/{orderId}/confirm`
 
+> ⚠️ Метод помечен как **deprecated**.
+
 Описание метода
 
-Метод переводит [сборочное задание](./orders-dbw#tag/dbwAssemblyOrders) в [статус](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatus) `confirm` — на сборке.
+Метод будет отключен [8 февраля](https://dev.wildberries.ru/release-notes?id=623).
 
 Лимит запросов на один профиль продавца для следующих методов DBW:
 

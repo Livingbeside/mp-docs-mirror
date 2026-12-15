@@ -8,17 +8,19 @@ tags:
   - statistics
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
-deprecated: false
-content_sha: 301f9fd18db5612b
+deprecated: true
+content_sha: 86356f0ae581063e
 ---
 
 # Статистика медиакампаний
 
 `POST /adv/v1/stats`
 
+> ⚠️ Метод помечен как **deprecated**.
+
 Описание метода
 
-Метод формирует статистику кампаний сервиса [WB Медиа](https://cmp.wildberries.ru/cmpf/statistics). Статистику можно группировать по датам и/или интервалам.
+Метод будет отключен [15 февраля](https://dev.wildberries.ru/release-notes?id=621).
 
 Лимит запросов на один профиль продавца:
 

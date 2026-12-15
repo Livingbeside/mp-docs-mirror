@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ceny-i-akcii/rabota-s-cenami/price-control
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/rabota-s-cenami/price-control"
-updated: "2026-12-01 11:47:43"
+updated: "2026-12-14 09:23:00"
 doc_id: 749
-fetched_at: "2026-12-02T02:48:40Z"
-content_sha: c9ce2c02fc5536ca
+fetched_at: "2026-12-15T03:10:15Z"
+content_sha: 59755c8c7087aeaa
 ---
 
 # Управление ценами
@@ -32,7 +32,7 @@ _Главная / Цены и акции / Работа с ценами_
 
 ### Зачёркнутая цена
 
-Цена, которую покупатели видят зачёркнутой. Она должна быть выше предельной цены. Чтобы покупатели видели зачёркнутую цену и процент скидки в карточке, добавьте товар в [акцию от Ozon](https://seller-edu.ozon.ru/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo) или в [свою собственную](https://seller-edu.ozon.ru/ceny-i-akcii/akcii-skidki-i-kupony/akcii-prodavca/my-promo) с механикой **Скидка**.
+Цена, которую покупатели видят зачёркнутой. Она должна быть выше предельной цены. Чтобы покупатели видели зачёркнутую цену и процент скидки в карточке, добавьте товар в [акцию от Ozon](https://seller-edu.ozon.ru/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo) или в [свою собственную](https://seller-edu.ozon.ru/ceny-i-akcii/akcii-skidki-i-kupony/akcii-prodavca/my-promo) с механикой **Скидка с продвижением**.
 
 ### Ограничение для акций и стратегий
 

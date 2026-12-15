@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 1e005c46e55135ec
+content_sha: 80f0a3dae46a6a03
 ---
 
 # Получить отчёт о балансе
@@ -38,7 +38,7 @@ content_sha: 1e005c46e55135ec
       - `partner_programs` — object. Выплаты по механикам лояльности партнёров.
         - `currency_code` — string. Валюта.
         - `value` — number<double>. Сумма.
-      - `points_for_discounts` — string. Баллы за скидки.
+      - `points_for_discounts` — string. Баллы за скидки. Если период в запросе позже 1 декабря 2026 года, вернётся `null`.
       - `revenue` — object. Сумма, которую оплатили покупатели.
         - `currency_code` — string. Валюта.
         - `value` — number<double>. Сумма.
@@ -53,7 +53,7 @@ content_sha: 1e005c46e55135ec
       - `partner_programs` — object. Выплаты по механикам лояльности партнёров.
         - `currency_code` — string. Валюта.
         - `value` — number<double>. Сумма.
-      - `points_for_discounts` — string. Баллы за скидки.
+      - `points_for_discounts` — string. Баллы за скидки. Если период в запросе позже 1 декабря 2026 года, вернётся `null`.
       - `revenue` — object. Сумма, которую оплатили покупатели.
         - `currency_code` — string. Валюта.
         - `value` — number<double>. Сумма.

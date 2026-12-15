@@ -2,20 +2,20 @@
 title: Заказы DBW — все методы
 api: wb-orders-dbw
 spec_version: ordersdbw
-operations: 16
+operations: 18
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
-content_sha: 5e5592d4aebd748e
+content_sha: e13f62f8ef5e305d
 ---
 
 # Заказы DBW
 
 С помощью методов Заказы DBW (Деливери WB) вы можете:
  - получать информацию о [сборочных заданиях](./orders-dbw#tag/dbwAssemblyOrders), управлять статусами и отменять сборочные задания
- - получать, добавлять, редактировать и удалять [метаданные](./orders-dbw#tag/dbwLabelIdentifiers) сборочных заданий
+ - получать, добавлять, редактировать и удалять [идентификаторы маркировки](./orders-dbw#tag/dbwLabelIdentifiers) сборочных заданий
 
  Узнать, как использовать методы в бизнес-кейсах, можно в [инструкции](/knowledge-base/articles/019d49a4-036a-7721-98e8-bed5f1a4f72d/zakazy-dbw) по работе с заказами DBW
 
-Версия спеки: `ordersdbw` · методов: **16** · разделов справки: **3**
+Версия спеки: `ordersdbw` · методов: **18** · разделов справки: **3**
 
 Источник: https://dev.wildberries.ru/docs/openapi/orders-dbw
 
@@ -29,6 +29,8 @@ content_sha: 5e5592d4aebd748e
 | `POST` | `/api/marketplace/v3/dbw/orders/meta/delete` | dbwLabelIdentifiers | [Удалить идентификаторы маркировки сборочных заданий](dbwlabelidentifiers/post-api-marketplace-v3-dbw-orders-meta-delete.md) |
 | `POST` | `/api/marketplace/v3/dbw/orders/meta/details` | dbwLabelIdentifiers | [Получить идентификаторы маркировки сборочных заданий](dbwlabelidentifiers/post-api-marketplace-v3-dbw-orders-meta-details.md) |
 | `POST` | `/api/marketplace/v3/dbw/orders/meta/sgtin` | dbwLabelIdentifiers | [Закрепить коды маркировки Честного знака за сборочными заданиями](dbwlabelidentifiers/post-api-marketplace-v3-dbw-orders-meta-sgtin.md) |
+| `POST` | `/api/marketplace/v3/dbw/orders/status/cancel` | dbwAssemblyOrders | [Отменить сборочные задания](dbwassemblyorders/post-api-marketplace-v3-dbw-orders-status-cancel.md) |
+| `POST` | `/api/marketplace/v3/dbw/orders/status/confirm` | dbwAssemblyOrders | [Перевести сборочные задания на сборку](dbwassemblyorders/post-api-marketplace-v3-dbw-orders-status-confirm.md) |
 | `POST` | `/api/marketplace/v3/dbw/orders/status/deliver` | dbwAssemblyOrders | [Перевести сборочные задания в доставку](dbwassemblyorders/post-api-marketplace-v3-dbw-orders-status-deliver.md) |
 | `POST` | `/api/v3/dbw/orders/courier` | dbwAssemblyOrders | [Информация о курьере](dbwassemblyorders/post-api-v3-dbw-orders-courier.md) |
 | `POST` | `/api/v3/dbw/orders/delivery-date` | dbwAssemblyOrders | [Получить дату и время доставки](dbwassemblyorders/post-api-v3-dbw-orders-delivery-date.md) |

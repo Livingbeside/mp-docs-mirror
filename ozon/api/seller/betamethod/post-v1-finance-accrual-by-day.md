@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: ee0b99cdc0a8db38
+content_sha: 064c2d9e219f092e
 ---
 
 # Получить начисления за день
@@ -70,7 +70,7 @@ content_sha: ee0b99cdc0a8db38
     - `delivery_speed` — integer<int32>. Скорость доставки.
     - `products` — array[object]. Данные по товарам из отправления.
       - `commission` — object. Итоговая комиссия с учётом скидок и наценки.
-        - `bonus` — object. Начислено баллов за скидки.
+        - `bonus` — object. Начислено баллов за скидки. Если дата в запросе позже 1 декабря 2026 года, вернётся `null`.
           - `amount` — string. Сумма. Значение может быть отрицательным.
           - `currency` — string. Валюта.
         - `coinvestment` — object. Начислено по программе партнёров.

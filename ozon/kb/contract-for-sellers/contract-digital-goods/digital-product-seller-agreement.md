@@ -4,17 +4,17 @@ marketplace: ozon
 kind: article
 path: /contract-for-sellers/contract-digital-goods/digital-product-seller-agreement
 source: "https://seller-edu.ozon.ru/libra/contract-for-sellers/contract-digital-goods/digital-product-seller-agreement"
-updated: "2026-11-11 10:18:54"
+updated: "2026-12-14 14:57:45"
 doc_id: 29130
-fetched_at: "2026-11-12T02:52:27Z"
-content_sha: 67911c1bdb869107
+fetched_at: "2026-12-15T03:10:15Z"
+content_sha: 00e493ad4436cbb6
 ---
 
 # Договор о размещении и реализации цифровых товаров Продавцом на Платформе Ozon
 
 _Главная / Договоры для Продавцов на платформе Ozon / Договор для продавцов цифровых товаров_
 
-Эта редакция действует с 1 октября 2026 года. Мы заранее публикуем изменения в договоре. Если правила на этой странице ещё не вступили в силу, смотрите [действующую версию](/contract-for-sellers/contract-digital-goods/izmeneniya-v-dogovore-cifrovyh-tovarov).
+Эта редакция действует с 14 декабря 2026 года. Мы заранее публикуем изменения в договоре. Если правила на этой странице ещё не вступили в силу, смотрите [действующую версию](/contract-for-sellers/contract-digital-goods/izmeneniya-v-dogovore-cifrovyh-tovarov).
 
 # 1. Предмет Договора
 
@@ -22,7 +22,7 @@ _Главная / Договоры для Продавцов на платфор
 
 1.2. К правоотношениям между Ozon и Продавцом применяются положения Гражданского кодекса РФ о возмездном оказании услуг (глава 39), об агентировании (глава 52), о комиссии (глава 51) — в случаях, предусмотренных в Условиях продажи товаров и услуг юридическим лицам и в настоящем Договоре, а также иные правовые акты, принятые в соответствии с ними. Договор является рамочным договором (ст. 429.1 ГК РФ). Договор не является публичным договором (ст. 426 ГК РФ).
 
-1.3. В части, не урегулированной настоящим Договором к правоотношениям между Ozon и Продавцом применяются [Общие условия сотрудничества](https://seller-edu.ozon.ru/contract-for-sellers/general-terms/general-terms-of-partnership), а в части касающейся продажи Цифровых товаров, действуют соответствующие положения [Договора для Продавцов на платформе Ozon](https://seller-edu.ozon.ru/contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon) (далее — Договор для Продавцов товаров) в актуальной редакции.
+1.3. В части, не урегулированной настоящим Договором к правоотношениям между Ozon и Продавцом применяются [Общие условия сотрудничества](https://seller-edu.ozon.ru/contract-for-sellers/general-terms/general-terms-of-partnership), а в части касающейся продажи Цифровых товаров, подключения услуг Premium, Premium Plus и Premium Pro, действуют соответствующие положения [Договора для Продавцов на платформе Ozon](https://seller-edu.ozon.ru/contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon) (далее — Договор для Продавцов товаров) в актуальной редакции.
 
 # 2. Порядок акцепта оферты
 

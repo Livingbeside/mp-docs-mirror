@@ -2,9 +2,9 @@
 title: Маркетинг и продвижение — все методы
 api: wb-promotion
 spec_version: promotion
-operations: 44
+operations: 47
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
-content_sha: 4d819286ef1b65aa
+content_sha: 3f40e2e5caba2905
 ---
 
 # Маркетинг и продвижение
@@ -21,7 +21,7 @@ content_sha: 4d819286ef1b65aa
 
 Данные синхронизируются с базой раз в 3 минуты. Статусы кампаний обновляются раз в минуту, ставки кампаний — раз в 30 секунд.
 
-Версия спеки: `promotion` · методов: **44** · разделов справки: **9**
+Версия спеки: `promotion` · методов: **47** · разделов справки: **9**
 
 Источник: https://dev.wildberries.ru/docs/openapi/promotion
 
@@ -65,6 +65,9 @@ content_sha: 4d819286ef1b65aa
 | `POST` | `/adv/v1/stats` | statistics | [Статистика медиакампаний](statistics/post-adv-v1-stats.md) |
 | `POST` | `/adv/v2/seacat/save-ad` | creatingCampaigns | [Создать кампанию](creatingcampaigns/post-adv-v2-seacat-save-ad.md) |
 | `POST` | `/adv/v2/supplier/nms` | creatingCampaigns | [Карточки товаров для кампаний](creatingcampaigns/post-adv-v2-supplier-nms.md) |
+| `POST` | `/advert/v1/media/campaigns/stats` | statistics | [Статистика медиакампаний](statistics/post-advert-v1-media-campaigns-stats.md) |
+| `POST` | `/advert/v1/media/creatives/stats` | statistics | [Статистика креативов медиакампаний](statistics/post-advert-v1-media-creatives-stats.md) |
+| `POST` | `/advert/v1/media/groups/stats` | statistics | [Статистика групп объявлений](statistics/post-advert-v1-media-groups-stats.md) |
 | `POST` | `/api/advert/v1/bids/min` | creatingCampaigns | [Минимальные ставки для карточек товаров](creatingcampaigns/post-api-advert-v1-bids-min.md) |
 | `POST` | `/api/advert/v1/normquery/bids` | searchClusters | [Установить ставки для поисковых кластеров в валюте профиля продавца](searchclusters/post-api-advert-v1-normquery-bids.md) |
 | `POST` | `/api/advert/v2/budget` | finances | [Остатки бюджетов кампаний](finances/post-api-advert-v2-budget.md) |

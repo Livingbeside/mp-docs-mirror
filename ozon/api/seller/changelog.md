@@ -5,12 +5,19 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 3b2f51919d747316
+content_sha: df8346f754496c33
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 14 декабря 2026
+
+| Метод | Изменение |
+|-----------------------------------------------------------------|------------------------------------------------------------------|
+| [/v1/finance/accrual/by-day](#operation/GetFinanceAccrualByDay) | Обновили описание параметра `accruals.posting.products.commission.bonus` в ответе метода. |
+| [/v1/finance/balance](#operation/GetFinanceBalanceV1) | Обновили описание параметров `cashflows.returns.amount_details.points_for_discounts` и `cashflows.sales.amount_details.points_for_discounts` в ответе метода. |
 
 ## 9 декабря 2026
 

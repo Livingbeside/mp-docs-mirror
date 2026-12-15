@@ -9,7 +9,7 @@ tags:
 spec_version: ordersdbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
 deprecated: false
-content_sha: 4a8d3bfdef424a03
+content_sha: a69c8549bdfc54a7
 ---
 
 # Закрепить коды маркировки Честного знака за сборочными заданиями
@@ -52,17 +52,13 @@ content_sha: 4a8d3bfdef424a03
 
 **200** — Успешно
 
-- `requestId` — string **обязательный**. Уникальный ID запроса, содержащего ошибки.
+- `requestId` — string **обязательный**. Уникальный ID запроса
 - `results` — array[object] **обязательный**
   - `errors` — array[object]. Детали ошибки
     - `code` — integer **обязательный**. Код ошибки: - `404` - `409`
-    - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено - `StatusMismatch` — операция невозможна для этого статуса сборочного задания - `ImeiIsNotFilled` — не заполнен IMEI - `MetaValidationFail` — ошибки валидации идентификаторов маркировки
-    - `metaDetails` — array[object]. Детали ошибки валидации идентификаторов маркировки
-      - `key` — string **обязательный**. Идентификатор маркировки
-      - `value` — string. Значение идентификатора маркировки
-      - `decision` — string **обязательный**. Статус проверки: - `sgtin` - `sgtinInvalidFormat` — Неверный формат маркировки - `sgtinNotFound` — Маркировка не найдена в [Честном знаке](https://chestnyznak.ru) - `sgtinEmitted` — Маркировка эмитирована - `sgtinApplied` — Не пройдена процедура Ввод в оборот - `sgtinWrittenOff` — Списан - `sgtinRetired` — Выбыл - `sgtinWithdrawn` — Выбыл - `sgtinDisaggregation` — Расформирован - `sgtinDisaggregated` — Расформирован - `sgtinAppliedNotPaid` — Не оплачен - `pending` — Маркировка на проверке
+    - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено - `StatusMismatch` — операция невозможна для этого [статуса](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatus) сборочного задания
   - `isError` — boolean **обязательный**. Есть ли ошибки
-  - `orderId` — integer **обязательный**. ID сборочного задания с успешно обновлёнными данными
+  - `orderId` — integer **обязательный**. ID сборочного задания
 
 **400** — Неправильный запрос
 

@@ -9,7 +9,7 @@ tags:
 spec_version: ordersdbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
 deprecated: false
-content_sha: c07b4394e8af5cbd
+content_sha: 4225466bb55d2f72
 ---
 
 # Перевести сборочные задания в доставку
@@ -20,7 +20,7 @@ content_sha: c07b4394e8af5cbd
 
 Метод переводит [сборочные задания](./orders-dbw#tag/dbwAssemblyOrders/operation/getV3DbwOrders) из [статуса](./orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatus) `confirm` в статус `complete` — в доставке.
 
-Проверяйте ответ метода. Сборочные задания, переведённые в доставку, вернутся с признаком `"isError":false`. Для остальных сборочных заданий смотрите причину ошибки в массиве `errors`
+Проверяйте ответ метода. Сборочные задания, переведённые в доставку, вернутся с признаком "isError":false. Для остальных сборочных заданий смотрите причину ошибки в массиве errors.
 
 Лимит запросов на один профиль продавца для следующих методов DBW:
 
@@ -48,7 +48,7 @@ content_sha: c07b4394e8af5cbd
 
 **200** — Успешно
 
-- `requestId` — string **обязательный**. Уникальный ID запроса, содержащего ошибки.
+- `requestId` — string **обязательный**. Уникальный ID запроса
 - `results` — array[object] **обязательный**
   - `errors` — array[object]. Детали ошибки
     - `code` — integer **обязательный**. Код ошибки: - `404` - `409`
@@ -58,13 +58,14 @@ content_sha: c07b4394e8af5cbd
       - `value` — string. Значение идентификатора маркировки
       - `decision` — string **обязательный**. Статус проверки: - `sgtin` - `sgtinInvalidFormat` — Неверный формат маркировки - `sgtinNotFound` — Маркировка не найдена в [Честном знаке](https://chestnyznak.ru) - `sgtinEmitted` — Маркировка эмитирована - `sgtinApplied` — Не пройдена процедура Ввод в оборот - `sgtinWrittenOff` — Списан - `sgtinRetired` — Выбыл - `sgtinWithdrawn` — Выбыл - `sgtinDisaggregation` — Расформирован - `sgtinDisaggregated` — Расформирован - `sgtinAppliedNotPaid` — Не оплачен - `pending` — Маркировка на проверке
   - `isError` — boolean **обязательный**. Есть ли ошибки
-  - `orderId` — integer **обязательный**. ID сборочного задания с успешно обновлёнными данными
+  - `orderId` — integer **обязательный**. ID сборочного задания
 
 **400** — Неправильный запрос
 
-- `code` — string. Код ошибки
-- `message` — string. Описание ошибки
-- `data` — object. Дополнительные данные ошибки
+- `detail` — string. Детали ошибки
+- `origin` — string. ID внутреннего сервиса WB
+- `requestId` — string. Уникальный ID запроса
+- `title` — string. Заголовок ошибки
 
 **401** — Не авторизован
 
@@ -84,9 +85,10 @@ content_sha: c07b4394e8af5cbd
 
 **403** — Доступ запрещён
 
-- `code` — string. Код ошибки
-- `message` — string. Описание ошибки
-- `data` — object. Дополнительные данные ошибки
+- `detail` — string. Детали ошибки
+- `origin` — string. ID внутреннего сервиса WB
+- `requestId` — string. Уникальный ID запроса
+- `title` — string. Заголовок ошибки
 
 **429** — Слишком много запросов
 
