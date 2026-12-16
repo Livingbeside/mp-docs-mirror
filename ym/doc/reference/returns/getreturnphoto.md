@@ -2,8 +2,8 @@
 title: Получение фотографий товаров в возврате
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/returns/getReturnPhoto.md"
-fetched_at: "2026-12-15T02:54:12Z"
-content_sha: c6c0f3c6746481fd
+fetched_at: "2026-12-16T02:48:00Z"
+content_sha: 24d2091730a1c9a7
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/returns/getReturnPhoto.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22654971
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22669200
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22654971
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22669200
 
 <!-- source: ru/api/returns/getReturnPhoto.md -->
 <div class="openapi">

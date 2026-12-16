@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: e02e936b4c163972
+content_sha: 2f4ebe1039a7c0d3
 ---
 
 # Добавить грузоместа к поставке{{ /api/v3/supplies/{supplyId}/trbx }}
@@ -18,11 +18,11 @@ content_sha: e02e936b4c163972
 
 Описание метода
 
-Метод добавляет требуемое количество [грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx) в [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId).
+Метод добавляет требуемое количество [грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx) в [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId). В одном грузоместе может быть только один заказ.
 
 Грузоместа необходимо добавлять только в поставки, отгружаемые на ПВЗ.
 
-Грузоместа можно добавить только в открытую поставку. В одном грузоместе может быть несколько заказов. Например, если в поставке 10 заказов, распределите их по коробам: система позволит создать не больше 5 грузомест. Для 20 заказов — не больше 10 грузомест, для 100 — не больше 50.
+Грузоместа можно добавить только в открытую поставку.
 
 Лимит запросов на один профиль продавца для методов сборочных заданий, поставок, пропусков и настроек автовозврата FBS:
 

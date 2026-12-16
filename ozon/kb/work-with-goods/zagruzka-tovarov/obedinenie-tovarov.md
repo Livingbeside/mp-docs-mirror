@@ -4,15 +4,17 @@ marketplace: ozon
 kind: section
 path: /work-with-goods/zagruzka-tovarov/obedinenie-tovarov
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/obedinenie-tovarov"
-updated: "2025-11-20 13:53:36"
+updated: "2026-12-15 10:34:58"
 doc_id: 23843
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: bc8c6cf705f2337f
+fetched_at: "2026-12-16T02:44:03Z"
+content_sha: ca76427a0714c873
 ---
 
 # Объединение товаров
 
 _Главная / Работа с товарами / Создание и редактирование товаров_
+
+Как объединять товары в модели и комплекты, связывать похожие товары и отмечать товары на фото
 
 ## Вложенные разделы
 - [Что такое объединение товаров](https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/obedinenie-tovarov/chto-takoe-obedinenie)

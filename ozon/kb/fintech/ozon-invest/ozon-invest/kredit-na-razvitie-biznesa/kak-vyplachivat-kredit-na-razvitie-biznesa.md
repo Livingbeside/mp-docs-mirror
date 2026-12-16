@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fintech/ozon-invest/ozon-invest/kredit-na-razvitie-biznesa/kak-vyplachivat-kredit-na-razvitie-biznesa
 source: "https://seller-edu.ozon.ru/libra/fintech/ozon-invest/ozon-invest/kredit-na-razvitie-biznesa/kak-vyplachivat-kredit-na-razvitie-biznesa"
-updated: "2026-09-16 13:51:38"
+updated: "2026-12-15 10:36:24"
 doc_id: 69598
-fetched_at: "2026-09-17T02:05:04Z"
-content_sha: 916ec84c96d55766
+fetched_at: "2026-12-16T02:44:04Z"
+content_sha: 350684609ad21927
 ---
 
 # Как выплачивать кредит на рост оборотов
@@ -60,11 +60,15 @@ _Главная / Финансовые услуги / Кредиты, займы
 
 Уже списанные средства по всем финансовым продуктам покажем в строке **Займы и факторинг:**
 
+В Балансе
+
 В разделе** ****[Финансы → Баланс](https://seller.ozon.ru/app/finances/balance?tab=incomesexpenses)**** **на вкладке** ****[Доходы и расходы](https://seller.ozon.ru/app/finances/balance?tab=incomesexpenses)****.**
+
+В Экономике магазина
 
 В разделе **[Финансы → Экономика магазина](https://seller.ozon.ru/app/finances/accruals?tab=accruals_details)**** **на вкладке** ****[Детализация начислений](https://seller.ozon.ru/app/finances/accruals?tab=accruals_details)**.
 
-Учитываем все активные займы: кредит на любые цели, «Деньги до продаж», «Деньги на закупки» и Доступный капитал.
+Учитываем все активные займы: кредит на любые цели, «Деньги на закупки» и Доступный капитал.
 
 **Пример**
 

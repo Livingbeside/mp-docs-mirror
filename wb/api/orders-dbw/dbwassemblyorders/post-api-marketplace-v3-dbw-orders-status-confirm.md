@@ -9,7 +9,7 @@ tags:
 spec_version: ordersdbw
 source: "https://dev.wildberries.ru/docs/openapi/orders-dbw"
 deprecated: false
-content_sha: df4cc187b0c1d074
+content_sha: 97c21e6ad32e8c32
 ---
 
 # Перевести сборочные задания на сборку
@@ -73,11 +73,6 @@ content_sha: df4cc187b0c1d074
 - `status` — number. HTTP статус-код
 - `statusText` — string. Расшифровка HTTP статус-кода
 - `timestamp` — string<date-time>. Дата и время запроса
-
-**402** — Требуется платёж
-
-- `title` — string. Заголовок ошибки
-- `detail` — string. Детали ошибки. Ошибка возвращается только сервисам из [Каталога решений для бизнеса](/business-solutions)
 
 **403** — Доступ запрещён
 

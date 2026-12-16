@@ -4,15 +4,17 @@ marketplace: ozon
 kind: section
 path: /work-with-goods/additional-materials
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/additional-materials"
-updated: "2022-10-27 19:42:21.526205"
+updated: "2026-12-15 10:43:57"
 doc_id: 1071
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: 990dd7847ee0349c
+fetched_at: "2026-12-16T02:44:03Z"
+content_sha: ad0fd2ebab4ce470
 ---
 
 # Дополнительные материалы
 
 _Главная / Работа с товарами_
+
+Как продавать товары оптом, по электронным сертификатам СФР и работать с подакцизными товарами
 
 ## Вложенные разделы
 - [Вопросы и ответы о товарах](https://seller-edu.ozon.ru/libra/work-with-goods/additional-materials/vopros-otvet-goods)

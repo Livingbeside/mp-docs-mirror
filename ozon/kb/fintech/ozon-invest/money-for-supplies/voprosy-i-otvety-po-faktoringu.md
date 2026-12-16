@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fintech/ozon-invest/money-for-supplies/voprosy-i-otvety-po-faktoringu
 source: "https://seller-edu.ozon.ru/libra/fintech/ozon-invest/money-for-supplies/voprosy-i-otvety-po-faktoringu"
-updated: "2026-07-09 10:57:16"
+updated: "2026-12-15 10:33:14"
 doc_id: 45826
-fetched_at: "2026-08-28T12:11:15Z"
-content_sha: a26b13acd0d89ea8
+fetched_at: "2026-12-16T02:44:04Z"
+content_sha: cb9f031451462280
 ---
 
 # Вопросы и ответы по факторингу
@@ -43,8 +43,6 @@ _Главная / Финансовые услуги / Кредиты, займы
 # Что ещё полезно знать о финансовых услугах Ozon?
 
 [Кредит для бизнеса](/fintech/ozon-invest/ozon-invest/kredit-na-lubye-celi/kredit)
-
-[Выплата «Деньги до продаж»](/fintech/ozon-invest/dengi-do-prodaj/chto-takoe-dengi-do-prodaj)
 
 [Деньги на закупки](/fintech/ozon-invest/money-for-purchase/chto-takoe-dengi-na-zakupki)
 

@@ -8,21 +8,19 @@ tags:
   - statistics
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
-deprecated: false
-content_sha: 3d5294e580500ece
+deprecated: true
+content_sha: eaba4ee601ee2ed6
 ---
 
 # Статистика кампаний
 
 `GET /adv/v3/fullstats`
 
+> ⚠️ Метод помечен как **deprecated**.
+
 Описание метода
 
-Метод формирует статистику для кампаний независимо от типа.
-
-Максимальный период в запросе — 31 день.
-
-Для кампаний в статусах `7`, `9` и `11`.
+Метод будет отключен [8 февраля](https://dev.wildberries.ru/release-notes?id=624).
 
 Лимит запросов на один профиль продавца:
 

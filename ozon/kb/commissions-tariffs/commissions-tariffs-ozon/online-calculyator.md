@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/commissions-tariffs-ozon/online-calculyator
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/online-calculyator"
-updated: "2026-08-12 07:42:33"
+updated: "2026-12-15 15:22:45"
 doc_id: 693
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: ce19228cfa841c50
+fetched_at: "2026-12-16T02:44:03Z"
+content_sha: d11f3276dc7a7348
 ---
 
 # Калькуляторы подсчёта прибыли и затрат
@@ -17,6 +17,8 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 Как посчитать затраты на доставку и определить прибыль с продажи за штуку товара
 
 Чтобы вы могли рассчитать затраты и прибыль с продажи товаров на Ozon, подготовили для вас калькуляторы:
+
+Онлайн-калькулятор
 
 **Если товар уже есть на площадке:**
 
@@ -36,6 +38,8 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 3. Справа покажем расчёты по вашим данным. Вы можете скачать их в формате Excel — для этого нажмите** Скачать в XLSX**.
 4. Чтобы посчитать прибыль у другого товара, нажмите **Сбросить настройки** и начните вводить новые данные.
 
+Калькулятор в формате Excel
+
 Чтобы правильно рассчитать стоимость доставки, используйте разные листы калькулятора:
 
 для обычных товаров;
@@ -44,25 +48,25 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 [Подробнее о том, как пользоваться калькулятором](https://seller.ozon.ru/media/beginners/s-chem-pomozhet-kalkulyator-komissij-ozon-i-kak-im-polzovatsya/)
 
-**С 28 июля 2026 г.**
+С 1 декабря 2026 года
 
-**С 1 июля по 27 июля 2026 г.**
-
-**С 1 мая по 30 июня 2026 г.**
-
-**До 30 апреля 2026 г.**
+До 30 ноября 2026 года
 
 Узнать о наиболее точных и актуальных данных о расходах продавцов можно в статьях:
 
-[Вознаграждение за продажу товаров и услуг](/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)
+[Продажа товаров](/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi)
 
 [Расходы на доставку до покупателя](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku)
 
 [Расходы при возвратах, невыкупах, отменах](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-otmenu-vozvraty)
 
-[Расходы на другие услуги](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)
+[Расходы на другие услуги и штрафы](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi)
 
 # Видео про юнит-экономику и онлайн-калькулятор
+
+Юнит-экономика продавца
+
+Онлайн-калькулятор
 
 # Полезные курсы и вебинары
 

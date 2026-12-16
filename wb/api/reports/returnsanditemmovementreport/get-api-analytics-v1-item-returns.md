@@ -9,7 +9,7 @@ tags:
 spec_version: reports
 source: "https://dev.wildberries.ru/docs/openapi/reports"
 deprecated: false
-content_sha: f33164791798cb35
+content_sha: c380d022432c0cbb
 ---
 
 # Получить отчёт
@@ -38,6 +38,7 @@ content_sha: f33164791798cb35
 | `status` | query | string (active, archive) | нет | Статус возврата: - `archive` — архивный - `active` — активный |
 | `limit` | query | integer<date> | нет | Количество возвратов в ответе |
 | `offset` | query | integer<date> | нет | Сколько элементов пропустить. Например, для значения 10 ответ начнется с 11 элемента |
+| `locale` | query | string | нет | Язык полей ответа `returnType`, `returnStatus`, `subjectName` и `repaymentMethod`: - `ru` — русский - `en` — английский - `zh` — китайский - `hy` — армянский - `ka` — грузинский - `kk` — казахский - `tg` — таджикский - `tr` — турецкий - `uz` — узбекский При этом в поле `dstOfficeAddress`: - адреса за пределами РФ возвращаются на английском языке при любом `locale`, кроме `ru` - адреса в РФ всегда возвращаются на русском языке |
 
 ## Ответы
 
@@ -49,9 +50,9 @@ content_sha: f33164791798cb35
   - `brand` — string **обязательный**. Бренд
   - `completedDt` — string **обязательный**. Дата и время выдачи возврата продавцу
   - `dstOfficeAddress` — string **обязательный**. Адрес ПВЗ для выдачи возврата продавцу
-  - `kiz` — string **обязательный**. Код маркировки [Честного знака](https://честныйзнак.рф/)
   - `dstOfficeId` — integer **обязательный**. ID ПВЗ для выдачи возврата продавцу
   - `expiredDt` — string **обязательный**. Дата и время истечения срока хранения возврата
+  - `kiz` — string **обязательный**. Код маркировки [Честного знака](https://честныйзнак.рф/)
   - `nmId` — integer **обязательный**. Артикул WB
   - `orderDt` — string<date> **обязательный**. Дата заказа на возврат
   - `orderId` — integer **обязательный**. ID сборочного задания
@@ -64,6 +65,8 @@ content_sha: f33164791798cb35
   - `stickerId` — string **обязательный**. Стикер заказа на возврат
   - `subjectName` — string **обязательный**. Предмет
   - `techSize` — string **обязательный**. Размер
+  - `repaymentMethod` — string. Способ возврата. Только для трансграничных возвратов
+  - `trackingNumber` — string. Трек-номер. Только для трансграничных возвратов
 
 **204** — Нет данных
 

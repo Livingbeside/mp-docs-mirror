@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: cf9b934e005e3b09
+content_sha: dec28d27203ed7da
 ---
 
 # Информация о кампаниях
@@ -69,7 +69,7 @@ content_sha: cf9b934e005e3b09
       - `name` — string **обязательный**. Название предмета
     - `bids` — array[object] **обязательный**. Ставки
       - `type` — string (search, recommendations, combined) **обязательный**. Место размещения кампании: - `search` — поиск - `recommendations` — рекомендации - `combined` — поиск и рекомендации с единой ставкой
-      - `value` — integer<int64> **обязательный**. Ставка
+      - `value` — integer<int64> **обязательный**. Ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)
   - `currency` — string<ISO 4217> **обязательный**. Код валюты
   - `restrictions` — object **обязательный**. Ограничения кампании
     - `canChangeNms` — boolean. Можно ли изменять список товаров кампании: - `true` — да - `false` — нет
@@ -89,6 +89,17 @@ content_sha: cf9b934e005e3b09
 - `detail` — string. Детали ошибки
 - `code` — string. Внутренний код ошибки
 - `requestId` — string. Уникальный ID запроса
+- `origin` — string. ID внутреннего сервиса WB
+- `status` — number. HTTP статус-код
+- `statusText` — string. Расшифровка HTTP статус-кода
+- `timestamp` — string<date-time>. Дата и время запроса
+
+**403** — Доступ запрещён
+
+- `title` — string. Заголовок ошибки
+- `detail` — string. Детали ошибки
+- `code` — string. Внутренний код ошибки
+- `requestId` — string. ID запроса
 - `origin` — string. ID внутреннего сервиса WB
 - `status` — number. HTTP статус-код
 - `statusText` — string. Расшифровка HTTP статус-кода

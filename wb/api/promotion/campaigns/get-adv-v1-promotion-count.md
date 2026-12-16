@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: ccc3485d1da929ff
+content_sha: ac8140a0b9a9512b
 ---
 
 # Списки кампаний
@@ -34,7 +34,7 @@ content_sha: ccc3485d1da929ff
 **200** — Успешно
 
 - `adverts` — array[object]. Данные по кампаниям
-  - `type` — integer. Тип кампании: - `8` — кампания с единой ставкой (**устаревший тип**) - `9` — кампания с единой или ручной ставкой. Тип ставки вы можете получить с помощью метода [Информация о кампаниях](./promotion#tag/campaigns/operation/getV3Adverts), поле `bid_type`
+  - `type` — integer. Тип кампании: - `8` — кампания с единой ставкой (**устаревший тип**) - `9` — кампания с единой или ручной ставкой
   - `status` — integer. Статус кампании
   - `count` — integer. Количество кампаний
   - `advert_list` — array[object]. Список кампаний

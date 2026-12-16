@@ -9,7 +9,7 @@ tags:
 spec_version: promotion
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
 deprecated: false
-content_sha: 5b21dee44edb988a
+content_sha: ca085fe5af813b65
 ---
 
 # Плоская статистика кампаний
@@ -37,7 +37,7 @@ content_sha: 5b21dee44edb988a
 
 | Имя | Где | Тип | Обяз. | Описание |
 |---|---|---|---|---|
-| `advertIds` | query | array[integer<int64>] | да | Список ID рекламных кампаний |
+| `advertIds` | query | array[integer<int64>] | да | Список ID кампаний |
 | `beginDate` | query | string<date> | да | Дата начала интервала |
 | `endDate` | query | string<date> | да | Дата окончания интервала |
 

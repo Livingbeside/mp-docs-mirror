@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fintech/ozon-invest/ozon-invest/voprosy-i-otvety-o-kredite
 source: "https://seller-edu.ozon.ru/libra/fintech/ozon-invest/ozon-invest/voprosy-i-otvety-o-kredite"
-updated: "2026-10-06 09:47:30"
+updated: "2026-12-15 10:37:49"
 doc_id: 45796
-fetched_at: "2026-10-07T02:15:44Z"
-content_sha: 31f7babdb998cb14
+fetched_at: "2026-12-16T02:44:04Z"
+content_sha: 36083baace1974b0
 ---
 
 # Вопросы и ответы о кредитах
@@ -48,7 +48,7 @@ _Главная / Финансовые услуги / Кредиты, займы
 
 получать [ежедневные](https://seller-edu.ozon.ru/fintech/payments/gibkij-grafik) и [досрочные выплаты](https://seller-edu.ozon.ru/fintech/payments/dosrochnye-vyplaty);
 
-подать заявку на [«Деньги до продаж»](/fintech/ozon-invest/dengi-do-prodaj/chto-takoe-dengi-do-prodaj), «Деньги владельцам ПВЗ» и [«Бизнес-ипотеку»](/fintech/ozon-invest/biznes-ipoteka) — в рамках одного лимита;
+подать заявку на «Деньги владельцам ПВЗ» и [«Бизнес-ипотеку»](/fintech/ozon-invest/biznes-ipoteka) — в рамках одного лимита;
 
 включить [отсрочку выплат](https://seller-edu.ozon.ru/finances-documents/calculations-documents/otsrochka-platezha).
 
@@ -61,8 +61,6 @@ _Главная / Финансовые услуги / Кредиты, займы
 Приложить к анкете свежую выписку из банка. Гарантируем безопасность ваших данных.
 
 Увеличить продажи на Ozon. [Рекомендации по продвижению](https://seller-edu.ozon.ru/how-to-sell-effectively)
-
-Подать заявку на [«Деньги до продаж»](/fintech/ozon-invest/dengi-do-prodaj/chto-takoe-dengi-do-prodaj), если продаёте на Ozon по схеме FBO.
 
 # Где задать вопросы о кредитовании?
 
@@ -83,8 +81,6 @@ _Главная / Финансовые услуги / Кредиты, займы
 [Гибкий график выплат](https://seller-edu.ozon.ru/fintech/payments/gibkij-grafik)
 
 [Досрочные выплаты](/fintech/payments/dosrochnye-vyplaty)
-
-[Выплата «Деньги до продаж»](/fintech/ozon-invest/dengi-do-prodaj/chto-takoe-dengi-do-prodaj)
 
 [Факторинг](/fintech/ozon-invest/money-for-supplies/chto-takoe-faktoring)
 

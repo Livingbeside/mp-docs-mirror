@@ -9,7 +9,7 @@ tags:
 spec_version: analytics
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
 deprecated: false
-content_sha: c98dcfdd9c763c40
+content_sha: f20e2ee8873614ad
 ---
 
 # Данные по товарам
@@ -47,7 +47,7 @@ content_sha: c98dcfdd9c763c40
 - `stockType` — string (, wb, mp) **обязательный**. Тип складов хранения товаров: - `""` — все - `wb` — склады WB - `mp` — склады продавца
 - `skipDeletedNm` — boolean **обязательный**. Скрыть удалённые товары
 - `orderBy` — object **обязательный**. Вид сортировки данных
-  - `field` — string (ordersCount, ordersSum, avgOrders, buyoutCount, buyoutSum, buyoutPercent, stockCount, stockSum, saleRate, avgStockTurnover, toClientCount, fromClientCount…) **обязательный**. Сортировка по полю: - `ordersCount` — Заказы, шт. - `ordersSum` — Заказы, сумма - `avgOrders` — Среднее количество заказов в день - `buyoutCount` — Выкупы, шт. - `buyoutSum` — Выкупы, сумма - `buyoutPercent` — Процент выкупа - `stockCount` — Остатки на текущий день, шт. - `stockSum` — Стоимость остатков на текущий день - `saleRate` — Оборачиваемость текущих остатков - `avgStockTurnover` — Оборачиваемость средних остатков - `toClientCount` — В пути к клиенту, шт. - `fromClientCount` — В пути от клиента, шт. - `minPrice` — Минимальная цена продавца со скидкой продавца (без учёта скидки WB Клуба) - `maxPrice` — Максимальная цена продавца со скидкой продавца (без учёта скидки WB Клуба) - `officeMissingTime` — Время отсутствия товара на складе - `lostOrdersCount` — Упущенные заказы, шт. - `lostOrdersSum` — Упущенные заказы, сумма - `lostBuyoutsCount` — Упущенные выкупы, шт. - `lostBuyoutsSum` — Упущенные выкупы, сумма
+  - `field` — string (ordersCount, ordersSum, avgOrders, buyoutCount, buyoutSum, buyoutPercent, stockCount, stockSum, saleRate, avgStockTurnover, toClientCount, fromClientCount…) **обязательный**. Сортировка по полю: - `ordersCount` — Заказы, шт. - `ordersSum` — Заказы, сумма - `avgOrders` — Среднее количество заказов в день - `buyoutCount` — Выкупы, шт. - `buyoutSum` — Выкупы, сумма - `buyoutPercent` — Процент выкупа - `stockCount` — Остатки на текущий день, шт. - `stockSum` — Стоимость остатков на текущий день - `saleRate` — Оборачиваемость текущих остатков - `avgStockTurnover` — Оборачиваемость средних остатков - `toClientCount` — В пути к покупателю, шт. - `fromClientCount` — В пути от покупателя, шт. - `minPrice` — Минимальная цена продавца со скидкой продавца (без учёта скидки WB Клуба) - `maxPrice` — Максимальная цена продавца со скидкой продавца (без учёта скидки WB Клуба) - `officeMissingTime` — Время отсутствия товара на складе - `lostOrdersCount` — Упущенные заказы, шт. - `lostOrdersSum` — Упущенные заказы, сумма - `lostBuyoutsCount` — Упущенные выкупы, шт. - `lostBuyoutsSum` — Упущенные выкупы, сумма
   - `mode` — string (asc, desc) **обязательный**. Порядок сортировки: - asc — по возрастанию - desc — по убыванию
 - `availabilityFilters` — array[string (deficient, actual, balanced, nonActual, nonLiquid, invalidData)] **обязательный**. Доступность товара: - `deficient` — Дефицит - `actual` — Актуальный - `balanced` — Баланс - `nonActual` — Неактуальный - `nonLiquid` — Неликвид - `invalidData` — Не рассчитано
 - `limit` — integer<uint32>. Количество товаров в ответе По умолчанию: `100`.
@@ -86,8 +86,8 @@ content_sha: c98dcfdd9c763c40
       - `avgStockTurnover` — object **обязательный**. Оборачиваемость средних остатков. Особые случаи: 1. `"hours":-1` — бесконечная длительность 2. `"hours":-2` — нулевая длительность 3. `"hours":-3` — нерассчитанная длительность
         - `days` — integer<int32> **обязательный**. Количество дней
         - `hours` — integer<int32> **обязательный**. Количество часов
-      - `toClientCount` — integer<uint64> **обязательный**. В пути к клиенту, шт.
-      - `fromClientCount` — integer<uint64> **обязательный**. В пути от клиента, шт.
+      - `toClientCount` — integer<uint64> **обязательный**. В пути к покупателю, шт.
+      - `fromClientCount` — integer<uint64> **обязательный**. В пути от покупателя, шт.
       - `officeMissingTime` — object **обязательный**. Время отсутствия товара на складе. Особые случаи: 1. `"hours":-1` — бесконечная длительность 2. `"hours":-2` — нулевая длительность 3. `"hours":-3` — нерассчитанная длительность 4. `"hours":-4` — отсутствие в течение всего периода
         - `days` — integer<int32> **обязательный**. Количество дней
         - `hours` — integer<int32> **обязательный**. Количество часов

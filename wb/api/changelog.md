@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-15T03:12:48Z"
-content_sha: 3667cbbc232be071
+fetched_at: "2026-12-16T02:46:39Z"
+content_sha: e3f0154329591f31
 ---
 
 # Журнал изменений WB API
@@ -66,6 +66,92 @@ content_sha: 3667cbbc232be071
 
 Декабрь
 2026
+
+Новое
+
+## 15.12.2026
+
+Маркетинг и продвижение
+
+Управление кампаниями
+
+Автобиддер в API Продвижения
+
+Добавили методы работы с автобиддером для кампаний CPC:
+
+- Получить настройки автобиддера — [GET /api/advert/v0/autobid](https://dev.wildberries.ru/docs/openapi/promotion#tag/campaignManagement/operation/getV0Autobid)
+- Управление автобиддером — [PUT /api/advert/v0/autobid](/docs/openapi/promotion#tag/campaignManagement/operation/putV0Autobid)
+
+Методы доступны по **Персональному**, **Сервисному** и **Базовому** с секретом токену категории **Продвижение** продавцам, для которых автобиддер уже подключили на [портале продавцов](https://cmp.wildberries.ru/campaigns/list).
+
+За сообщениями о подключении автобиддера следите в [новостях](https://seller.wildberries.ru/news-v2/news-list?types=4).
+
+Добавили поля в ответ метода [GET /api/advert/v1/config](https://dev.wildberries.ru/docs/openapi/promotion/#tag/campaignManagement/operation/getV1Config):
+
+- `cpcMaxBid` — максимальная ставка для кампаний CPC
+- `cpmMaxBid` — максимальная ставка для кампаний CPM
+
+Изменения
+
+## 15.12.2026
+
+Заказы FBS
+
+Поставки FBS
+
+Изменения в Поставках FBS
+
+С **15 декабря** поставки FBS нельзя перевести в доставку с помощью метода [PATCH /api/v3/supplies/{supplyId}/deliver](https://dev.wildberries.ru/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver), если:
+
+- поставка отгружается на ПВЗ и в ней нет ни одного грузоместа — в ответе метода вы получите ошибку `409` `SupplyNeedBoxes`
+- поставка доставляется транспортной компанией, обязательный ID ЭТрН не добавлен или не прошёл проверку — в ответе метода вы получите ошибку `409` `WaybillRequired`
+
+С помощью метода [POST /api/v3/supplies/{supplyId}/trbx](https://dev.wildberries.ru/docs/openapi/orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbx) теперь можно добавить в поставку только равное количество грузомест и заказов. Например, 10 грузомест для 10 заказов.
+
+Установить параметры отгрузки поставок с помощью метода [PATCH /api/marketplace/v3/fbs/supplies/shipping-method](https://dev.wildberries.ru/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod) теперь можно только для поставок, в которых есть хотя бы один заказ. Если к поставке не добавлен ни один заказ, для этой поставки вы получите код `409` в объекте `error` массива `results` в ответе `200`.
+
+Планируемую дату отгрузки в запросе метода [PATCH /api/marketplace/v3/fbs/supplies/shipping-method](https://dev.wildberries.ru/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod) теперь обязательно передавать только для для заказов МГТ (`"cargoType":1`) и КГТ+ (`"cargoType":3`).
+
+Новое
+
+## 15.12.2026
+
+Отчёты
+
+Отчёт о возвратах и перемещении товаров
+
+Локализация и трансграничные возвраты в Отчёте о возвратах и перемещении товаров
+
+В ответ метода [GET /api/analytics/v1/item-returns](/docs/openapi/reports#tag/returnsAndItemMovementReport) добавили поля с информацией о трансграничных возвратах для продавцов из Китая, Турции и ОАЭ:
+
+- `repaymentMethod` — способ возврата
+- `trackingNumber` — трек-номер
+
+Также в запрос метода добавили параметр `locale`. Используйте его, чтобы указать язык ответа для полей:
+
+- `returnType` — тип возврата
+- `returnStatus` — статус возврата
+- `subjectName` — предмет
+- `repaymentMethod` — способ возврата
+
+При этом адреса ПВЗ для выдачи возврата продавцу в поле `dstOfficeAddress` возвращаются:
+
+- на английском языке для всех `locale`, кроме `ru`, для ПВЗ за пределами РФ
+- всегда на русском языке для ПВЗ в РФ
+
+Устарело
+
+## 15.12.2026
+
+Критичное изменение
+
+Маркетинг и продвижение
+
+Статистика
+
+Отключение метода Статистика кампаний
+
+С **8 февраля** отключим метод получения статистики кампаний — [GET /adv/v3/fullstats](/docs/openapi/promotion#tag/statistics/operation/getV3Fullstats). Вместо него используйте актуальную версию метода — [GET /api/advert/v4/fullstats](/docs/openapi/promotion#tag/statistics/operation/getV4Fullstats).
 
 Новое
 
@@ -205,6 +291,20 @@ C **24 ноября** по-новому отображаем склады WB в 
 
 Об отключении текущего метода [GET /adv/v3/fullstats](/en/docs/openapi/promotion#tag/statistics/operation/getV3Fullstats) сообщим дополнительно.
 
+Устарело
+
+## 16.11.2026
+
+Критичное изменение
+
+Маркетинг и продвижение
+
+Финансы
+
+Изменения в API Продвижения
+
+Напоминаем, что сегодня мы начинаем [отключать](https://dev.wildberries.ru/release-notes?id=582) устаревший метод получения бюджета кампаний [GET /adv/v1/budget](/docs/openapi/promotion/#tag/finances/operation/getV1Budget).
+
 Изменения
 
 ## 16.11.2026
@@ -221,20 +321,6 @@ C **24 ноября** по-новому отображаем склады WB в 
 
 - [POST /api/v1/invite](/docs/openapi/api-information#tag/sellerUserManagement/operation/postV1Invite)
 - [PUT /api/v1/users/access](/docs/openapi/api-information#tag/sellerUserManagement/operation/putV1UsersAccess)
-
-Устарело
-
-## 16.11.2026
-
-Критичное изменение
-
-Маркетинг и продвижение
-
-Финансы
-
-Изменения в API Продвижения
-
-Напоминаем, что сегодня мы начинаем [отключать](https://dev.wildberries.ru/release-notes?id=582) устаревший метод получения бюджета кампаний [GET /adv/v1/budget](/docs/openapi/promotion/#tag/finances/operation/getV1Budget).
 
 Новое
 
@@ -352,63 +438,5 @@ C **5 ноября** отключим [песочницы](https://dev.wildberri
 Добавили новую версию метода получения списка пунктов отгрузки — [GET /api/marketplace/v3/fbs/supplies/{supplyId}/shipping-points](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/getV3FbsSuppliesSupplyIdShippingPoints). Теперь с помощью WB API вы можете получить список пунктов, доступных для отгрузки указанной в запросе поставки. Используйте эту информацию, чтобы устанавливать параметры отгрузки поставок методом [PATCH /api/marketplace/v3/fbs/supplies/shipping-method](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod).
 
 Текущую версию метода — [GET /api/marketplace/v3/fbs/shipping-points](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/getV3FbsShippingPoints) — отключим **20** **ноября**.
-
-Новое
-
-## 15.10.2026
-
-Заказы FBS
-
-Поставки FBS
-
-Трек-номер для трансграничных поставок
-
-В ответ метода [GET /api/v3/orders](/docs/openapi/orders-fbs#tag/fbsAssemblyOrders/operation/getV3Orders) добавили поле `trackNumber` с информацией о трек-номере для трансграничных поставок.
-
-Новое
-
-## 14.10.2026
-
-Заказы FBS
-
-Поставки FBS
-
-Перевод сборочных заданий с доставки на сборку
-
-Добавили метод перевода сборочного задания с доставки на сборку — [PATCH /api/marketplace/v3/fbs/supplies/{supplyId}/orders/transfer](https://dev.wildberries.ru/docs/openapi/orders-fbs/#tag/fbsSupplies/operation/patchV3FbsSuppliesSupplyIdOrdersTransfer). Используйте метод, чтобы переместить сборочное задание из закрытой поставки в открытую.
-
-Сборочное задание можно перевести из доставки на сборку, если выполняются все условия:
-
-- сборочное задание находится в статусе `complete` — в доставке
-- поставка, в которую нужно перенести сборочное задание, [не передана в доставку](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver)
-- сборочное задание ранее не переносили из закрытой поставки в открытую
-
-Чтобы проверить, можно ли перевести сборочное задание из доставки на сборку, используйте метод [получения статусов сборочных заданий](/docs/openapi/orders-fbs#tag/fbsAssemblyOrders/operation/postV3OrdersStatus), поле `isTransferable`.
-
-Изменения
-
-## 14.10.2026
-
-Общее
-
-Информация о продавце
-
-Изменения в методе Получить информацию о продавце
-
-В метод [GET /api/v1/seller-info](/docs/openapi/api-information#tag/sellerInformation/operation/getV1SellerInfo) добавили поле `country` — информацию о стране регистрации профиля продавца.
-
-Новое
-
-## 08.10.2026
-
-DBS
-
-Сборочные задания DBS
-
-Изменения в песочнице Маркетплейс
-
-Добавили параметр `deliveryType` — тип доставки — в запрос метода [POST /api/v3/test/dbs/orders/make](/docs/openapi-other/sandbox-environment#tag/marketplaceDbs/operation/postV3TestDbsOrdersMake).
-
-Теперь вы можете создавать тестовые сборочные задания моделей DBS в ПВЗ и EDBS.
 
 Мы используем [cookies](https://legal.wildberries.ru/global-confidentiality-policy/country/ru/lang/ru/#anchor-4.4), чтобы анализировать, как вы пользуетесь сайтом, и улучшать его

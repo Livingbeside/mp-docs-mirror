@@ -9,7 +9,7 @@ tags:
 spec_version: analytics
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
 deprecated: false
-content_sha: e8a48ddb986c5bb0
+content_sha: 0a89c5b236154ab3
 ---
 
 # Остатки на складах продавца
@@ -54,7 +54,7 @@ content_sha: e8a48ddb986c5bb0
     - `warehouseId` — integer<int64> **обязательный**. ID склада
     - `warehouseName` — string **обязательный**. Название склада
     - `regionName` — string **обязательный**. Регион отгрузки
-    - `quantity` — integer<uint64> **обязательный**. Количество товара на складе, доступное клиентам для добавления в корзину
+    - `quantity` — integer<uint64> **обязательный**. Количество товара на складе, доступное покупателям для добавления в корзину
 
 **204** — Нет данных
 

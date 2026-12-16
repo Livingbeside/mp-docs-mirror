@@ -9,7 +9,7 @@ tags:
 spec_version: analytics
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
 deprecated: false
-content_sha: 4d7508d0f800b840
+content_sha: e45eab02b12ce7b6
 ---
 
 # Данные по складам
@@ -60,8 +60,8 @@ content_sha: 4d7508d0f800b840
       - `saleRate` — object **обязательный**. Оборачиваемость текущих остатков. Особые случаи: 1. `"hours":-1` — бесконечная длительность 2. `"hours":-2` — нулевая длительность 3. `"hours":-3` — нерассчитанная длительность
         - `days` — integer<int32> **обязательный**. Количество дней
         - `hours` — integer<int32> **обязательный**. Количество часов
-      - `toClientCount` — integer<uint64> **обязательный**. В пути к клиенту, шт.
-      - `fromClientCount` — integer<uint64> **обязательный**. В пути от клиента, шт.
+      - `toClientCount` — integer<uint64> **обязательный**. В пути к покупателю, шт.
+      - `fromClientCount` — integer<uint64> **обязательный**. В пути от покупателя, шт.
     - `offices` — array[object] **обязательный**. [Данные по складам](/release-notes?id=605)
       - `officeID` — integer<int64> **обязательный**. [ID склада](/release-notes?id=605)
       - `officeName` — string **обязательный**. [Название склада](/release-notes?id=605)
@@ -71,8 +71,8 @@ content_sha: 4d7508d0f800b840
         - `saleRate` — object **обязательный**. Оборачиваемость текущих остатков. Особые случаи: 1. `"hours":-1` — бесконечная длительность 2. `"hours":-2` — нулевая длительность 3. `"hours":-3` — нерассчитанная длительность
           - `days` — integer<int32> **обязательный**. Количество дней
           - `hours` — integer<int32> **обязательный**. Количество часов
-        - `toClientCount` — integer<uint64> **обязательный**. В пути к клиенту, шт.
-        - `fromClientCount` — integer<uint64> **обязательный**. В пути от клиента, шт.
+        - `toClientCount` — integer<uint64> **обязательный**. В пути к покупателю, шт.
+        - `fromClientCount` — integer<uint64> **обязательный**. В пути от покупателя, шт.
   - `currency` — string **обязательный**. Валюта отчёта
 
 **400** — Неправильный запрос

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fintech/ozon-invest/ozon-invest/kreditnye-kanikuly
 source: "https://seller-edu.ozon.ru/libra/fintech/ozon-invest/ozon-invest/kreditnye-kanikuly"
-updated: "2026-10-15 13:23:52"
+updated: "2026-12-15 10:38:29"
 doc_id: 45328
-fetched_at: "2026-10-16T01:58:55Z"
-content_sha: f43d9b6c4724ba74
+fetched_at: "2026-12-16T02:44:04Z"
+content_sha: 10596538d8deab2a
 ---
 
 # Кредитные каникулы
@@ -49,7 +49,5 @@ _Главная / Финансовые услуги / Кредиты, займы
 # Больше о финансовых услугах Ozon
 
 [Кредит на любые цели](/fintech/ozon-invest/ozon-invest)
-
-[Выплата «Деньги до продаж»](/fintech/ozon-invest/dengi-do-prodaj)
 
 [Бизнес-ипотека](/fintech/ozon-invest/biznes-ipoteka)

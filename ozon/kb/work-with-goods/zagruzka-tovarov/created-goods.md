@@ -4,15 +4,17 @@ marketplace: ozon
 kind: section
 path: /work-with-goods/zagruzka-tovarov/created-goods
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/created-goods"
-updated: "2024-08-13 07:28:48.049996"
+updated: "2026-12-15 10:32:38"
 doc_id: 1069
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: ecc94589a4cb6cac
+fetched_at: "2026-12-16T02:44:03Z"
+content_sha: 22db37a1cf06ea72
 ---
 
 # Работа с созданными товарами
 
 _Главная / Работа с товарами / Создание и редактирование товаров_
+
+Как управлять списком товаров, переносить их в архив, восстанавливать и настраивать автоматическое архивирование
 
 ## Вложенные разделы
 - [Обновить данные о товаре через фид](https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/created-goods/fidi)

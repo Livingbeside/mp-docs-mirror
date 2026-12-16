@@ -4,15 +4,17 @@ marketplace: ozon
 kind: section
 path: /work-with-goods/zagruzka-tovarov/creating-goods
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/creating-goods"
-updated: "2025-11-20 13:53:51"
+updated: "2026-12-15 10:30:53"
 doc_id: 1068
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: fa2d86efee344927
+fetched_at: "2026-12-16T02:44:03Z"
+content_sha: 38961c3ee4057b8e
 ---
 
 # Создание и редактирование товаров
 
 _Главная / Работа с товарами / Создание и редактирование товаров_
+
+Как создавать, загружать и редактировать карточки товаров, какие действуют лимиты и как исправлять распространённые ошибки
 
 ## Вложенные разделы
 - [Способы загрузки и редактирования товаров](https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/creating-goods/zagruzka-tovarov)

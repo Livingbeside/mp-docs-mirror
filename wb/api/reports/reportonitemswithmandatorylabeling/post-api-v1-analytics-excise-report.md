@@ -9,7 +9,7 @@ tags:
 spec_version: reports
 source: "https://dev.wildberries.ru/docs/openapi/reports"
 deprecated: false
-content_sha: 554c621bb4594adb
+content_sha: 4c0be66704986bea
 ---
 
 # Получить отчёт
@@ -51,17 +51,17 @@ content_sha: 554c621bb4594adb
 - `response` — object **обязательный**
   - `data` — array[object] **обязательный**
     - `barcode` — string. Баркод
-    - `currency_name_short` — string. Валюта
-    - `excise_short` — string. Код маркировки
+    - `currency_name_short` — string **обязательный**. Валюта
+    - `excise_short` — string **обязательный**. Код маркировки
     - `fiscal_doc_number` — integer. Номер фискального документа (чека полного расчёта), если есть
     - `fiscal_drive_number` — string. Номер фискального накопителя, если есть
-    - `fiscal_dt` — string. Дата фискализации (дата в чеке), если есть, `ГГГГ-ММ-ДД`
-    - `name` — string. Страна покупателя
+    - `fiscal_dt` — string **обязательный**. Дата фискализации (дата в чеке), если есть, `ГГГГ-ММ-ДД`
+    - `name` — string **обязательный**. Страна покупателя
     - `nm_id` — integer. Артикул WB
     - `operation_type_id` — integer. Тип операции, если есть: * `1` — вывод из оборота * `2` — возврат в оборот
-    - `price` — number. Цена товара, с НДС
+    - `price` — number **обязательный**. Цена товара, с НДС
     - `rid` — integer. `Rid`
-    - `srid` — string. `Srid`
+    - `srid` — string **обязательный**. `Srid`
 
 **400** — Неправильный запрос
 

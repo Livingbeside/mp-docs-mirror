@@ -177,6 +177,13 @@
           "message": "Fix them to dispatch items"
         }
       },
+      "NoOrders": {
+        "description": "Добавьте заказы в поставку",
+        "value": {
+          "code": "409",
+          "message": "There are no orders in the supply"
+        }
+      },
       "NotAcceptable": {
         "description": "Неприменимо для данного профиля — отсутствуют [склады FBS](./item-management#tag/sellerWarehouses)",
         "value": {
@@ -250,6 +257,13 @@
         "value": {
           "code": "SupplyIsProcessing",
           "message": "The supply is currently being processed. Please try again later"
+        }
+      },
+      "SupplyNeedBoxes": {
+        "description": "Добавьте грузоместа в поставку на ПВЗ",
+        "value": {
+          "code": "SupplyNeedBoxes",
+          "message": "The pickup point won't accept the delivery without the cargo"
         }
       },
       "SupplyNotClosed": {
@@ -359,6 +373,13 @@
         "value": {
           "code": "WarehouseNameInvalid",
           "message": "Некорректное имя склада"
+        }
+      },
+      "WaybillRequired": {
+        "description": "Поставка доставляется транспортной компанией, обязательный ID ЭТрН не добавлен или не прошёл проверку",
+        "value": {
+          "code": "WaybillRequired",
+          "message": "Specify the waybill"
         }
       },
       "WaybillUUIDConflict": {
@@ -2125,7 +2146,7 @@
       "UpdateSupplyShippingMethod": {
         "properties": {
           "shippingDt": {
-            "description": "Планируемая дата отгрузки поставки, формат `YYYY-MM-DD`",
+            "description": "Планируемая дата отгрузки поставки, формат `YYYY-MM-DD`. Обязательно для заказов МГТ (\"cargoType\":1) и КГТ+ (\"cargoType\":3)",
             "example": "2026-08-31",
             "type": "string"
           },
@@ -2150,7 +2171,6 @@
           }
         },
         "required": [
-          "shippingDt",
           "shippingPointId",
           "shippingType",
           "supplyId"
@@ -3587,6 +3607,9 @@
             "content": {
               "application/json": {
                 "examples": {
+                  "NoOrders": {
+                    "$ref": "#/components/examples/NoOrders"
+                  },
                   "WaybillUUIDConflict": {
                     "$ref": "#/components/examples/WaybillUUIDConflict"
                   }
@@ -7849,6 +7872,12 @@
                   },
                   "SupplyHasZeroOrders": {
                     "$ref": "#/components/examples/SupplyHasZeroOrders"
+                  },
+                  "SupplyNeedBoxes": {
+                    "$ref": "#/components/examples/SupplyNeedBoxes"
+                  },
+                  "WaybillRequired": {
+                    "$ref": "#/components/examples/WaybillRequired"
                   }
                 },
                 "schema": {
@@ -8081,7 +8110,7 @@
         "x-readonly-method": true
       },
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод добавляет требуемое количество [грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx) в [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId).\n<br>\n<br>\nГрузоместа необходимо добавлять только в поставки, отгружаемые на ПВЗ.\n<br>\nГрузоместа можно добавить только в открытую поставку. В одном грузоместе может быть несколько заказов. Например, если в поставке 10 заказов, распределите их по коробам: система позволит создать не больше 5 грузомест. Для 20 заказов — не больше 10 грузомест, для 100 — не больше 50.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод добавляет требуемое количество [грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx) в [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId). В одном грузоместе может быть только один заказ.\n<br>\n<br>\nГрузоместа необходимо добавлять только в поставки, отгружаемые на ПВЗ.\n<br>\nГрузоместа можно добавить только в открытую поставку.\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
         "operationId": "postV3SuppliesSupplyIdTrbx",
         "parameters": [
           {

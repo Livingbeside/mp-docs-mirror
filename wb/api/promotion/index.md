@@ -2,9 +2,9 @@
 title: Маркетинг и продвижение — все методы
 api: wb-promotion
 spec_version: promotion
-operations: 47
+operations: 49
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
-content_sha: 3f40e2e5caba2905
+content_sha: d6e7f144f8170e5d
 ---
 
 # Маркетинг и продвижение
@@ -21,7 +21,7 @@ content_sha: 3f40e2e5caba2905
 
 Данные синхронизируются с базой раз в 3 минуты. Статусы кампаний обновляются раз в минуту, ставки кампаний — раз в 30 секунд.
 
-Версия спеки: `promotion` · методов: **47** · разделов справки: **9**
+Версия спеки: `promotion` · методов: **49** · разделов справки: **9**
 
 Источник: https://dev.wildberries.ru/docs/openapi/promotion
 
@@ -41,6 +41,7 @@ content_sha: 3f40e2e5caba2905
 | `GET` | `/adv/v1/supplier/subjects` | creatingCampaigns | [Предметы для кампаний](creatingcampaigns/get-adv-v1-supplier-subjects.md) |
 | `GET` | `/adv/v1/upd` | finances | [Получение истории затрат](finances/get-adv-v1-upd.md) |
 | `GET` | `/adv/v3/fullstats` | statistics | [Статистика кампаний](statistics/get-adv-v3-fullstats.md) |
+| `GET` | `/api/advert/v0/autobid` | campaignManagement | [Получить настройки автобиддера](campaignmanagement/get-api-advert-v0-autobid.md) |
 | `GET` | `/api/advert/v0/bids/recommendations` | campaignManagement | [Рекомендуемые ставки для карточек товаров и поисковых кластеров](campaignmanagement/get-api-advert-v0-bids-recommendations.md) |
 | `GET` | `/api/advert/v0/daily-limits` | campaignManagement | [Получить настройки дневных лимитов кампаний](campaignmanagement/get-api-advert-v0-daily-limits.md) |
 | `GET` | `/api/advert/v0/positions` | statistics | [Позиции карточек товаров в поисковой выдаче](statistics/get-api-advert-v0-positions.md) |
@@ -73,4 +74,5 @@ content_sha: 3f40e2e5caba2905
 | `POST` | `/api/advert/v2/budget` | finances | [Остатки бюджетов кампаний](finances/post-api-advert-v2-budget.md) |
 | `POST` | `/api/v1/calendar/promotions/upload` | promoCalendar | [Добавить товар в акцию](promocalendar/post-api-v1-calendar-promotions-upload.md) |
 | `PUT` | `/adv/v0/auction/placements` | campaignManagement | [Изменение мест размещения в кампаниях с ручной ставкой](campaignmanagement/put-adv-v0-auction-placements.md) |
+| `PUT` | `/api/advert/v0/autobid` | campaignManagement | [Управление автобиддером](campaignmanagement/put-api-advert-v0-autobid.md) |
 | `PUT` | `/api/advert/v0/daily-limits` | campaignManagement | [Настройка дневных лимитов кампаний](campaignmanagement/put-api-advert-v0-daily-limits.md) |

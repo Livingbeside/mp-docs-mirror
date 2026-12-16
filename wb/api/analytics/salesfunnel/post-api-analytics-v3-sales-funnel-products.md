@@ -9,7 +9,7 @@ tags:
 spec_version: analytics
 source: "https://dev.wildberries.ru/docs/openapi/analytics"
 deprecated: false
-content_sha: 939e692367ecbc32
+content_sha: f571c251bf26e6f3
 ---
 
 # Статистика карточек товаров за период
@@ -88,7 +88,7 @@ content_sha: 939e692367ecbc32
         - `id` — integer<uint64> **обязательный**. ID ярлыка
         - `name` — string **обязательный**. Название ярлыка
       - `productRating` — number<float32> **обязательный**. Оценка карточки
-      - `feedbackRating` — number<float32> **обязательный**. Оценка пользователей
+      - `feedbackRating` — number<float32> **обязательный**. Оценка покупателей
       - `stocks` — object **обязательный**. Остатки
         - `wb` — integer<uint32> **обязательный**. Общее количество остатков на складах WB на текущий день, шт.
         - `mp` — integer<uint32> **обязательный**. Общее количество остатков на складах продавца на текущий день, шт.

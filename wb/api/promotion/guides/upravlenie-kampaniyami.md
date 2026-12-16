@@ -5,7 +5,7 @@ tag: campaignManagement
 group: ""
 kind: guide
 source: "https://dev.wildberries.ru/docs/openapi/promotion"
-content_sha: dd5aca48a31fb435
+content_sha: 4b03e90d74ef50f7
 ---
 
 # Управление кампаниями
@@ -25,3 +25,5 @@ content_sha: dd5aca48a31fb435
  - настраивать [места размещения в кампаниях с ручной ставкой](./promotion#tag/campaignManagement/operation/putV0AuctionPlacements)
  - получать [настройки дневных лимитов](./promotion#tag/campaignManagement/operation/getV0DailyLimits) кампаний
  - настраивать [дневные лимиты](./promotion#tag/campaignManagement/operation/putV0DailyLimits) кампаний
+ - получать [настройки автобиддера](./promotion#tag/campaignManagement/operation/getV0Autobid)
+ - настраивать [автобиддер](./promotion#tag/campaignManagement/operation/putV0Autobid)

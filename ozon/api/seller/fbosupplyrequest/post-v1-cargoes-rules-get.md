@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: adde5b1f724ea964
+content_sha: 143ab45a7369ad03
 ---
 
 # Чек-лист по установке грузомест FBO
@@ -38,7 +38,7 @@ content_sha: adde5b1f724ea964
   - `edit_deadline_expire_rule` — object. Правило крайнего срока редактирования грузомест.
     - `is_applicable` — boolean. `true`, если правило применимо к текущей поставке.
     - `is_required` — boolean. `true`, если правило обязательно для текущей поставки.
-    - `satisfied` — boolean. `true`, если крайний срок для редактирования не наступил.
+    - `satisfied` — boolean. `true`, если крайний срок для редактирования уже наступил.
   - `expire_dates_presented_rule` — object. Правило указания сроков годности для товаров.
     - `count_sku_with_expiration` — integer<int32>. Количество SKU с корректным сроком годности.
     - `count_sku_with_expiration_filled` — integer<int32>. Количество SKU, для которых обязателен срок годности.

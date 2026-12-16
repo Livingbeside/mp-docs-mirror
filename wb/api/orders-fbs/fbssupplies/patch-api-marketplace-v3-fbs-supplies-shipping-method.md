@@ -9,7 +9,7 @@ tags:
 spec_version: order
 source: "https://dev.wildberries.ru/docs/openapi/orders-fbs"
 deprecated: false
-content_sha: 3eb55370b59c7b9d
+content_sha: acabb8e71b8896f5
 ---
 
 # Установить параметры отгрузки поставок
@@ -43,7 +43,7 @@ content_sha: 3eb55370b59c7b9d
 **Тело запроса** (`application/json`):
 
 - `data` — array[object] **обязательный**
-  - `shippingDt` — string **обязательный**. Планируемая дата отгрузки поставки, формат `YYYY-MM-DD`
+  - `shippingDt` — string. Планируемая дата отгрузки поставки, формат `YYYY-MM-DD`. Обязательно для заказов МГТ ("cargoType":1) и КГТ+ ("cargoType":3)
   - `shippingPointId` — integer **обязательный**. ID пункта отгрузки. Можно получить с помощью [отдельного метода](./orders-fbs#tag/fbsSupplies/operation/getV3FbsShippingPoints)
   - `shippingType` — string (selfShipping, transportCompany) **обязательный**. Способ доставки до пункта отгрузки: - `selfShipping` — доставка силами продавца - `transportCompany` — доставка через транспортную компанию. Для этого способа обязательно [укажите ID ЭТрН](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesWaybill) — электронной транспортной накладной — в поле `waybillUuid`
   - `supplyId` — string **обязательный**. ID поставки

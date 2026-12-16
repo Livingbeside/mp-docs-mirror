@@ -26,6 +26,15 @@
           "error": "AdvertChangeStatus: Not Found: advert not found"
         }
       },
+      "AdvertNotFound1": {
+        "value": {
+          "detail": "advert not found",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
+      },
       "CampaignNotBelongSeller": {
         "value": "кампания не принадлежит продавцу"
       },
@@ -35,7 +44,7 @@
       "ConflictingModes": {
         "summary": "Недопустимо одновременное применение параметра `advertIds` с другими параметрами",
         "value": {
-          "detail": "advertIds cannot be used together with statuses, next or limit",
+          "detail": "advertIds cannot be used together with statuses, paymentType, next or limit",
           "origin": "camp-api-public-cache",
           "request_id": "c948568b2849bdeed5b49e96873c1155",
           "status": 400,
@@ -62,7 +71,7 @@
                 {
                   "bids": [
                     {
-                      "type": "search",
+                      "type": "combined",
                       "value": 65000
                     }
                   ],
@@ -206,9 +215,27 @@
         "description": "Некорректное использование метода",
         "value": "Для получения информации передайте или список кампаний, или набор фильтров"
       },
+      "InvalidAdvertId": {
+        "value": {
+          "detail": "advertId must be > 0",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
+      },
       "InvalidAdvertIdsFormat": {
         "value": {
           "detail": "code=400, message=Invalid format for parameter advertIds: error setting array element: error binding string parameter: strconv.ParseInt: parsing \"\": invalid syntax",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
+      },
+      "InvalidAdvertIdsFormatAutobid": {
+        "value": {
+          "detail": "code=400, message=Invalid format for parameter advertIds: query parameter 'advertIds' is required",
           "origin": "camp-api-public-cache",
           "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
           "status": 400,
@@ -290,8 +317,44 @@
           "title": "invalid payload"
         }
       },
+      "InvalidMaxBid": {
+        "value": {
+          "detail": "maxBid must be at least 96 for nmId 123456789",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
+      },
+      "InvalidNmId0": {
+        "value": {
+          "detail": "nmId must be > 0",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
+      },
+      "InvalidPositionRange": {
+        "value": {
+          "detail": "positionRange must be one of: 1-2, 3-10, 11-34",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
+      },
       "InvalidRcIdAdv": {
         "value": "Некорректный ID РК"
+      },
+      "InvalidRequestBody": {
+        "value": {
+          "detail": "invalid request body",
+          "origin": "camp-api-public-cache",
+          "request_id": "6dca9599bce5dc8b382e89d55a89ad77",
+          "status": 400,
+          "title": "bad request"
+        }
       },
       "InvalidStatus": {
         "description": "Передано недопустимое значение `statuses`",
@@ -786,6 +849,23 @@
           "title": "Forbidden"
         }
       },
+      "V0AutobidPositionRange": {
+        "value": {
+          "settings": [
+            {
+              "advertId": 1234567,
+              "currency": "RUB",
+              "enabled": true,
+              "maxBid": 1200,
+              "nmId": 987654321,
+              "positionRange": {
+                "from": 1,
+                "to": 2
+              }
+            }
+          ]
+        }
+      },
       "V0BidsRecommendationsCpcResponse": {
         "value": {
           "advertId": 12345678,
@@ -848,6 +928,18 @@
               "total": 6000
             }
           ]
+        }
+      },
+      "V2GetConfigResponseExmpl": {
+        "value": {
+          "cpcMaxBid": 15000,
+          "cpcStep": 1,
+          "cpmMaxBid": 2999900,
+          "cpmStep": 100,
+          "currency": "RUB",
+          "currencyCode": 643,
+          "minDailyLimit": 100000,
+          "minTopUp": 100000
         }
       },
       "V4FullStatsSuccesResponse": {
@@ -3113,6 +3205,88 @@
         ],
         "type": "object"
       },
+      "V0AutobidPositionRangeRequest": {
+        "description": "Диапазон позиций в поиске, который удерживает автобиддер.\nПараметр обязателен при `\"enabled\":true`.<br>\nДопустимые диапазоны:\n  - `\"from\": 1,\"to\": 2`\n  - `\"from\": 3,\"to\": 10`\n  - `\"from\": 11,\"to\": 34`\n",
+        "properties": {
+          "from": {
+            "description": "Начало диапазона",
+            "example": 1,
+            "format": "int32",
+            "type": "integer"
+          },
+          "to": {
+            "description": "Конец диапазона",
+            "example": 2,
+            "format": "int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "from",
+          "to"
+        ],
+        "type": "object"
+      },
+      "V0AutobidPositionRangeResponse": {
+        "description": "Диапазон позиций в поиске, который удерживает автобиддер\n",
+        "properties": {
+          "from": {
+            "description": "Начало диапазона",
+            "format": "int32",
+            "type": "integer"
+          },
+          "to": {
+            "description": "Конец диапазона",
+            "format": "int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "from",
+          "to"
+        ],
+        "type": "object"
+      },
+      "V0AutobidSetting": {
+        "properties": {
+          "advertId": {
+            "description": "ID кампании",
+            "format": "int64",
+            "type": "integer"
+          },
+          "currency": {
+            "description": "Код валюты",
+            "format": "ISO 4217",
+            "type": "string"
+          },
+          "enabled": {
+            "description": "Статус автобиддера:\n  - `true` — включен\n  - `false` — выключен\n",
+            "example": true,
+            "type": "boolean"
+          },
+          "maxBid": {
+            "description": "Максимальная ставка за клик в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)",
+            "format": "int64",
+            "type": "integer"
+          },
+          "nmId": {
+            "description": "Артикул WB",
+            "format": "int64",
+            "type": "integer"
+          },
+          "positionRange": {
+            "$ref": "#/components/schemas/V0AutobidPositionRangeResponse"
+          }
+        },
+        "required": [
+          "advertId",
+          "nmId",
+          "enabled",
+          "maxBid",
+          "currency"
+        ],
+        "type": "object"
+      },
       "V0BidRecommendationBase": {
         "description": "Рекомендуемые ставки для карточек товаров",
         "properties": {
@@ -3431,6 +3605,21 @@
           "advert_id",
           "nm_id",
           "norm_query"
+        ],
+        "type": "object"
+      },
+      "V0GetAutobidResponse": {
+        "properties": {
+          "settings": {
+            "description": "Настройки автобиддера",
+            "items": {
+              "$ref": "#/components/schemas/V0AutobidSetting"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "settings"
         ],
         "type": "object"
       },
@@ -3999,6 +4188,57 @@
         ],
         "type": "object"
       },
+      "V0PutAutobidRequest": {
+        "properties": {
+          "advertId": {
+            "description": "ID кампании",
+            "example": 1234567,
+            "format": "int64",
+            "type": "integer"
+          },
+          "settings": {
+            "description": "Настройки автобиддера",
+            "items": {
+              "$ref": "#/components/schemas/V0PutAutobidSetting"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "advertId",
+          "settings"
+        ],
+        "type": "object"
+      },
+      "V0PutAutobidSetting": {
+        "properties": {
+          "enabled": {
+            "description": "Установить статус автобиддера:\n- `true` — включен\n- `false` — выключен. При выключении автобиддера его текущие настройки сохраняются и применяются при повторном запуске\n",
+            "type": "boolean"
+          },
+          "maxBid": {
+            "description": "Максимальная ставка за клик в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances).\n\nПараметр обязателен при `\"enabled\":true` и должен быть кратным шагу ставки.\n\n\nЧтобы получить максимально допустимое значение ставки и её шаг, используйте метод получения [конфигурационных значений продвижения](./docs/openapi/promotion#tag/campaignManagement/operation/getV1Config):\n - `cpcMaxBid` — максимальная ставка\n - `cpcStep` — шаг ставки\n\n\nЧтобы получить минимально допустимое значение ставки, используйте метод получения [минимальных ставок для карточек товаров](./docs/openapi/promotion#tag/creatingCampaigns/operation/postV1BidsMin). В запросе укажите `\"type\":\"search\"`\n",
+            "example": 1200,
+            "format": "int64",
+            "type": "integer"
+          },
+          "nmId": {
+            "description": "Артикул WB",
+            "example": 987654321,
+            "format": "int64",
+            "type": "integer"
+          },
+          "positionRange": {
+            "$ref": "#/components/schemas/V0AutobidPositionRangeRequest"
+          }
+        },
+        "required": [
+          "nmId",
+          "enabled"
+        ],
+        "type": "object"
+      },
       "V0PutDailyLimitsAdvertResult": {
         "properties": {
           "advertId": {
@@ -4473,8 +4713,18 @@
       },
       "V2GetConfigResponse": {
         "properties": {
+          "cpcMaxBid": {
+            "description": "Максимальная ставка для кампаний CPC в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)",
+            "format": "int64",
+            "type": "integer"
+          },
           "cpcStep": {
             "description": "Шаг ставки в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances) для кампаний CPC",
+            "format": "int64",
+            "type": "integer"
+          },
+          "cpmMaxBid": {
+            "description": "Максимальная ставка для кампаний CPM в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)",
             "format": "int64",
             "type": "integer"
           },
@@ -4519,7 +4769,7 @@
             "$ref": "#/components/schemas/V3Placements"
           },
           "value": {
-            "description": "Ставка",
+            "description": "Ставка в разменных единицах — 0,01 от базовой валюты [профиля продавца](https://cmp.wildberries.ru/campaigns/finances)",
             "format": "int64",
             "type": "integer"
           }
@@ -7796,7 +8046,7 @@
                             "type": "integer"
                           },
                           "type": {
-                            "description": "Тип кампании:\n  - `8` — кампания с единой ставкой (**устаревший тип**)\n  - `9` — кампания с единой или ручной ставкой. Тип ставки вы можете получить с помощью метода [Информация о кампаниях](./promotion#tag/campaigns/operation/getV3Adverts), поле `bid_type`\n",
+                            "description": "Тип кампании:\n  - `8` — кампания с единой ставкой (**устаревший тип**)\n  - `9` — кампания с единой или ручной ставкой\n",
                             "type": "integer"
                           }
                         },
@@ -8432,7 +8682,8 @@
     },
     "/adv/v3/fullstats": {
       "get": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод формирует статистику для кампаний независимо от типа.\n<br><br>\nМаксимальный период в запросе — 31 день.\n<br><br>\nДля кампаний в статусах `7`, `9` и `11`.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 3 запроса | 20 сек | 1 запрос |\n| Сервисный | 1 мин | 3 запроса | 20 сек | 1 запрос |\n| Базовый с секретом | 1 мин | 3 запроса | 20 сек | 1 запрос |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
+        "deprecated": true,
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод будет отключен [8 февраля](https://dev.wildberries.ru/release-notes?id=624).\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 3 запроса | 20 сек | 1 запрос |\n| Сервисный | 1 мин | 3 запроса | 20 сек | 1 запрос |\n| Базовый с секретом | 1 мин | 3 запроса | 20 сек | 1 запрос |\n| Базовый | 1 ч | 1 запрос | 1 ч | 1 запрос |\n</div>\n",
         "operationId": "getV3Fullstats",
         "parameters": [
           {
@@ -9653,6 +9904,192 @@
         }
       ]
     },
+    "/api/advert/v0/autobid": {
+      "get": {
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\n\n<div class=\"description_token\">\n    Метод <a href=\"./api-information#tag/authorization/Pravila-ispolzovaniya-tokenov-dostupa-k-API\">доступен</a> по\n        <strong>Персональному</strong> токену, \n        <strong>Сервисному</strong> токену, \n        <strong>Базовому</strong> токену <strong>с секретом</strong>\n</div>\n\nМетод возвращает настройки автобиддера по ID кампаний с оплатой за клики — `cpc`.\n\nАвтобиддер автоматически регулирует ставки, чтобы карточка товара занимала выбранные позиции в поисковой выдаче.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 сек | 5 запросов | 200 мс | 1 запрос |\n</div>\n",
+        "operationId": "getV0Autobid",
+        "parameters": [
+          {
+            "description": "ID кампаний",
+            "in": "query",
+            "name": "advertIds",
+            "required": true,
+            "schema": {
+              "example": "123456789,9876543231",
+              "maxItems": 100,
+              "minItems": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "examples": {
+                  "V0AutobidPositionRange": {
+                    "$ref": "#/components/examples/V0AutobidPositionRange"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/V0GetAutobidResponse"
+                }
+              }
+            },
+            "description": "<span class='response__value response__value_success'>Успешно</span>"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "examples": {
+                  "InvalidAdvertId": {
+                    "$ref": "#/components/examples/InvalidAdvertIdsFormatAutobid"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/StandardizedBatchError"
+                }
+              }
+            },
+            "description": "<span class='response__value '>Неправильный запрос</span>"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "content": {
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  },
+                  "Response403TokenType": {
+                    "$ref": "#/components/examples/Response403TokenType"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
+              }
+            },
+            "description": "<span class='response__value '>Доступ запрещён</span>"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          }
+        },
+        "security": [
+          {
+            "HeaderApiKey": []
+          }
+        ],
+        "summary": "Получить настройки автобиддера{{ /api/advert/v0/autobid }}",
+        "tags": [
+          "campaignManagement"
+        ],
+        "x-category": "advert",
+        "x-readonly-method": true,
+        "x-token-types": [
+          "personal",
+          "service",
+          "base-with-secret"
+        ]
+      },
+      "put": {
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\n\n<div class=\"description_token\">\n    Метод <a href=\"./api-information#tag/authorization/Pravila-ispolzovaniya-tokenov-dostupa-k-API\">доступен</a> по\n        <strong>Персональному</strong> токену, \n        <strong>Сервисному</strong> токену, \n        <strong>Базовому</strong> токену <strong>с секретом</strong>\n</div>\n\nМетод включает или выключает автобиддер, а также обновляет его настройки для кампаний с типом оплаты `cpc` — за клики.\n<br>\n<br>\nДля кампаний в статусах `4`, `9` и `11`.\n<br>\n<br>\nАвтобиддер автоматически регулирует ставки, чтобы карточка товара занимала выбранные позиции в поисковой выдаче.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 сек | 1 запрос | 1 сек | 1 запрос |\n</div>\n",
+        "operationId": "putV0Autobid",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/V0PutAutobidRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "<span class='response__value response__value_success'>Успешно</span>"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "examples": {
+                  "AdvertNotFound1": {
+                    "$ref": "#/components/examples/AdvertNotFound1"
+                  },
+                  "InvalidAdvertId": {
+                    "$ref": "#/components/examples/InvalidAdvertId"
+                  },
+                  "InvalidMaxBid": {
+                    "$ref": "#/components/examples/InvalidMaxBid"
+                  },
+                  "InvalidNmId0": {
+                    "$ref": "#/components/examples/InvalidNmId0"
+                  },
+                  "InvalidPositionRange": {
+                    "$ref": "#/components/examples/InvalidPositionRange"
+                  },
+                  "InvalidRequestBody": {
+                    "$ref": "#/components/examples/InvalidRequestBody"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/StandardizedBatchError"
+                }
+              }
+            },
+            "description": "<span class='response__value '>Неправильный запрос</span>"
+          },
+          "401": {
+            "$ref": "#/components/responses/401"
+          },
+          "403": {
+            "content": {
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  },
+                  "Response403TokenType": {
+                    "$ref": "#/components/examples/Response403TokenType"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
+              }
+            },
+            "description": "<span class='response__value '>Доступ запрещён</span>"
+          },
+          "429": {
+            "$ref": "#/components/responses/429"
+          }
+        },
+        "security": [
+          {
+            "HeaderApiKey": []
+          }
+        ],
+        "summary": "Управление автобиддером{{ /api/advert/v0/autobid }}",
+        "tags": [
+          "campaignManagement"
+        ],
+        "x-category": "advert",
+        "x-readonly-method": false,
+        "x-token-types": [
+          "personal",
+          "service",
+          "base-with-secret"
+        ]
+      },
+      "servers": [
+        {
+          "url": "https://advert-api.wildberries.ru"
+        }
+      ]
+    },
     "/api/advert/v0/bids/recommendations": {
       "get": {
         "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод возвращает рекомендуемые ставки для карточек товаров и поисковых кластеров кампании.\nМожно использовать для кампаний с типами оплаты `cpm` — за показы и `cpc` — за клики.\n\n <div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца:\n\n\n| Тип | Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- | --- |\n| Персональный | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Сервисный | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Базовый с секретом | 1 мин | 5 запросов | 12 сек | 5 запросов |\n| Базовый | 1 ч | 20 запросов | 3 мин | 1 запрос |\n</div>\n",
@@ -10045,7 +10482,22 @@
             "$ref": "#/components/responses/401"
           },
           "403": {
-            "$ref": "#/components/responses/403"
+            "content": {
+              "application/problem+json": {
+                "examples": {
+                  "Response403TokenCategory": {
+                    "$ref": "#/components/examples/Response403TokenCategory"
+                  },
+                  "Response403TokenType": {
+                    "$ref": "#/components/examples/Response403TokenType"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/Response4XX"
+                }
+              }
+            },
+            "description": "<span class='response__value '>Доступ запрещён</span>"
           },
           "429": {
             "$ref": "#/components/responses/429"
@@ -10502,13 +10954,10 @@
           "200": {
             "content": {
               "application/json": {
-                "example": {
-                  "cpcStep": 500,
-                  "cpmStep": 100000,
-                  "currency": "UZS",
-                  "currencyCode": 860,
-                  "minDailyLimit": 100000,
-                  "minTopUp": 10000
+                "examples": {
+                  "V2GetConfigResponseExmpl": {
+                    "$ref": "#/components/examples/V2GetConfigResponseExmpl"
+                  }
                 },
                 "schema": {
                   "$ref": "#/components/schemas/V2GetConfigResponse"
@@ -10910,6 +11359,9 @@
           "401": {
             "$ref": "#/components/responses/401"
           },
+          "403": {
+            "$ref": "#/components/responses/403"
+          },
           "429": {
             "$ref": "#/components/responses/429"
           }
@@ -10918,7 +11370,8 @@
         "tags": [
           "campaigns"
         ],
-        "x-category": "advert"
+        "x-category": "advert",
+        "x-readonly-method": true
       },
       "servers": [
         {
@@ -10933,7 +11386,7 @@
         "operationId": "getV4Fullstats",
         "parameters": [
           {
-            "description": "Список ID рекламных кампаний",
+            "description": "Список ID кампаний",
             "example": [
               13456789,
               987654321
@@ -11277,7 +11730,7 @@
       "x-displayName": "Создание кампаний"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов управления кампаниями вы можете:\n  - [удалять](./promotion#tag/campaignManagement/operation/getV0Delete) кампанию\n  - [изменять название](./promotion#tag/campaignManagement/operation/getV0Delete) кампании\n  - [запускать](./promotion#tag/campaignManagement/operation/getV0Start) кампанию\n  - [ставить кампанию на паузу](./promotion#tag/campaignManagement/operation/getV0Pause)\n  - [завершать](./promotion#tag/campaignManagement/operation/getV0Stop) кампанию\n  - изменять [список карточек товаров в кампаниях](./promotion#tag/campaignManagement/operation/patchV0AuctionNms)\n  - получать [конфигурационные значения продвижения](./promotion#tag/campaignManagement/operation/getV1Config)\n  - получать [список рекомендуемых ставок](./promotion#tag/campaignManagement/operation/getV0BidsRecommendations)\n  - менять [ставки в кампаниях](./promotion#tag/campaignManagement/operation/patchV1Bids)\n  - настраивать [места размещения в кампаниях с ручной ставкой](./promotion#tag/campaignManagement/operation/putV0AuctionPlacements)\n  - получать [настройки дневных лимитов](./promotion#tag/campaignManagement/operation/getV0DailyLimits) кампаний\n  - настраивать [дневные лимиты](./promotion#tag/campaignManagement/operation/putV0DailyLimits) кампаний\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов управления кампаниями вы можете:\n  - [удалять](./promotion#tag/campaignManagement/operation/getV0Delete) кампанию\n  - [изменять название](./promotion#tag/campaignManagement/operation/getV0Delete) кампании\n  - [запускать](./promotion#tag/campaignManagement/operation/getV0Start) кампанию\n  - [ставить кампанию на паузу](./promotion#tag/campaignManagement/operation/getV0Pause)\n  - [завершать](./promotion#tag/campaignManagement/operation/getV0Stop) кампанию\n  - изменять [список карточек товаров в кампаниях](./promotion#tag/campaignManagement/operation/patchV0AuctionNms)\n  - получать [конфигурационные значения продвижения](./promotion#tag/campaignManagement/operation/getV1Config)\n  - получать [список рекомендуемых ставок](./promotion#tag/campaignManagement/operation/getV0BidsRecommendations)\n  - менять [ставки в кампаниях](./promotion#tag/campaignManagement/operation/patchV1Bids)\n  - настраивать [места размещения в кампаниях с ручной ставкой](./promotion#tag/campaignManagement/operation/putV0AuctionPlacements)\n  - получать [настройки дневных лимитов](./promotion#tag/campaignManagement/operation/getV0DailyLimits) кампаний\n  - настраивать [дневные лимиты](./promotion#tag/campaignManagement/operation/putV0DailyLimits) кампаний\n  - получать [настройки автобиддера](./promotion#tag/campaignManagement/operation/getV0Autobid)\n  - настраивать [автобиддер](./promotion#tag/campaignManagement/operation/putV0Autobid)\n",
       "name": "campaignManagement",
       "x-displayName": "Управление кампаниями"
     },
@@ -11297,7 +11750,7 @@
       "x-displayName": "Медиа"
     },
     {
-      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого подраздела вы можете получить статистику:\n  - [поисковых кластеров](./promotion#tag/statistics/operation/postV0NormqueryStats)\n  - [кампаний WB Продвижение](./promotion#tag/statistics/operation/getV3Fullstats)\n  - [поисковых кластеров с детализацией по дням](./promotion#tag/statistics/operation/postV1NormqueryStats)\n  - [плоскую статистику кампаний](./promotion#tag/statistics/operation/getV4Fullstats)\n  - [позиций карточек товаров в поисковой выдаче](./promotion#tag/statistics/operation/getV0Positions)\n  - [кампаний](./promotion#tag/statistics/operation/postV1MediaCampaignsStats), [групп объявлений](./promotion#tag/statistics/operation/postV1MediaGroupsStats) и [креативов](./promotion#tag/statistics/operation/postV1MediaCreativesStats) сервиса [WB Медиа](https://cmp.wildberries.ru/media)\n",
+      "description": "<div class=\"description_auth\">\n  Для доступа к методам используйте <a href=\"./api-information#tag/authorization/Kak-sozdat-personalnyj-bazovyj-ili-testovyj-token\">токен</a> для категории <strong>Продвижение</strong>\n</div>\n\nС помощью методов этого подраздела вы можете получить статистику:\n  - [поисковых кластеров](./promotion#tag/statistics/operation/postV0NormqueryStats)\n  - [поисковых кластеров с детализацией по дням](./promotion#tag/statistics/operation/postV1NormqueryStats)\n  - [плоскую статистику кампаний WB Продвижение](./promotion#tag/statistics/operation/getV4Fullstats)\n  - [позиций карточек товаров в поисковой выдаче](./promotion#tag/statistics/operation/getV0Positions)\n  - [кампаний](./promotion#tag/statistics/operation/postV1MediaCampaignsStats), [групп объявлений](./promotion#tag/statistics/operation/postV1MediaGroupsStats) и [креативов](./promotion#tag/statistics/operation/postV1MediaCreativesStats) сервиса [WB Медиа](https://cmp.wildberries.ru/media)\n",
       "name": "statistics",
       "x-displayName": "Статистика"
     },

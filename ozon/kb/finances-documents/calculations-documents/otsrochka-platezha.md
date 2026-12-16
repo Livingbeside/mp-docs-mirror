@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /finances-documents/calculations-documents/otsrochka-platezha
 source: "https://seller-edu.ozon.ru/libra/finances-documents/calculations-documents/otsrochka-platezha"
-updated: "2026-10-16 12:33:44"
+updated: "2026-12-15 10:23:21"
 doc_id: 964
-fetched_at: "2026-10-17T01:46:11Z"
-content_sha: 6413201772c20ee3
+fetched_at: "2026-12-16T02:44:04Z"
+content_sha: a3416fc0a32576a2
 ---
 
 # Отсрочка выплат с продаж
@@ -71,9 +71,9 @@ _Главная / Финансы, налоги и документооборот
 
 Рекомендуем не использовать досрочные выплаты во время отсрочки без крайней необходимости, чтобы не потерять экономию от скидки на вознаграждение.
 
-# Как совмещать отсрочку с кредитами и займом «Деньги до продаж»
+# Как совмещать отсрочку с кредитами
 
-Обычно [кредиты](https://seller-edu.ozon.ru/fintech/ozon-invest/ozon-invest) и [«Деньги до продаж»](https://seller-edu.ozon.ru/fintech/ozon-invest/dengi-do-prodaj/chto-takoe-dengi-do-prodaj) гасятся автоматически — для этого удерживаем часть денег из вашего заработка. Пока действует отсрочка, отключим эту опцию.
+Обычно [кредиты](https://seller-edu.ozon.ru/fintech/ozon-invest/ozon-invest) гасятся автоматически — для этого удерживаем часть денег из вашего заработка. Пока действует отсрочка, отключим эту опцию.
 
 Вам нужно самостоятельно вносить платежи:
 
