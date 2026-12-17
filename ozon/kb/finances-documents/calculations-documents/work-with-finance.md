@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /finances-documents/calculations-documents/work-with-finance
 source: "https://seller-edu.ozon.ru/libra/finances-documents/calculations-documents/work-with-finance"
-updated: "2026-12-05 14:34:41"
+updated: "2026-12-16 14:47:03"
 doc_id: 1422
-fetched_at: "2026-12-06T02:47:12Z"
-content_sha: 3f99e62987400d03
+fetched_at: "2026-12-17T02:42:58Z"
+content_sha: dcbcad69ccad3c53
 ---
 
 # Работа с финансами в личном кабинете
@@ -413,7 +413,7 @@ C баланса «Интернет Решения» деньги поступа
 
 **[Гибкий график выплат](https://seller.ozon.ru/app/fintech/factoring-for-sellers)** — получайте выплаты за проданные на Ozon товары каждый рабочий день. [Подробнее о гибком графике](https://seller-edu.ozon.ru/fintech/payments/gibkij-grafik)
 
-**[Кредитование](https://invest.ozon.ru/borrower/cabinet/)** — берите [займы](https://seller-edu.ozon.ru/fintech/ozon-invest/ozon-invest) на любые цели или получайте [деньги до продаж](https://seller-edu.ozon.ru/fintech/ozon-invest/dengi-do-prodaj).
+**[Кредитование](https://invest.ozon.ru/borrower/cabinet/)** — берите [займы](https://seller-edu.ozon.ru/fintech/ozon-invest/ozon-invest) на любые цели.
 
 **[Деньги на закупки](https://invest.ozon.ru/borrower/cabinet/)** — [закупайтесь](https://seller-edu.ozon.ru/fintech/ozon-invest/money-for-purchase) с отсрочкой платежа.
 

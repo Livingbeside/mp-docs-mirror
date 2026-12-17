@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbs/punkty-priema/moskva
 source: "https://seller-edu.ozon.ru/libra/fbs/punkty-priema/moskva"
-updated: "2026-12-09 12:54:05"
+updated: "2026-12-16 10:22:27"
 doc_id: 824
-fetched_at: "2026-12-10T02:50:35Z"
-content_sha: 22e53ce2cd8335f9
+fetched_at: "2026-12-17T02:42:58Z"
+content_sha: 477f076f383df5e6
 ---
 
 # Пункты приёма и вывоза в Москве
@@ -1409,8 +1409,6 @@ _Главная / Продажа со своего склада (FBS) / Адре
 
 ## Давыдовское (МО_ИСТРА_ДО)
 
-На склад можно оформить пропуск из личного кабинета. [Как это сделать](https://seller-edu.ozon.ru/fbs/ozon-logistika/oformlenie-propuska)
-
 Возможны [доверительная](/fbs/ozon-logistika/doveritel-naya-priemka-gruzovogo-mesta) и [самоприёмка отправлений](/fbs/ozon-logistika/samopriemka).
 
 | **Адрес** | **График приёма отправлений** |
@@ -1421,7 +1419,9 @@ _Главная / Продажа со своего склада (FBS) / Адре
 
 **Название в системе:** МО_ИСТРА_ДО
 
-Заказать пропуск можно через [чат в MAX](https://max.ru/join/WJXX5AJDrGPbpW1VtA6uplDyOB0Qe35u0rOILSSTO6I). В сообщении укажите:
+**Как заказать пропуск:**
+
+Напишите в [чат в MAX](https://max.ru/join/WJXX5AJDrGPbpW1VtA6uplDyOB0Qe35u0rOILSSTO6I). В сообщении укажите:
 
 марку, модель и госномер автомобиля;
 

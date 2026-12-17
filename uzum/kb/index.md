@@ -2,7 +2,7 @@
 title: Инструкция для продавцов Uzum Market — оглавление
 marketplace: uzum
 source: "https://seller.uzum.uz/manual/"
-content_sha: 078afda3457dd291
+content_sha: 255582948f51f261
 ---
 
 # Инструкция для продавцов Uzum Market
@@ -76,6 +76,12 @@ content_sha: 078afda3457dd291
   - 1.1 Принципы работы Uzum Market
   - 1.2 Как работает фулфилмент Uzum
 - [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-11-20/uz.md)
+  - 1.1 Uzum Market ning ishlash printsiplari
+  - 1.2 Uzum fulfilment qanday ishlaydi
+- [1. Как работает Uzum Market для продавцов](editions/2026-12-09.md)
+  - 1.1 Принципы работы Uzum Market
+  - 1.2 Как работает фулфилмент Uzum
+- [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-09/uz.md)
   - 1.1 Uzum Market ning ishlash printsiplari
   - 1.2 Uzum fulfilment qanday ishlaydi
 - [2. Требования к товарам и поставщикам](2-seller-requirements.md)
@@ -358,6 +364,30 @@ content_sha: 078afda3457dd291
   - 3.2 Marketpleys tariflari
   - 3.2.1 EDBS loyihasi doirasida hisoblashning o‘ziga xos xususiyatlari
   - 3.3 Hisоbоtlar va yopuvchi hujjatlar
+- [3. Тарифы и вывод выручки](editions/2026-12-09/3-tariffs.md)
+  - 3.1 Вывод денег
+  - 3.1.1 График выплат
+  - 3.1.2 Срочный вывод денег
+  - 3.1.3 Список выводов
+  - 3.2 Тарифы маркетплейса
+  - 3.2.1 Комиссия за продажу и логистический сбор
+  - 3.2.2 Плата за хранение товаров на складе
+  - 3.2.3 Особенности расчётов в рамках проекта EDBS
+  - 3.3 Список прочих доступных услуг маркетплейса
+  - 3.4 Список возможных штрафов маркетплейса
+  - 3.5 Отчеты и закрывающие документы
+- [3. Tariflar va daromadni chiqarish](editions/2026-12-09/uz/3-tariffs.md)
+  - 3.1 Pul yechib olish
+  - 3.1.1 Mablag‘larni to‘lash jadvali
+  - 3.1.2 Shoshilinch pul mablag‘larini yechib olish
+  - 3.1.3 Yechishlar ro‘yxati
+  - 3.2 Marketpleys tariflari
+  - 3.2.1. Sotuv komissiyasi va logistika yig‘imi
+  - 3.2.2 Tоvarlarni оmbоrda saqlash uchun to‘lov
+  - 3.2.3 EDBS loyihasi doirasida hisoblashning o‘ziga xos xususiyatlari
+  - 3.3 Marketpleysning boshqa mavjud xizmatlari ro‘yxati
+  - 3.4 Marketpleysning ehtimoliy jarimalari ro‘yxati
+  - 3.5 Hisоbоtlar va yopuvchi hujjatlar
 - [4. Начало работы](4-start-working.md)
   - 4.1 Регистрация и договор оферты
   - 4.2 Загрузка документов и заполнение данных
@@ -1374,6 +1404,22 @@ content_sha: 078afda3457dd291
   - 6.7 Tоvarni оmbоrda saqlash shartlari
   - 6.8 Yo'qotilgan yoki shikastlangan tovarlar uchun kompensatsiya
   - 6.9 Tоvarlarni tayyorlash markazi
+- [6. Подготовка и отправка товаров на склад](editions/2026-12-09/6-product-preparation.md)
+  - 6.1 Проверка и упаковка товара
+  - 6.2 Формирование и печать этикетки
+  - 6.3 Создание поставки (акта отправки)
+  - 6.4 Регламент поставок: таймслоты, приёмка, расхождения
+  - 6.5 Подготовка товара к сдаче на склад
+  - 6.6 Отправка товара на склад
+  - 6.7 Центр подготовки товаров
+- [6. Tovarlarni omborga tayyorlash va yuborish](editions/2026-12-09/uz/6-product-preparation.md)
+  - 6.1 Tovarni tekshirish va qadoqlash
+  - 6.2 Yorliqni tayyorlash va chop etish
+  - 6.3 Yetkazib berish (yuborish aktini) yaratish
+  - 6.4 Yetkazib berish reglamenti: taymslotlar, qabul qilish, tafovutlar
+  - 6.5 Tovarni omborga topshirish uchun tayyorlash
+  - 6.6 Tovarni omborga yuborish
+  - 6.7 Tоvarlarni tayyorlash markazi
 - [7. Работа с площадкой](7-work.md)
   - 7.1 Работа с карточкой товара и редактирование
   - 7.2 Отзывы

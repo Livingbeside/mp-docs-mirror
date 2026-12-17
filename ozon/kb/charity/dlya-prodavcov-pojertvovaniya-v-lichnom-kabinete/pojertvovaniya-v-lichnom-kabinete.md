@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /charity/dlya-prodavcov--pojertvovaniya-v-lichnom-kabinete/pojertvovaniya-v-lichnom-kabinete
 source: "https://seller-edu.ozon.ru/libra/charity/dlya-prodavcov--pojertvovaniya-v-lichnom-kabinete/pojertvovaniya-v-lichnom-kabinete"
-updated: "2026-10-06 10:59:05"
+updated: "2026-12-16 16:15:50"
 doc_id: 26016
-fetched_at: "2026-10-07T02:15:44Z"
-content_sha: e2780f0a32b06301
+fetched_at: "2026-12-17T02:42:58Z"
+content_sha: 0f272155956dd6af
 ---
 
 # Пожертвования в личном кабинете
@@ -223,3 +223,5 @@ _Главная / Благотворительность / Для продавц
 отчёт об исполнении поручения по переводу пожертвования. [Подробнее о том, как скачать отчёт](#где-посмотреть-документы-по-пожертвованиям)
 
 Если вам нужны дополнительные документы — например, «Отчёт о целевом использовании денежных средств», запросите его у НКО.
+
+# Вебинар «Ozon Забота: как благотворительность помогает бизнесу»

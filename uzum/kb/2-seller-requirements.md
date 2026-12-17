@@ -4,8 +4,8 @@ marketplace: uzum
 kind: article
 path: /2.seller-requirements/
 source: "https://seller.uzum.uz/manual/2.seller-requirements/"
-fetched_at: "2026-09-30T07:25:25Z"
-content_sha: 59596f9c97b6b12d
+fetched_at: "2026-12-17T02:49:44Z"
+content_sha: 46515499d6c1e451
 ---
 
 # 2. Требования к товарам и поставщикам
@@ -360,7 +360,7 @@ content_sha: 59596f9c97b6b12d
 
 Для некоторых брендов предусмотрен дополнительный процесс авторизации. Она позволяет отображать корректный фильтр по брендам. В свою очередь, это улучшает доверие покупателей к маркетплейсу, увеличивает лояльность клиентов и защищает бренд-репутацию. Список брендов авторизации доступен по [ссылке](https://docs.google.com/document/d/1l3wAYhhixYbNzcF4DYVtp_QmmqzoHmSRPIuB9jYgrec/edit?usp=sharing). Список брендов может периодически обновляться.
 
-Для получения прав на продажу брендов авторизации пройдите по [ссылке](https://docs.google.com/forms/d/e/1FAIpQLScDastehH4Wo5PsshfTid7Afohgb97s-e1wcF0mZrkbvPtSMQ/viewform) для заполнения соответствующей формы.
+Для получения прав на продажу брендов авторизации пройдите по [ссылке](https://docs.google.com/forms/d/e/1FAIpQLSct9JLByF-1zUtRtm2_OtFxAPPd-Dl9TJNQyyfex1fLGUWfYA/viewform) для заполнения соответствующей формы.
 
 Для добавления вашего бренда в список брендов авторизации необходимо предоставить в [Бизнес поддержку](https://telegram.me/umarket_business_bot) сертификат о регистрации товарного знака (ТЗ) или торговой марки (ТМ) в узбекской системе интеллектуальной собственности.
 

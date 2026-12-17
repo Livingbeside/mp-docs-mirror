@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/warehouses/table-klastery
 source: "https://seller-edu.ozon.ru/libra/fbo/warehouses/table-klastery"
-updated: "2026-12-11 14:18:34"
+updated: "2026-12-16 13:05:52"
 doc_id: 690
-fetched_at: "2026-12-12T02:48:26Z"
-content_sha: 847613cc32c92e27
+fetched_at: "2026-12-17T02:42:58Z"
+content_sha: b8c76ad8bf6f8d2f
 ---
 
 # Кластеры доставки
@@ -163,6 +163,8 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 Калининград МРФЦ
 
 Краснодар
+
+Адлер РФЦ
 
 Адыгейск РФЦ
 

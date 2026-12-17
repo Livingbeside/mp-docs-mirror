@@ -191,6 +191,13 @@
           "title": "NotAcceptable"
         }
       },
+      "PassValidationError": {
+        "description": "Данные пропуска не прошли проверку. Например, истёк срок действия пропуска",
+        "value": {
+          "code": "PassValidationError",
+          "message": "the pass is expired, incorrect pass_date_valid_to"
+        }
+      },
       "Response403TokenCategory": {
         "description": "Неверная категория токена",
         "value": {
@@ -367,12 +374,6 @@
               "supplyId": "WB-GI-600"
             }
           ]
-        }
-      },
-      "WarehouseNameInvalid": {
-        "value": {
-          "code": "WarehouseNameInvalid",
-          "message": "Некорректное имя склада"
         }
       },
       "WaybillRequired": {
@@ -7024,11 +7025,17 @@
             "content": {
               "application/json": {
                 "examples": {
+                  "IncorrectParameter": {
+                    "$ref": "#/components/examples/IncorrectParameter"
+                  },
+                  "IncorrectRequest": {
+                    "$ref": "#/components/examples/IncorrectRequest"
+                  },
                   "IncorrectRequestBody": {
                     "$ref": "#/components/examples/IncorrectRequestBody"
                   },
-                  "WarehouseNameInvalid": {
-                    "$ref": "#/components/examples/WarehouseNameInvalid"
+                  "PassValidationError": {
+                    "$ref": "#/components/examples/PassValidationError"
                   }
                 },
                 "schema": {

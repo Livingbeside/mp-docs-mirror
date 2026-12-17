@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 1d39235abe41ddd0
+content_sha: 1488d4db56bc3af8
 ---
 
 # Установка общих цен и цен в отдельных магазинах
@@ -71,7 +71,7 @@ content_sha: 1d39235abe41ddd0
     - `offerId` — string **обязательный**. Ваш SKU — идентификатор товара в вашей системе. Правила использования SKU: * У каждого товара SKU должен быть свой. * Уже заданный SKU нельзя освободить и использовать заново для другого товара. Каждый товар должен получать новый идентификатор, до того никогда не использовавшийся в вашем каталоге. SKU товара можно изменить в кабинете продавца на Маркете. О том, как это сделать, читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/assortment/operations/edit-sku). {% note warning %} Пробельные символы в начале и конце значения автоматически удаляются. Например, `" SKU123 "` и `"SKU123"` будут обработаны как одинаковые значения. {% endnote %} [Что такое SKU и как его назначать](https://yandex.ru/support/marketplace/assortment/add/index.html#fields)
     - `campaignId` — integer<int64>. Магазин из отклоненного элемента запроса. Не возвращается для общей цены.
     - `errors` — array[object] **обязательный**. Причины отклонения элемента.
-      - `code` — string (INVALID_FEED_ID, INVALID_WAREHOUSE_ID, GROUPED_WAREHOUSE, DUPLICATE_OFFER, INVALID_TTL, INVALID_COMMENT, LIMIT_EXCEEDED, NON_POSITIVE_LIMIT, REQUEST_LIMIT_EXCEEDED, INVALID_OFFER_ID, MISSING_OFFER_ID, MISSING_OFFER…) **обязательный**. Код ошибки.
+      - `code` — string (INVALID_FEED_ID, INVALID_WAREHOUSE_ID, GROUPED_WAREHOUSE, DUPLICATE_OFFER, DUPLICATE_OFFER_ID, INVALID_TTL, INVALID_COMMENT, LIMIT_EXCEEDED, METHOD_FAILURE, NON_POSITIVE_LIMIT, REQUEST_LIMIT_EXCEEDED, INVALID_OFFER_ID…) **обязательный**. Код ошибки.
       - `message` — string. Описание ошибки.
 
 **400** — Запрос содержит неправильные данные. [Подробнее об ошибке](../../concepts/error-codes.md#400)
