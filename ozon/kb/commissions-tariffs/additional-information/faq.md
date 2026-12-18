@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/additional-information/faq
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/additional-information/faq"
-updated: "2026-12-11 13:15:57"
+updated: "2026-12-17 08:19:40"
 doc_id: 687
-fetched_at: "2026-12-12T02:48:26Z"
-content_sha: 0236e8031ad03dfc
+fetched_at: "2026-12-18T03:17:51Z"
+content_sha: 7f979767d6661dc9
 ---
 
 # Вопросы и ответы о начислениях
@@ -17,6 +17,8 @@ _Главная / Комиссии и тарифы / Дополнительны�
 Как рассчитывается стоимость доставки, где посмотреть объёмный вес, как оплачиваются отправления разных габаритов и другие вопросы
 
 На этой странице собрали ответы только на самые популярные вопросы. Больше информации в разделе [«Комиссии и тарифы»](/commissions-tariffs).
+
+# Вебинар «Новые правила расчётов Ozon»
 
 # Вебинар «Новая тарификация логистики»
 

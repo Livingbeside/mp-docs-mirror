@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-byuers/otzyvy/sbor-otzyvov/otzyvy-za-bally/upravlenie-otzyvy-za-baly
 source: "https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy/sbor-otzyvov/otzyvy-za-bally/upravlenie-otzyvy-za-baly"
-updated: "2026-11-05 14:56:46"
+updated: "2026-12-17 12:46:10"
 doc_id: 19744
-fetched_at: "2026-11-06T06:05:06Z"
-content_sha: c2b5855a9b044f6a
+fetched_at: "2026-12-18T03:17:52Z"
+content_sha: fe9b287e77eeb70e
 ---
 
 # Редактирование и отключение ускоренного сбора отзывов
@@ -15,6 +15,10 @@ content_sha: c2b5855a9b044f6a
 _Главная / Работа с покупателями / Отзывы / Инструменты сбора отзывов / Ускоренный сбор отзывов_
 
 Как изменить настройки сбора отзывов или отключить кампанию
+
+Если ваш баланс стал отрицательным, можем приостановить сбор отзывов и перевести ваши кампании в статус **Заблокирована**. Добавить товары или запустить новую кампанию не получится.
+
+Пополните баланс, чтобы вернуть доступ к инструменту. [Как пополнить баланс](https://seller-edu.ozon.ru/finances-documents/calculations-documents/work-with-finance#как-пополнить-баланс)
 
 Рассказываем, как изменить настройки сбора отзывов в инструменте **Ускоренный сбор отзывов**. Подробнее о том, что это такое и какие типы кампаний есть в инструменте, можно узнать в [статье](https://seller-edu.ozon.ru/work-with-byuers/otzyvy-za-bally/chto-takoe-otzyvy-za-baly).
 
@@ -87,7 +91,7 @@ _Главная / Работа с покупателями / Отзывы / Ин
 
 # Как отключить ускоренный сбор отзывов
 
-Можем приостановить кампании по сбору отзывов и закрыть доступ к сборам в мобильном приложении, если ваш баланс стал отрицательным. Пополните баланс, чтобы продолжить сбор. [Как пополнить баланс](https://seller-edu.ozon.ru/libra/finances-documents/calculations-documents/work-with-finance#%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81-%D0%BD%D0%B0-%D1%81%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F)
+Можем приостановить кампании по сбору отзывов, если ваш баланс стал отрицательным. Пополните баланс, чтобы продолжить сбор. [Как пополнить баланс](https://seller-edu.ozon.ru/finances-documents/calculations-documents/work-with-finance#как-пополнить-баланс)
 
 1. Перейдите на страницу **[Товары → Ускоренный сбор отзывов](https://seller.ozon.ru/app/reviews/promotions)**.
 2. Отключите кампанию любым из способов:

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/reference-goods/display-of-goods
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/reference-goods/display-of-goods"
-updated: "2026-10-12 10:33:15"
+updated: "2026-12-17 12:55:17"
 doc_id: 1137
-fetched_at: "2026-10-13T02:20:21Z"
-content_sha: fafd09975c776a9d
+fetched_at: "2026-12-18T03:17:51Z"
+content_sha: c0452236407885f8
 ---
 
 # Отображение товаров на Ozon
@@ -147,7 +147,7 @@ _Главная / Работа с товарами / Как создать пр�
 
 В некоторых случаях там же отобразим сумму доплаты:
 
-для красной кнопки — если мы сделали дополнительную скидку только на товар с обычной доставкой. [Подробнее о баллах за скидки](/finances-documents/additional-information/bally-za-skidki)
+для красной кнопки — если мы сделали дополнительную скидку только на товар с обычной доставкой;
 
 для синей кнопки — если ваш товар находится на складе в одном кластере, а покупатель оформляет заказ в другой. [Подробнее о региональных коэффициентах](/work-with-goods/rabota-s-tsenami/regional-price)
 
