@@ -2,8 +2,8 @@
 title: Типы ошибок и что с ними делать
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md"
-fetched_at: "2026-12-17T02:45:43Z"
-content_sha: 671f3eafe262bce3
+fetched_at: "2026-12-18T02:52:17Z"
+content_sha: 9b7574ff164dc256
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22706419
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22706419
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
 
 # Типы ошибок и что с ними делать
 
@@ -287,6 +287,8 @@ alternate:
 ||**Duplicate offerId='offerId' at positions 'positions'** | Переданы дублирующиеся товары. | Обеспечьте уникальность товаров в передаваемом списке. | [POST v2/campaigns/{campaignId}/hidden-offers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/hidden-offers/addHiddenOffers.md) ||
 
 ||**Offer at index 'index' cannot have parameter 'fieldName' deleted and set at the same time** | Можно передать либо значение параметра в `deleteParameters`, либо соответствующий параметр в `UpdateOfferDTO`. | Чтобы удалить ранее переданный параметр, укажите его значение в `deleteParameters` и не передавайте в `UpdateOfferDTO`.<br><br>Если хотите установить новое значение параметра, передайте его в `UpdateOfferDTO` и не указывайте в `deleteParameters`. | [POST v2/businesses/{businessId}/offer-mappings/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/updateOfferMappings.md) ||
+
+||**Offer at index 'index' should not have empty value of name** | Название товара пустое или состоит только из пробельных символов. | Укажите название товара в `name`. Чтобы сохранить текущее название при обновлении, не передавайте `name`. Затем повторите весь запрос. | [POST v2/businesses/{businessId}/offer-mappings/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/updateOfferMappings.md) ||
 
 ||**Offer at index 'index' should not have empty values in list of 'fieldName'** | Товар не должен содержать пустые значения в списке. | Удалите пустые элементы из списка 'fieldName' или замените их валидными значениями. | [POST v2/businesses/{businessId}/offer-mappings/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/updateOfferMappings.md) ||
 

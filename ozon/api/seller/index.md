@@ -2,9 +2,9 @@
 title: Документация Ozon Seller API — все методы
 api: ozon-seller
 spec_version: 2.1
-operations: 500
+operations: 498
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: b0f5fa827e604a87
+content_sha: 4aa8e8218472434f
 ---
 
 # Документация Ozon Seller API
@@ -22,7 +22,7 @@ content_sha: b0f5fa827e604a87
 
 [](https://dev.ozon.ru/event/223-Obnovleniia-vitriny-Servisy-dlia-biznesa/)
 
-Версия спеки: `2.1` · методов: **500** · разделов справки: **29**
+Версия спеки: `2.1` · методов: **498** · разделов справки: **29**
 
 Источник: https://docs.ozon.ru/api/seller/
 
@@ -279,8 +279,6 @@ content_sha: b0f5fa827e604a87
 | `POST` | `/v1/product/prices/details` | Premium | [Получить подробную информацию о ценах товаров](premium/post-v1-product-prices-details.md) |
 | `POST` | `/v1/product/rating-by-sku` | ProductAPI | [Получить контент-рейтинг товаров по SKU](productapi/post-v1-product-rating-by-sku.md) |
 | `POST` | `/v1/product/related-sku/get` | ProductAPI | [Получить связанные SKU](productapi/post-v1-product-related-sku-get.md) |
-| `POST` | `/v1/product/stairway-discount/by-quantity/get` | BetaMethod | [Получить информацию о скидке от количества](betamethod/post-v1-product-stairway-discount-by-quantity-get.md) |
-| `POST` | `/v1/product/stairway-discount/by-quantity/set` | BetaMethod | [Управлять скидкой от количества](betamethod/post-v1-product-stairway-discount-by-quantity-set.md) |
 | `POST` | `/v1/product/unarchive` | ProductAPI | [Вернуть товар из архива](productapi/post-v1-product-unarchive.md) |
 | `POST` | `/v1/product/update/discount` | Prices&StocksAPI | [Установить скидку на уценённый товар](prices-stocksapi/post-v1-product-update-discount.md) |
 | `POST` | `/v1/product/update/offer-id` | ProductAPI | [Изменить артикулы товаров из системы продавца](productapi/post-v1-product-update-offer-id.md) |

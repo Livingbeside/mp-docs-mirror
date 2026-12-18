@@ -2,8 +2,8 @@
 title: Добавление и редактирование товаров
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/assortment-add-goods.md"
-fetched_at: "2026-12-17T02:45:51Z"
-content_sha: f6a421ff789ad3be
+fetched_at: "2026-12-18T02:52:22Z"
+content_sha: b533371e253b6d2b
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/assortment-add-goods.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22706419
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22706419
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
 
 # Добавление и редактирование товаров
 
@@ -232,7 +232,9 @@ sequenceDiagram
 
 Можно передать сразу несколько значений.
 
-Для параметров с типом `string` также можно передать пустое значение.
+Для параметров с типом `string`, кроме `name`, также можно передать пустое значение.
+
+Чтобы сохранить текущее название товара, не передавайте `name`. Если передать пустую строку или строку из одних пробельных символов, Маркет отклонит весь запрос.
 
 
 ## Объединить товары на карточке {#combine-variants}

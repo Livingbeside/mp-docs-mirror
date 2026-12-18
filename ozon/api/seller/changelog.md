@@ -5,12 +5,18 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: df8346f754496c33
+content_sha: e705f94310e0438f
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 17 декабря 2026
+
+| Метод | Изменение |
+|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| /v1/product/stairway-discount/by-quantity/get <br> /v1/product/stairway-discount/by-quantity/set | Инструмент «Скидка от количества» отключён, удалили методы из документации. |
 
 ## 14 декабря 2026
 
@@ -980,8 +986,8 @@ content_sha: df8346f754496c33
 | [/v1/report/marked-products-sales/create](#operation/CreateCompanyMarkedProductsSalesReport) | Пометили обязательными параметры `date.from` и `date.to` в запросе метода. |
 | [/v1/finance/document-b2b-sales](#operation/ReportAPI_CreateDocumentB2BSalesReport)<br>[/v1/finance/document-b2b-sales/json](#operation/ReportAPI_CreateDocumentB2BSalesJSONReport)<br>[/v1/finance/mutual-settlement](#operation/ReportAPI_CreateMutualSettlementReport) | Пометили обязательным параметр `date` в запросе методов. |
 | [/v1/product/info/wrong-volume](#operation/ProductAPI_ProductInfoWrongVolume)<br>/v1/product/quant/list<br>[/v1/warehouse/fbs/pickup/history/list](#operation/WarehouseFbsPickUpHistoryList) | Пометили обязательным параметр `limit` в запросе методов. |
-| [/v1/product/stairway-discount/by-quantity/set](#operation/ProductAPI_SetProductStairwayDiscountByQuantity) | Пометили обязательными параметры `stairways`, `stairways.enabled`, `stairways.sku`, `stairways.stairway`, `stairways.stairway.steps`, `stairways.stairway.steps.discount`, `stairways.stairway.steps.quantity` и `stairways.stairway.steps.step` в запросе метода. |
-| [/v1/product/stairway-discount/by-quantity/get](#operation/ProductAPI_GetProductStairwayDiscountByQuantity)<br>[/v1/product/placement-zone/info](#operation/ProductAPI_GetProductPlacementZoneInfo)<br>[/v1/product/prices/details](#operation/ProductPricesDetails) | Пометили обязательным параметр `skus` в запросе методов. |
+| /v1/product/stairway-discount/by-quantity/set | Пометили обязательными параметры `stairways`, `stairways.enabled`, `stairways.sku`, `stairways.stairway`, `stairways.stairway.steps`, `stairways.stairway.steps.discount`, `stairways.stairway.steps.quantity` и `stairways.stairway.steps.step` в запросе метода. |
+| /v1/product/stairway-discount/by-quantity/get<br>[/v1/product/placement-zone/info](#operation/ProductAPI_GetProductPlacementZoneInfo)<br>[/v1/product/prices/details](#operation/ProductPricesDetails) | Пометили обязательным параметр `skus` в запросе методов. |
 | [/v2/draft/supply/create](#operation/DraftSupplyCreate) | Пометили обязательными параметры `timeslot`, `timeslot.from_in_timezone` и `timeslot.to_in_timezone` в запросе метода. |
 | [/v1/warehouse/fbs/update](#operation/UpdateWarehouseFBS) | Пометили обязательным параметр `address_coordinates` в запросе метода. |
 | [/v1/warehouse/fbs/pickup/courier/create](#operation/WarehouseFbsPickUpCourierCreate)<br>[/v1/warehouse/fbs/pickup/courier/cancel](#operation/WarehouseFbsPickUpCourierCancel) | Пометили обязательным параметр `warehouse_id` в запросе методов. |
@@ -1386,10 +1392,10 @@ content_sha: df8346f754496c33
 ## 17 октября 2025
 
 | Метод | Изменение |
-|------------------------------------------------------------------------------------------------------------------------------|----------------------------|
+|----------------------------------------------------------------------------------------------------------------------------|----------------------------|
 | /v1/draft/create<br>/v1/draft/create/info | Обновили описание методов. |
-| [/v1/product/stairway-discount/by-quantity/set](#operation/ProductAPI_SetProductStairwayDiscountByQuantity) | Добавили бета-метод для управления скидкой от количества товаров. |
-| [/v1/product/stairway-discount/by-quantity/get](#operation/ProductAPI_GetProductStairwayDiscountByQuantity) | Добавили бета-метод для получения информации о скидке от количества товаров. |
+| /v1/product/stairway-discount/by-quantity/set | Добавили бета-метод для управления скидкой от количества товаров. |
+| /v1/product/stairway-discount/by-quantity/get | Добавили бета-метод для получения информации о скидке от количества товаров. |
 | /v2/supply-order/list | Обновили описание параметра `filter.states` в запросе метода. |
 | /v2/supply-order/get | Обновили описание параметра `order.state` в ответе метода. |
 
