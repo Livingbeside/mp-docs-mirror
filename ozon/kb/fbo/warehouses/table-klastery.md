@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/warehouses/table-klastery
 source: "https://seller-edu.ozon.ru/libra/fbo/warehouses/table-klastery"
-updated: "2026-12-16 13:05:52"
+updated: "2026-12-18 15:29:47"
 doc_id: 690
-fetched_at: "2026-12-17T02:42:58Z"
-content_sha: b8c76ad8bf6f8d2f
+fetched_at: "2026-12-19T02:50:23Z"
+content_sha: 176ed67634171ed8
 ---
 
 # Кластеры доставки
@@ -145,6 +145,8 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 Екатеринбург РФЦ Ювелирный
 
 Екатеринбург РФЦ Негабарит
+
+Патруши РФЦ
 
 Челябинск РФЦ
 

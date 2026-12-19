@@ -3,17 +3,23 @@ title: Обновления Seller API
 marketplace: ozon
 kind: changelog
 chat_type: SELLER_API_UPDATES
-messages: 38
+messages: 39
 source: "https://api-seller.ozon.ru/v3/chat/history (OAuth через fbs-hub)"
-fetched_at: "2026-12-11T02:37:45Z"
-content_sha: fb80856ebea9e195
+fetched_at: "2026-12-19T02:50:39Z"
+content_sha: 2ed5b4853f61d28c
 ---
 
 # Обновления Seller API
 
 _обновления самого API_
 
-Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 38.
+Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 39.
+
+## 2026-12-18 09:14:12
+
+**Упрощенный процесс сборки отправлений с обязательной маркировкой без печати этикетки**  
+В Seller API реализован новый процесс работы с отправлениями, содержащими товары с обязательной маркировкой, позволяющий выполнять сборку без печати этикетки.  
+[Подробнее по ссылке](https://dev.ozon.ru/news/847-Uproschennyi-protsess-sborki-otpravlenii-s-obiazatelnoi-markirovkoi-bez-pechati-etiketki/)
 
 ## 2026-12-10 14:32:45
 

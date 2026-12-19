@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/advertising-of-goods/oplata-za-zakaz/morkovsk
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/oplata-za-zakaz/morkovsk"
-updated: "2026-12-01 15:36:56"
+updated: "2026-12-18 11:55:33"
 doc_id: 34530
-fetched_at: "2026-12-02T02:48:41Z"
-content_sha: b45d49d3bed4c14a
+fetched_at: "2026-12-19T02:50:24Z"
+content_sha: 10fb273e2b18b327
 ---
 
 # Акция «Морковск» для товаров, которые продвигаете в «Оплате за заказ»
@@ -45,7 +45,7 @@ _Главная / Продвижение / Продвижение товаров
 ## Подключить для выбранных товаров
 
 1. Откройте **[Продвижение → Оплата за заказ](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**[ ](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**[→ Выбранные товары](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**.
-2. Напротив товара, у которого включено продвижение в «Оплате за заказ», нажмите  под переключателем.
+2. У товара, у которого включено продвижение в «Оплате за заказ», в столбце **Морковск** нажмите .
 
 ## Подключить для всех товаров
 
@@ -65,7 +65,7 @@ _Главная / Продвижение / Продвижение товаров
 Если вы хотите завершить участие в акции «Морковск», удалите из неё свои товары:
 
 1. Откройте **[Продвижение → Оплата за заказ](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**[ ](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**[→ Выбранные товары](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**.
-2. Нажмите  под переключателем у нужного товара.
+2. В столбце **Морковск** у** **нужного товара нажмите .
 
 ## Отключить для всех товаров
 

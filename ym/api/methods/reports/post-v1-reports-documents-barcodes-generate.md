@@ -11,7 +11,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 8e3a445708ea268b
+content_sha: ffd644ccbb4fccfe
 ---
 
 # Получение файла со штрихкодами
@@ -24,7 +24,7 @@ content_sha: 8e3a445708ea268b
 
 Файл не получится сгенерировать, если в нем будет более 1 500 штрихкодов.
 
-Узнать статус генерации и получить ссылку на готовый файл можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый файл можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 **Пошаговые инструкции**
 

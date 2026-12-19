@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: d4de481a75307b34
+content_sha: 4613e7e5abb4cd84
 ---
 
 # Детальная информация по заказам
@@ -131,7 +131,7 @@ content_sha: d4de481a75307b34
         - `id` — string. Номер платежного поручения.
         - `date` — string<date>. Дата платежного поручения. Формат даты: `ГГГГ‑ММ‑ДД`.
     - `commissions` — array[object] **обязательный**. Информация о стоимости услуг.
-      - `type` — string (FEE, FULFILLMENT, LOYALTY_PARTICIPATION_FEE, AUCTION_PROMOTION, INSTALLMENT, DELIVERY_TO_CUSTOMER, EXPRESS_DELIVERY_TO_CUSTOMER, AGENCY, AGENCY_COMMISSION_3PL, PAYMENT_TRANSFER, RETURNED_ORDERS_STORAGE, SORTING…). Услуга.
+      - `type` — string (FEE, FULFILLMENT, LOYALTY_PARTICIPATION_FEE, AUCTION_PROMOTION, INSTALLMENT, DELIVERY_TO_CUSTOMER, DELIVERY_TO_BUSINESS_CUSTOMER, EXPRESS_DELIVERY_TO_CUSTOMER, AGENCY, AGENCY_COMMISSION_3PL, PAYMENT_TRANSFER, RETURNED_ORDERS_STORAGE…). Услуга.
       - `actual` — number. Сумма начисления или корректировки. Корректировки размещения услуг магазина (`SHOP_SERVICE_PLACEMENT`) возвращаются отдельными элементами и могут быть отрицательными. Точность — два знака после запятой.
     - `subsidies` — array[object]. Начисление баллов, которые используются для уменьшения стоимости размещения, и их списание в случае невыкупа или возврата.
       - `operationType` — string (ACCRUAL, DEDUCTION) **обязательный**. Тип операции c баллами, которые используются для уменьшения стоимости размещения.

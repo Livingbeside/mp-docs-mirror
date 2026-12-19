@@ -2,8 +2,8 @@
 title: Как получать отчеты и документы
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/reports.md"
-fetched_at: "2026-12-18T02:52:30Z"
-content_sha: da1da24bcb2012d2
+fetched_at: "2026-12-19T02:53:14Z"
+content_sha: 7f7ab5a458688f40
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/reports.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
 
 # Как получать отчеты и документы
 
@@ -63,15 +63,15 @@ sequenceDiagram
       rect rgb(251, 243, 232)
         note right of Merchant: Необязательный шаг
         note right of Merchant: Проверка статуса генерации
-        Merchant ->> Market: GET v2/reports/info/<report_id>
-        Market -->> Merchant: OK: статус и сколько времени займет<br>(status + estimatedGenerationTime).
+        Merchant ->> Market: POST v3/businesses/{businessId}/reports/info<br>Идентификаторы в массиве reportIds
+        Market -->> Merchant: OK: найдите элемент result.reports по reportId.<br>Статус — report.status, время — report.estimatedGenerationTime.
       end
     end
 
     rect rgb(251, 243, 232)
         note right of Merchant: Получение готового отчета или документа, когда прошло время, указанное в estimatedGenerationTime
-        Merchant ->> Market: GET v2/reports/info/<report_id>
-        Market -->> Merchant: OK: статус и ссылка.<br>Если удалось сгенерировать — status = DONE + file.<br>Если генерация завершилась ошибкой — status = FAILED или status = NODATA.
+        Merchant ->> Market: POST v3/businesses/{businessId}/reports/info<br>Идентификаторы в массиве reportIds
+        Market -->> Merchant: OK: найдите элемент result.reports по reportId.<br>report.status = DONE — генерация завершена.<br>Ссылка — report.file, если поле присутствует.<br>Ошибка генерации — report.status = FAILED.<br>Нет данных — report.subStatus = NO_DATA.
     end
 ```
 <!-- endsource: ru/_includes/mermaid/reports.md -->
@@ -120,10 +120,22 @@ sequenceDiagram
 
 ## Как узнать, что отчет или документ готов {#status}
 
-Сделайте запрос [GET v2/reports/info/{reportId}](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getReportInfo.md).
+Сделайте запрос [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md).
 
-Вы получите статус генерации отчета или документа и примерное время, оставшееся до завершения генерации.
+Передайте полученные при запуске генерации идентификаторы в массиве `reportIds` в теле запроса. Для отчетов рекламодателя добавьте query-параметр `sourceType=ADVERTISER`.
+
+В ответе вы получите статус генерации и ее ожидаемую продолжительность, если она известна.
 
 ## Как получить готовый отчет или документ {#get}
 
-После того как время на генерацию закончится, повторите запрос [GET v2/reports/info/{reportId}](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getReportInfo.md).<br><br>Если отчет или документ удалось сгенерировать, вы получите ссылку на его скачивание.<br><br>{% note warning "Срок действия ссылки" %}<br><br>Ссылка актуальна **60 минут** с момента получения ответа. При каждом запросе `GET /v2/reports/info/{reportId}` генерируется новая подписанная ссылка, срок действия которой ограничен.<br><br>**Рекомендация для интеграций:** сразу после получения ссылки скачайте отчет и сохраните его у себя. Не сохраняйте ссылку для последующего использования — она станет недействительной после истечения срока действия.<br><br>{% endnote %}
+Повторите запрос [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md), когда пройдет ожидаемое время генерации.
+
+Найдите нужный элемент в `result.reports` по полю `reportId`. Если `report.status` равен `DONE` и поле `report.file` присутствует, скачайте отчет или документ по этой ссылке.
+
+{% note warning "Срок действия ссылки" %}
+
+Ссылка актуальна **60 минут** с момента получения ответа, в котором она передана. При повторном получении ссылки Маркет выдает новую подписанную ссылку.
+
+**Рекомендация для интеграций:** сразу после получения ссылки скачайте отчет и сохраните его у себя. Не сохраняйте ссылку для последующего использования — она станет недействительной после истечения срока действия.
+
+{% endnote %}

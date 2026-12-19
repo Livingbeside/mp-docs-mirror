@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-byuers/crm/sozdanie-rassylki-i-bannera-v-crm
 source: "https://seller-edu.ozon.ru/libra/work-with-byuers/crm/sozdanie-rassylki-i-bannera-v-crm"
-updated: "2026-12-03 08:09:51"
+updated: "2026-12-18 08:43:36"
 doc_id: 23577
-fetched_at: "2026-12-04T02:44:16Z"
-content_sha: fc2e2bb4133c7b3a
+fetched_at: "2026-12-19T02:50:23Z"
+content_sha: ff813a6e9a8f8a2c
 ---
 
 # Создание рассылки или баннера в разделе «Покупатели»
@@ -117,8 +117,6 @@ _Главная / Работа с покупателями / Покупател�
 1. Выберите **Скидка**.
 2. Добавьте одну [из своих акций](/ceny-i-akcii/akcii-skidki-i-kupony/my-promo), которая действует на всех покупателей:
   скидка по промокоду, который виден на всех страницах Ozon;
-  
-  скидка от суммы заказа;
   
   беспроцентная рассрочка.
 3. Нажмите **Далее**.

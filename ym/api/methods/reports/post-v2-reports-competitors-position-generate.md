@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: e67fc510d2e3ebec
+content_sha: 3452e6fd5cafcc04
 ---
 
 # Отчет «Конкурентная позиция»
@@ -24,7 +24,7 @@ content_sha: e67fc510d2e3ebec
 
 Запускает генерацию отчета «Конкурентная позиция» за заданный период. [Что это за отчет](https://yandex.ru/support2/marketplace/ru/analytics/competitors.html)
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% note info "Значение -1 в отчете" %}
 

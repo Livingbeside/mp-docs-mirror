@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 8fc10b6e20970bab
+content_sha: 6204fbc7029c6d40
 ---
 
 # Закрывающие документы
@@ -50,7 +50,7 @@ content_sha: 8fc10b6e20970bab
 
 {% endcut %}
 
-Узнать статус генерации и получить ссылку на архив можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на архив можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 **Пошаговые инструкции**
 

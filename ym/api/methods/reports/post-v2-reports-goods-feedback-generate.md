@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 3fbe2fdcf6401e9d
+content_sha: f154c50bb4f618cb
 ---
 
 # Отчет по отзывам о товарах
@@ -24,7 +24,7 @@ content_sha: 3fbe2fdcf6401e9d
 
 Запускает генерацию отчета по отзывам о товарах. [Что это за отчет](https://yandex.ru/support/marketplace/ru/marketing/plus-reviews#stat)
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports](../../_auto/reports/paid_opinion_models/paid_opinion_models.md) %}
 

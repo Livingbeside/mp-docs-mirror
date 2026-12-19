@@ -9,7 +9,7 @@ tags:
 spec_version: dbs
 source: "https://dev.wildberries.ru/docs/openapi/dbs"
 deprecated: false
-content_sha: 8f4e88b9fcc62558
+content_sha: b904a656ba8e9b8a
 ---
 
 # Получить список новых сборочных заданий
@@ -39,7 +39,7 @@ content_sha: 8f4e88b9fcc62558
   - `requiredMeta` — array[string] **обязательный**. Список идентификаторов маркировки, доступных для сборочного задания. [Указывать IMEI](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaImei) обязательно для [предмета](./item-management#tag/categoriesSubcategoriesAndCharacteristics/operation/getV2ObjectAll) `Смартфоны`, `"subjectId":515`
   - `comment` — string **обязательный**. Комментарий покупателя
   - `options` — object **обязательный**. Опции заказа
-    - `isB2b` — boolean **обязательный**. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
+    - `isB2B` — boolean **обязательный**. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
   - `address` — object **обязательный**. Адрес покупателя для доставки. При доставке заказов в ПВЗ указан адрес ПВЗ
     - `fullAddress` — string. Адрес доставки
     - `longitude` — number<float64>. Долгота

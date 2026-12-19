@@ -10,7 +10,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 1b1c04cd1605f898
+content_sha: 76a7edead39a41e3
 ---
 
 # Получение листа сборки
@@ -23,7 +23,7 @@ content_sha: 1b1c04cd1605f898
 
 Чтобы на в листе сборки отображался внешний идентификатор заказа, передайте его в методе [POST v2/campaigns/{campaignId}/orders/{orderId}/external-id](../../reference/orders/updateExternalOrderId.md).
 
-Узнать статус генерации и получить ссылку на готовый документ можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый документ можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 **Пошаговые инструкции**
 

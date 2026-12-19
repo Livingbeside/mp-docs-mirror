@@ -9,7 +9,7 @@ tags:
 spec_version: dbs
 source: "https://dev.wildberries.ru/docs/openapi/dbs"
 deprecated: false
-content_sha: 5b0191f99601b9e4
+content_sha: 53dea0a375e8c92b
 ---
 
 # Закрепить номера ДТ за сборочными заданиями
@@ -21,7 +21,7 @@ content_sha: 5b0191f99601b9e4
 Метод обновляет номера ДТ — деклараций на товары — и коды стран происхождения товаров в [идентификаторах маркировки сборочных заданий](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaDetails). У одного сборочного задания может быть только один номер ДТ. 
 
 Закрепить номер ДТ можно, только если выполняются все условия:
- - сборочное задание имеет признак B2B-продажи — `"isB2b":true` в ответе метода [получения новых сборочных заданий](./dbs#tag/dbsAssemblyOrders/operation/getV3DbsOrdersNew)
+ - сборочное задание имеет признак B2B-продажи — `"isB2B":true` в ответе метода [получения новых сборочных заданий](./dbs#tag/dbsAssemblyOrders/operation/getV3DbsOrdersNew)
  - сборочное задание находится в [статусах](./dbs#tag/dbsAssemblyOrders/operation/postV3DbsOrdersStatusInfo) `confirm` или `deliver`
  - поле `customsDeclaration` есть в [идентификаторах маркировки сборочных заданий](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaDetails)
 
@@ -42,7 +42,7 @@ content_sha: 5b0191f99601b9e4
 - `orders` — array[object] **обязательный**
   - `customsDeclaration` — string **обязательный**. Номер ДТ
   - `orderId` — integer **обязательный**. ID сборочного задания
-  - `originCountryCode` — string **обязательный**. Числовой код страны происхождения товара из [Общероссийского классификатора стран мира](https://esnsi.gosuslugi.ru/classifiers/16269). Необходимо указывать только для сборочных заданий с признаком B2B-продажи `"isB2b":true`
+  - `originCountryCode` — string **обязательный**. Числовой код страны происхождения товара из [Общероссийского классификатора стран мира](https://esnsi.gosuslugi.ru/classifiers/16269). Необходимо указывать только для сборочных заданий с признаком B2B-продажи `"isB2B":true`
 
 ## Ответы
 
@@ -52,7 +52,7 @@ content_sha: 5b0191f99601b9e4
 - `results` — array[object] **обязательный**
   - `errors` — array[object]. Детали ошибки
     - `code` — integer **обязательный**. Код ошибки: - `404` - `409` - `400`
-    - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено - `StatusMismatch` — операция невозможна для этого статуса сборочного задания - `ImeiIsNotFilled` — не заполнен IMEI - `OrderNotB2B` — операция доступна только для сборочных заданий с признаком B2B-продажи `"isB2b":true` - `InvalidOriginCountryCode` — некорректный код страны происхождения товара
+    - `detail` — string **обязательный**. - `NotFound` — сборочное задание не найдено - `StatusMismatch` — операция невозможна для этого статуса сборочного задания - `ImeiIsNotFilled` — не заполнен IMEI - `OrderNotB2B` — операция доступна только для сборочных заданий с признаком B2B-продажи `"isB2B":true` - `InvalidOriginCountryCode` — некорректный код страны происхождения товара
   - `isError` — boolean **обязательный**. Есть ли ошибки
   - `orderId` — integer **обязательный**. ID сборочного задания с успешно обновлёнными данными
 

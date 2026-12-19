@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/advertising-of-goods/oplata-za-zakaz/rezultaty-oplata-za-zakaz
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/oplata-za-zakaz/rezultaty-oplata-za-zakaz"
-updated: "2026-11-25 10:27:55"
+updated: "2026-12-18 11:36:04"
 doc_id: 25630
-fetched_at: "2026-11-27T02:44:48Z"
-content_sha: acbef7f359ac07aa
+fetched_at: "2026-12-19T02:50:24Z"
+content_sha: 46dc89d013a44aaf
 ---
 
 # Как посмотреть результаты продвижения в «Оплате за заказ»
@@ -115,7 +115,13 @@ _Главная / Продвижение / Продвижение товаров
 Это можно сделать только при продвижении выбранных товаров.
 
 1. Откройте **[Продвижение → Оплата за заказ → Выбранные товары](https://seller.ozon.ru/app/advertisement/product/cpo/selected)**.
-2. Добавьте товар в избранное, для этого нажмите  у нужной позиции. Чтобы посмотреть список таких товаров, нажмите **Избранное**.
+2. У нужного товара нажмите . Или** ⋮ → Добавить в избранное**.
+
+Чтобы посмотреть список всех избранных товаров, в фильтрах выберите **Дополнительно →** **Избранное**.
+
+Добавить товар в избранное
+
+Посмотреть все избранные товары
 
 # Где показываем расходы по инструменту
 

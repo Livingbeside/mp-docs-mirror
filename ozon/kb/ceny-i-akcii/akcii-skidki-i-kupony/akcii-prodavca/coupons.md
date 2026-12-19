@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ceny-i-akcii/akcii-skidki-i-kupony/akcii-prodavca/coupons
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/akcii-skidki-i-kupony/akcii-prodavca/coupons"
-updated: "2026-11-17 08:10:26.754285"
+updated: "2026-12-18 08:39:45"
 doc_id: 923
-fetched_at: "2026-11-25T05:30:05Z"
-content_sha: 8930828d14f86dfe
+fetched_at: "2026-12-19T02:50:24Z"
+content_sha: 56cd3f08865a5d4d
 ---
 
 # Промокоды
@@ -20,9 +20,9 @@ _Главная / Цены и акции / Акции, скидки и пром�
 
 Если вы создаёте промокод на товары, которые в данный момент участвуют:
 
-в акциях Ozon с механиками [«Скидка»](/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo#скидка), [«Скидка на сток»](/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo#скидка-на-сток), [«Эластичный бустинг»](/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo#эластичныи-бустинг) — скидка по промокоду будет применяться к наименьшей из цен в этих акциях;
+в акциях Ozon с механиками [«Скидка на сток»](/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo#скидка-на-сток), [«Эластичный бустинг»](/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo#эластичныи-бустинг) — скидка по промокоду будет применяться к наименьшей из цен в этих акциях;
 
-в [заявках на скидку](https://seller-edu.ozon.ru/how-to-sell-effectively/loyalty/hochy-skidky), в акциях с механикой [«Скидка от суммы»](/ceny-i-akcii/akcii-skidki-i-kupony/akcii-ozon/promo#скидка-от-суммы) — скидка по промокоду будет суммироваться со скидкой по этим акциям.
+в [заявках на скидку](https://seller-edu.ozon.ru/how-to-sell-effectively/loyalty/hochy-skidky) — скидка по промокоду будет суммироваться со скидкой по заявке.
 
 [Подробнее о товарах, участвующих в нескольких акциях](/how-to-sell-effectively/promo/all-promo-ozon#%D0%BA%D0%B0%D0%BA%D0%B0%D1%8F-%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D1%83%D0%B4%D0%B5%D1%82-%D1%83-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-%D0%B5%D1%81%D0%BB%D0%B8-%D0%BE%D0%BD-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82-%D0%B2-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%B8%D1%85-%D0%B0%D0%BA%D1%86%D0%B8%D1%8F%D1%85)
 

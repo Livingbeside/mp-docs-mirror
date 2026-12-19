@@ -649,7 +649,7 @@
           "options": {
             "description": "Опции заказа",
             "properties": {
-              "isB2b": {
+              "isB2B": {
                 "description": "Признак B2B-продажи:\n  - `false` — не B2B-продажа\n  - `true` — B2B-продажа\n",
                 "type": "boolean"
               }
@@ -695,7 +695,7 @@
           "wbStickerId": {
             "description": "ID стикера. Отображается только для заказов в ПВЗ",
             "example": 123456,
-            "nullable": false,
+            "nullable": true,
             "type": "integer"
           }
         },
@@ -866,13 +866,13 @@
           "options": {
             "description": "Опции заказа",
             "properties": {
-              "isB2b": {
+              "isB2B": {
                 "description": "Признак B2B-продажи:\n  - `false` — не B2B-продажа\n  - `true` — B2B-продажа\n",
                 "type": "boolean"
               }
             },
             "required": [
-              "isB2b"
+              "isB2B"
             ],
             "type": "object"
           },
@@ -926,7 +926,7 @@
           "wbStickerId": {
             "description": "ID стикера. Отображается только для заказов в ПВЗ",
             "example": 123456,
-            "nullable": false,
+            "nullable": true,
             "type": "integer"
           }
         },
@@ -1221,7 +1221,7 @@
             "type": "integer"
           },
           "detail": {
-            "description": "- `NotFound` — сборочное задание не найдено\n- `StatusMismatch` — операция невозможна для этого статуса сборочного задания\n- `ImeiIsNotFilled` — не заполнен IMEI\n- `OrderNotB2B` — операция доступна только для сборочных заданий с признаком B2B-продажи `\"isB2b\":true`\n- `InvalidOriginCountryCode` — некорректный код страны происхождения товара\n",
+            "description": "- `NotFound` — сборочное задание не найдено\n- `StatusMismatch` — операция невозможна для этого статуса сборочного задания\n- `ImeiIsNotFilled` — не заполнен IMEI\n- `OrderNotB2B` — операция доступна только для сборочных заданий с признаком B2B-продажи `\"isB2B\":true`\n- `InvalidOriginCountryCode` — некорректный код страны происхождения товара\n",
             "example": "NotFound",
             "type": "string"
           }
@@ -2129,7 +2129,7 @@
     },
     "/api/marketplace/v3/dbs/orders/meta/customs-declaration": {
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод обновляет номера ДТ — деклараций на товары — и коды стран происхождения товаров в [идентификаторах маркировки сборочных заданий](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaDetails). У одного сборочного задания может быть только один номер ДТ. <br>\nЗакрепить номер ДТ можно, только если выполняются все условия:\n  - сборочное задание имеет признак B2B-продажи — `\"isB2b\":true` в ответе метода [получения новых сборочных заданий](./dbs#tag/dbsAssemblyOrders/operation/getV3DbsOrdersNew)\n  - сборочное задание находится в [статусах](./dbs#tag/dbsAssemblyOrders/operation/postV3DbsOrdersStatusInfo) `confirm` или `deliver`\n  - поле `customsDeclaration` есть в [идентификаторах маркировки сборочных заданий](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaDetails)\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов <strong>закрепления идентификаторов маркировки DBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 500 запросов | 120 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод обновляет номера ДТ — деклараций на товары — и коды стран происхождения товаров в [идентификаторах маркировки сборочных заданий](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaDetails). У одного сборочного задания может быть только один номер ДТ. <br>\nЗакрепить номер ДТ можно, только если выполняются все условия:\n  - сборочное задание имеет признак B2B-продажи — `\"isB2B\":true` в ответе метода [получения новых сборочных заданий](./dbs#tag/dbsAssemblyOrders/operation/getV3DbsOrdersNew)\n  - сборочное задание находится в [статусах](./dbs#tag/dbsAssemblyOrders/operation/postV3DbsOrdersStatusInfo) `confirm` или `deliver`\n  - поле `customsDeclaration` есть в [идентификаторах маркировки сборочных заданий](./dbs#tag/dbsLabelIdentifiers/operation/postV3DbsOrdersMetaDetails)\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для всех методов <strong>закрепления идентификаторов маркировки DBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 500 запросов | 120 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
         "operationId": "postV3DbsOrdersMetaCustomsDeclaration",
         "requestBody": {
           "content": {
@@ -2151,7 +2151,7 @@
                           "type": "integer"
                         },
                         "originCountryCode": {
-                          "description": "Числовой код страны происхождения товара из [Общероссийского классификатора стран мира](https://esnsi.gosuslugi.ru/classifiers/16269). Необходимо указывать только для сборочных заданий с признаком B2B-продажи `\"isB2b\":true`\n",
+                          "description": "Числовой код страны происхождения товара из [Общероссийского классификатора стран мира](https://esnsi.gosuslugi.ru/classifiers/16269). Необходимо указывать только для сборочных заданий с признаком B2B-продажи `\"isB2B\":true`\n",
                           "example": "643",
                           "maxLength": 3,
                           "type": "string"

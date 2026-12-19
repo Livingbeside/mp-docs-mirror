@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 22cd688008efe15c
+content_sha: 55de90df3c81d026
 ---
 
 # Отчет «Аналитика продаж»
@@ -24,7 +24,7 @@ content_sha: 22cd688008efe15c
 
 Запускает генерацию отчета «Аналитика продаж» за заданный период. [Что это за отчет](https://yandex.ru/support/marketplace/analytics/shows-sales.html)
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports](../../_auto/reports/masterstat/sales_funnel_by_created_at.md) %}
 

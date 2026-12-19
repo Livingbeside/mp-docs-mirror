@@ -2,8 +2,8 @@
 title: Обработка FBS-заказов
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/fbs.md"
-fetched_at: "2026-12-18T02:52:24Z"
-content_sha: 85e1a5a942b2941b
+fetched_at: "2026-12-19T02:53:11Z"
+content_sha: 1da6b0dc08d3e060
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/fbs.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
 
 # Обработка FBS-заказов
 
@@ -77,22 +77,23 @@ sequenceDiagram
       rect rgb(251, 243, 232)
         note right of Merchant: Необязательный шаг
         note right of Merchant: Проверка статуса генерации
-        Merchant ->> Market: GET v2/reports/info/<report_id>
-        Market -->> Merchant: OK: статус и сколько времени займет<br>(status + estimatedGenerationTime).
+        Merchant ->> Market: POST v3/businesses/{businessId}/reports/info<br>Идентификаторы в массиве reportIds
+        Market -->> Merchant: OK: найдите элемент result.reports по reportId.<br>Статус — report.status, время — report.estimatedGenerationTime.
       end
     end
 
     rect rgb(251, 243, 232)
         note right of Merchant: Получение готового листа сборки, когда прошло время, указанное в estimatedGenerationTime
-        Merchant ->> Market: GET v2/reports/info/<report_id>
-        Market -->> Merchant: OK: статус и ссылка.<br>Если удалось сгенерировать — status = DONE + file.<br>Если генерация завершилась ошибкой — status = FAILED или status = NODATA.
+        Merchant ->> Market: POST v3/businesses/{businessId}/reports/info<br>Идентификаторы в массиве reportIds
+        Market -->> Merchant: OK: найдите элемент result.reports по reportId.<br>report.status = DONE — генерация завершена.<br>Ссылка — report.file, если поле присутствует.<br>Ошибка генерации — report.status = FAILED.<br>Нет данных — report.subStatus = NO_DATA.
 end
 ```
 <!-- endsource: ru/_includes/mermaid/shipment-list.md -->
 
-1. Сделайте запрос [POST v2/reports/documents/shipment-list/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md).
-2. Чтобы узнать, готов ли лист сборки, выполните запрос [GET v2/reports/info/{reportId}](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getReportInfo.md). Вы получите статус генерации и примерное время, оставшееся до ее завершения.
-3. После того как время на генерацию закончится, повторите запрос [GET v2/reports/info/{reportId}](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getReportInfo.md). Если лист сборки удалось сгенерировать, вы получите ссылку на его скачивание.
+1. Запустите генерацию запросом [POST v2/reports/documents/shipment-list/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateShipmentListDocumentReport.md)
+2. Выполните запрос [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md). Укажите кабинет в пути и передайте идентификатор листа сборки в массиве `reportIds`
+3. Найдите элемент массива `result.reports` по `reportId`. Если `report.status` равен `PENDING` или `PROCESSING`, дождитесь окончания ожидаемого времени генерации и повторите запрос
+4. Когда `report.status` станет `DONE`, скачайте лист сборки по ссылке из `report.file`, если это поле есть
 
 
 ## Шаг 3. Передача кодов маркировки и распределения товаров по коробкам {#order-info}
@@ -258,15 +259,15 @@ sequenceDiagram
         rect rgb(251, 243, 232)
           note right of Merchant: Необязательный шаг
           note right of Merchant: Проверка статуса генерации
-          Merchant ->> Market: GET v2/reports/info/<report_id>
-          Market -->> Merchant: OK: статус и сколько времени займет<br>(status + estimatedGenerationTime).
+          Merchant ->> Market: POST v3/businesses/{businessId}/reports/info<br>Идентификаторы в массиве reportIds
+          Market -->> Merchant: OK: найдите элемент result.reports по reportId.<br>Статус — report.status, время — report.estimatedGenerationTime.
         end
       end
 
       rect rgb(251, 243, 232)
           note right of Merchant: Получение ярлыков, когда прошло время, указанное в estimatedGenerationTime
-          Merchant ->> Market: GET v2/reports/info/<report_id>
-          Market -->>+ Merchant: OK: статус и ссылка.<br>Если удалось сгенерировать — status = DONE + file.<br>Если генерация завершилась ошибкой — status = FAILED или status = NODATA.
+          Merchant ->> Market: POST v3/businesses/{businessId}/reports/info<br>Идентификаторы в массиве reportIds
+          Market -->>+ Merchant: OK: найдите элемент result.reports по reportId.<br>report.status = DONE — генерация завершена.<br>Ссылка — report.file, если поле присутствует.<br>Ошибка генерации — report.status = FAILED.<br>Нет данных — report.subStatus = NO_DATA.
           Merchant ->>- Merchant: Упаковывает заказы.
       end
 

@@ -9,7 +9,7 @@ tags:
 spec_version: dbs
 source: "https://dev.wildberries.ru/docs/openapi/dbs"
 deprecated: false
-content_sha: db4f3f2540c0a969
+content_sha: 5f434ef315fd6d96
 ---
 
 # Получить информацию о завершенных сборочных заданиях
@@ -53,7 +53,7 @@ content_sha: db4f3f2540c0a969
     - `latitude` — number<float64> **обязательный**. Широта
   - `deliveryType` — string **обязательный**. Тип доставки: - `dbs` — доставка силами продавца - `dbsPickupPoint` — доставка силами продавца в ПВЗ - `edbs` — экспресс-доставка силами продавца
   - `options` — object **обязательный**. Опции заказа
-    - `isB2b` — boolean. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
+    - `isB2B` — boolean. Признак B2B-продажи: - `false` — не B2B-продажа - `true` — B2B-продажа
   - `orderUid` — string **обязательный**. ID транзакции для группировки сборочных заданий. Сборочные задания в одной корзине покупателя будут иметь одинаковый `orderUID`
   - `groupId` — string<UUID> **обязательный**. ID группы сборочных заданий. Объединяет сборочные задания, поступившие на один склад (`warehouseId`) в рамках одной транзакции покупателя (`orderUid`)
   - `article` — string **обязательный**. Артикул продавца

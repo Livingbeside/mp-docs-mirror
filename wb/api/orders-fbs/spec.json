@@ -72,6 +72,12 @@
           "message": "Не удалось закрепить сборочное задание за поставкой. Убедитесь, что сборочное задание и поставка удовлетворяют всем необходимым требованиям."
         }
       },
+      "FailedToAddSupplyTrbx": {
+        "value": {
+          "code": "FailedToAddSupplyTrbx",
+          "message": "Failed to add box. Make sure that the supply meets all the necessary requirements."
+        }
+      },
       "FailedToUpdateMeta": {
         "value": {
           "code": "FailedToUpdateMeta",
@@ -381,12 +387,6 @@
         "value": {
           "code": "WaybillRequired",
           "message": "Specify the waybill"
-        }
-      },
-      "WaybillUUIDConflict": {
-        "value": {
-          "code": "WaybillUUIDConflict",
-          "message": "Waybill UUID is already used"
         }
       },
       "v3.TransferOrdersToAssemblyResponse": {
@@ -3523,7 +3523,7 @@
     },
     "/api/marketplace/v3/fbs/supplies/shipping-method": {
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод устанавливает способ доставки, дату и пункт отгрузки у поставок.<br><br>\n\nДля доставки транспортной компанией `\"shippingType\":\"transportCompany\"` укажите ID ЭТрН — электронной транспортной накладной — с помощью метода установки [ID ЭТрН поставки](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesWaybill).<br><br>\n\n<div class=\"description_important\">\n  Добавленная к поставке ЭТрН сбрасывается, если поменять способ доставки <code>\"shippingType\":\"transportCompany\"</code> на <code>selfShipping</code>. Если вы хотите изменить способ доставки обратно на <code>transportCompany</code>, <a href='./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesWaybill'>добавьте ЭТрН</a> заново.\n</div>\n\nПараметры отгрузки нужно указать до передачи поставки в доставку. Вы можете обновлять параметры отгрузки до сканирования поставки или её грузомест в пункте отгрузки. Когда поставка будет отсканирована, метод начнёт возвращать ошибку `409`. ЭТрН обрабатывается [отдельно](./orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus).<br><br>\n\nВ запросе можно указать максимум 100 поставок. Результат обработки возвращается для каждой поставки отдельно.<br><br>\n\nДоступно только для продавцов из РФ.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод устанавливает способ доставки, дату и пункт отгрузки у поставок.<br><br>\n\nДля доставки транспортной компанией `\"shippingType\":\"transportCompany\"` укажите ID ЭТрН — электронной транспортной накладной — с помощью метода установки [ID ЭТрН поставки](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesWaybill).<br><br>\n\n<div class=\"description_important\">\n  Добавленная к поставке ЭТрН сбрасывается, если поменять способ доставки <code>\"shippingType\":\"transportCompany\"</code> на <code>selfShipping</code>. Если вы хотите изменить способ доставки обратно на <code>transportCompany</code>, <a href='./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesWaybill'>добавьте ЭТрН</a> заново.\n</div>\n\nПараметры отгрузки нужно указать до [передачи поставки в доставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver). Вы можете обновлять параметры отгрузки до сканирования поставки или её грузомест в пункте отгрузки. Когда поставка будет отсканирована, метод начнёт возвращать ошибку `409` в объектах поставок ответа `200`. Чтобы проверить статус обработки ЭТрН, используйте [метод получения статусов](./orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus).<br><br>\n\nВ запросе можно указать максимум 100 поставок. Результат обработки возвращается для каждой поставки отдельно.<br><br>\n\nДоступно только для продавцов из РФ.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов\n\n</div>\n",
         "operationId": "patchV3FbsSuppliesShippingMethod",
         "requestBody": {
           "content": {
@@ -3610,9 +3610,6 @@
                 "examples": {
                   "NoOrders": {
                     "$ref": "#/components/examples/NoOrders"
-                  },
-                  "WaybillUUIDConflict": {
-                    "$ref": "#/components/examples/WaybillUUIDConflict"
                   }
                 },
                 "schema": {
@@ -3653,7 +3650,7 @@
     },
     "/api/marketplace/v3/fbs/supplies/waybill": {
       "patch": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод устанавливает ID ЭТрН — электронной транспортной накладной. Чтобы использовать метод, укажите [место отгрузки поставки](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod) со способом доставки `\"shippingType\":\"transportCompany\"`.<br><br>\n\nID ЭТрН нужно указать до сканирования поставки или её грузомест в пункте отгрузки. Когда поставка будет отсканирована, метод начнёт возвращать ошибку `409`.<br><br>\n\nВы можете изменить ЭТрН:\n  - при ошибке обработки или подписания\n  - до подписания, <a href='./orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus'>статус</a> `processing`\n  - до сканирования поставки или её грузомест в пункте отгрузки\n\n\n<div class=\"description_important\">\n  Проверяйте <a href='./orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus'>статус обработки ЭТрН</a> после установки\n</div>\n\n\nВ запросе можно указать максимум 100 поставок. Результат обработки возвращается для каждой поставки отдельно.<br><br>\n\nДоступно только для продавцов из РФ.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод устанавливает ID ЭТрН — электронной транспортной накладной. Чтобы использовать метод, укажите [место отгрузки поставки](./orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod) со способом доставки `\"shippingType\":\"transportCompany\"`.<br><br>\n\nID ЭТрН нужно указать до [передачи поставки в доставку](./orders-fbs#tag/fbsSupplies/operation/patchV3SuppliesSupplyIdDeliver).<br><br>\n\nВы можете изменить ЭТрН:\n  - при ошибке обработки или подписания\n  - до подписания, <a href='./orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus'>статус</a> `processing`\n  - до сканирования поставки или её грузомест в пункте отгрузки. Когда поставка будет отсканирована, метод начнёт возвращать ошибку `409` в объектах поставок ответа `200`\n\n\n<div class=\"description_important\">\n  Проверяйте <a href='./orders-fbs#tag/fbsSupplies/operation/postV3FbsSuppliesWaybillStatus'>статус обработки ЭТрН</a> после установки\n</div>\n\n\nВ запросе можно указать максимум 100 поставок. Результат обработки возвращается для каждой поставки отдельно.<br><br>\n\nДоступно только для продавцов из РФ.\n\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов\n\n</div>\n",
         "operationId": "patchV3FbsSuppliesWaybill",
         "requestBody": {
           "content": {
@@ -8117,7 +8114,7 @@
         "x-readonly-method": true
       },
       "post": {
-        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод добавляет требуемое количество [грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx) в [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId). В одном грузоместе может быть только один заказ.\n<br>\n<br>\nГрузоместа необходимо добавлять только в поставки, отгружаемые на ПВЗ.\n<br>\nГрузоместа можно добавить только в открытую поставку.\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
+        "description": "<div class='description-title'><span>Описание метода</span></div>\n\nМетод добавляет требуемое количество [грузомест](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyIdTrbx) в [поставку](./orders-fbs#tag/fbsSupplies/operation/getV3SuppliesSupplyId).\n<br>\n<br>\nГрузоместа необходимо добавлять только в поставки, отгружаемые на ПВЗ.\n<br>\nГрузоместа можно добавить только в открытую поставку. В одном грузоместе может быть несколько заказов. Количество грузомест в поставке зависит от количества заказов в ней — максимальное количество грузомест должно быть вдвое меньше, чем количество заказов. Например, если в поставке 10 заказов, распределите их по коробам: система позволит создать не больше 5 грузомест. Для 20 заказов — не больше 10 грузомест, для 21 — не больше 11.\n<div class=\"description_limit\">\n<a href='./api-information#tag/introduction/Limity-zaprosov'>Лимит запросов</a> на один профиль продавца для методов <strong>сборочных заданий, поставок, пропусков и настроек автовозврата FBS</strong>:\n\n| Период | Лимит | Интервал | Всплеск |\n| --- | --- | --- | --- |\n| 1 мин | 300 запросов | 200 мс | 20 запросов |\n\nОдин запрос с кодами ответов <code>4XX</code> учитывается как 10 запросов.\n\n<hr>\n\nВ <a href='/sandbox'>песочнице</a> — максимум 1 запрос в секунду суммарно для всех методов <strong>Маркетплейса</strong>.\n\n</div>\n",
         "operationId": "postV3SuppliesSupplyIdTrbx",
         "parameters": [
           {
@@ -8218,6 +8215,21 @@
           },
           "404": {
             "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "examples": {
+                  "FailedToAddSupplyTrbx": {
+                    "$ref": "#/components/examples/FailedToAddSupplyTrbx"
+                  }
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/409SupplyDeliverError"
+                }
+              }
+            },
+            "description": "<span class='response__value '>Ошибка добавления грузомест</span>"
           },
           "429": {
             "$ref": "#/components/responses/429"

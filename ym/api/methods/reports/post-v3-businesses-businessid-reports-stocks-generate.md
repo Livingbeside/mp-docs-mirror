@@ -12,7 +12,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 57514b7cd9371781
+content_sha: 06bc0ac73d3d3f7b
 ---
 
 # Отчет по остаткам на складах партнера
@@ -28,7 +28,7 @@ content_sha: 57514b7cd9371781
 * Об остатках на всех складах магазинов в кабинете (модели DBS, FBS и Экспресс).
 * По каждому товару — ваш SKU, название, модель работы, склад, доступное для заказа количество, резерв, цену и статус.
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% list tabs %}
 

@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 391f02a2041e3551
+content_sha: 24dad2d9b2bb6295
 ---
 
 # Отчет по бусту продаж
@@ -26,7 +26,7 @@ content_sha: 391f02a2041e3551
 
 Отчет содержит информацию по всем кампаниям, созданным и через API, и в кабинете.
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports]() %}
 

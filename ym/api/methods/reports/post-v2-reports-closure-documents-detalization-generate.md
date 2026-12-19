@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: fe23776c6ab5ae15
+content_sha: 823eddd648a66d44
 ---
 
 # Отчет по схождению с закрывающими документами
@@ -25,7 +25,7 @@ content_sha: fe23776c6ab5ae15
 
 Запускает генерацию отчета по схождению с закрывающими документами в зависимости от типа договора.
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% list tabs %}
 

@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: dc2562e9f79813ea
+content_sha: 3570dec15ab2f7f6
 ---
 
 # Отчет по бусту показов
@@ -24,7 +24,7 @@ content_sha: dc2562e9f79813ea
 
 Запускает генерацию сводного отчета по бусту показов за заданный период. {% if audience == "partner" %}[Что такое буст показов](https://yandex.ru/support/marketplace/ru/marketing/boost-shows){% endif %}
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports]() %}
 

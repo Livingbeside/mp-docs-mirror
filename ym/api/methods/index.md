@@ -2,9 +2,9 @@
 title: API Яндекс Маркета для продавцов — все методы
 api: yandex-market
 spec_version: LATEST
-operations: 176
+operations: 177
 source: "https://yandex.ru/dev/market/partner-api/"
-content_sha: 72f58119ee4bb840
+content_sha: ce01dbc1e176e46a
 ---
 
 # API Яндекс Маркета для продавцов
@@ -21,7 +21,7 @@ API Яндекс Маркета помогает продавцам автома
 
 * получение отчетов.
 
-Версия спеки: `LATEST` · методов: **176** · разделов справки: **0**
+Версия спеки: `LATEST` · методов: **177** · разделов справки: **0**
 
 Источник: https://yandex.ru/dev/market/partner-api/
 
@@ -184,6 +184,7 @@ API Яндекс Маркета помогает продавцам автома
 | `POST` | `/v3/businesses/{businessId}/offer-prices/update` | prices | [Установка общих цен и цен в отдельных магазинах](prices/post-v3-businesses-businessid-offer-prices-update.md) |
 | `POST` | `/v3/businesses/{businessId}/offers/stocks/update` | stocks | [Передача информации об остатках](stocks/post-v3-businesses-businessid-offers-stocks-update.md) |
 | `POST` | `/v3/businesses/{businessId}/offers/stocks` | stocks | [Информация об остатках](stocks/post-v3-businesses-businessid-offers-stocks.md) |
+| `POST` | `/v3/businesses/{businessId}/reports/info` | reports | [Получение информации об отчетах и документах кабинета](reports/post-v3-businesses-businessid-reports-info.md) |
 | `POST` | `/v3/businesses/{businessId}/reports/stocks/generate` | reports | [Отчет по остаткам на складах партнера](reports/post-v3-businesses-businessid-reports-stocks-generate.md) |
 | `POST` | `/v3/businesses/{businessId}/warehouse/models/status` | warehouses | [Включение/выключение модели работы склада](warehouses/post-v3-businesses-businessid-warehouse-models-status.md) |
 | `POST` | `/v3/businesses/{businessId}/warehouses` | warehouses | [Список складов](warehouses/post-v3-businesses-businessid-warehouses.md) |

@@ -2,8 +2,8 @@
 title: Типы ошибок и что с ними делать
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md"
-fetched_at: "2026-12-18T02:52:17Z"
-content_sha: 9b7574ff164dc256
+fetched_at: "2026-12-19T02:53:04Z"
+content_sha: d28ad0fce22cd166
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
 
 # Типы ошибок и что с ними делать
 
@@ -108,6 +108,8 @@ alternate:
 ||**Type mismatch: 'value'** | Тип входного значения не совпадает с ожидаемым типом параметра. | Передавайте значения в корректном формате и типе, которые можно посмотреть на странице соответствующих методов. | Встречается во всех методах. ||
 
 ||**Unexpected end of content** | Тело запроса неожиданно завершается. | Проверьте корректность формата данных, передаваемых в теле запроса.| Встречается во всех методах. ||
+
+||**Unable to parse form content** | Не удалось разобрать данные формы. | Проверьте кодирование параметров формы и соответствие заголовка `Content-Type` формату тела. Если метод ожидает JSON, передайте данные в JSON согласно его описанию. | Методы POST и PUT при разборе параметров тела `application/x-www-form-urlencoded`. ||
 
 ||**Incorrect X-Business-Id header value: 'value'** | Некорректное значение заголовка `X-Business-Id`. | Передайте корректное положительное числовое значение идентификатора кабинета в заголовке `X-Business-Id`. | Встречается во всех методах. ||
 
@@ -468,6 +470,12 @@ alternate:
 ||**Access denied** | Доступ запрещен. | Проверьте правильность указания ресурса, а также наличие прав доступа к нему у пользователя, чей токен авторизации используется в запросе. [Подробно о доступе](https://yandex.ru/dev/market/partner-api/doc/ru/concepts/oauth-2.0.md) | Встречается во всех методах. ||
 
 ||**The method is deprecated and is occasionally forbidden. Please stop using it** | Метод устарел, и часть запросов к нему отклоняется. Не используйте его. | Перейдите на актуальный метод, указанный в документации. Ошибка возвращается интеграциям, продолжающим вызывать устаревший метод; доля таких ответов со временем увеличивается. | Встречается во всех методах. ||
+
+||**Parameter sourceType=ADVERTISER is not available for businesses without advertiser status.** | В запросе указан `ADVERTISER`, а у кабинета нет статуса рекламодателя. | Проверьте `businessId` и укажите `sourceType`, соответствующий статусу кабинета. | [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md) ||
+
+||**Parameter sourceType=SELLER is not available for businesses without seller status.** | В запросе указан `SELLER`, а у кабинета нет статуса продавца. | Для кабинета рекламодателя передайте `sourceType=ADVERTISER`. | [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md) ||
+
+||**Parameter sourceType=ADVERTISER must be specified for advertisers.** | В запросе для кабинета рекламодателя не указан `sourceType`. | Передайте `sourceType=ADVERTISER`. | [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md) ||
 
 ||**API for business 'businessId' disabled because it has only disabled partners** | API кабинета отключено, потому что все его магазины отключены. | Включите API хотя бы для одного магазина в [кабинете продавца на Маркете](https://partner.market.yandex.ru/business/any/api-settings). Если включение невозможно, исправьте причины отключения магазинов. [Подробная инструкция](https://yandex.ru/dev/market/partner-api/doc/ru/concepts/api-access.md#business-disabled) | Встречается во всех методах. ||
 

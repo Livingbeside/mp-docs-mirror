@@ -2,8 +2,8 @@
 title: Как пользоваться консолью
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/console.md"
-fetched_at: "2026-12-18T02:52:19Z"
-content_sha: bfdecdb0cb392d2a
+fetched_at: "2026-12-19T02:53:05Z"
+content_sha: 6ea8815ad0c35e93
 ---
 
 ---
@@ -17,16 +17,16 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/console.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
 
 # Как пользоваться консолью
 
-На странице описания каждого запроса есть две вкладки: **Info** и **Console**.
+На странице описания каждого запроса есть кнопка **Протестировать API**.
 
 Консоль позволяет вам вручную составлять запросы и смотреть, что ответит Маркет.
 
@@ -40,13 +40,13 @@ alternate:
 
 ## Как авторизоваться в консоли {#authorization}
 
-1. Нажмите кнопку **Authorization**.
+1. Нажмите кнопку **Протестировать API** и перейдите к разделу **Авторизация** на боковой панели.
 1. Выберите токен, который вы используете, — **apiKey** или **oauth2**.
 1. Введите токен в формате:
 
     * `ACMA:I4c4CxCSYaI41RSC2uYWP2qj3Rhhm4knMiBEga5K:151c0664` — для Api-Key;
 
-    * `Bearer y0_BfRRRRRV2L8sWWvNkSNNNNSrLHaNXg4cCMswFbL6MWab9lktL2KPsMw` — для OAuth.
+    * `y0_BfRRRRRV2L8sWWvNkSNNNNSrLHaNXg4cCMswFbL6MWab9lktL2KPsMw` — для OAuth. Префикс `Bearer` консоль добавит автоматически.
 
 Подробнее о получении и использовании токена:
 
@@ -61,6 +61,6 @@ alternate:
 
 {% endnote %}
 
-1. Откройте страницу с описанием нужного метода и перейдите на вкладку **Console**.
-1. Заполните **Path params**, **Header params** и **Body**. Если вам понадобится описание параметра, вернитесь на вкладку **Info** и посмотрите его там — уже введенные данные не потеряются.
-1. Нажмите **Send**.
+1. Откройте страницу с описанием нужного метода и нажмите **Протестировать API**.
+1. В разделе **Параметры запроса** заполните доступные для метода поля **Path parameters**, **Query parameters** и **Body**. Если вам понадобится описание параметра, посмотрите его на странице метода — закрывать боковую панель не нужно.
+1. Нажмите **Выполнить**.

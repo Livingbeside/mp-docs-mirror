@@ -2,8 +2,8 @@
 title: Главные обновления
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/changelog/main.md"
-fetched_at: "2026-12-18T02:52:35Z"
-content_sha: 2878f959395011d1
+fetched_at: "2026-12-19T02:53:20Z"
+content_sha: ce999e370d0e913b
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/changelog/main.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
 
 # Главные обновления
 
@@ -33,6 +33,26 @@ alternate:
 {% endnote %}
 
 <!-- source: ru/_auto/changelog/main.md -->
+<!-- source: ru/_auto/changelog/main/2026-12-18.md -->
+### 18 декабря {#18-12-26}
+
+#|
+|| **Методы или страницы документации**
+ | **Описание изменений**
+ ||
+||
+[POST v2/campaigns/{campaignId}/stats/orders](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders-stats/getOrdersStats.md)
+|
+В массиве `commissions` добавили услугу `DELIVERY_TO_BUSINESS_CUSTOMER` — доставку товаров бизнесу.
+||
+||
+[POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md)
+|
+Добавили метод получения статуса генерации отчетов и документов и ссылок на скачивание. В одном запросе можно передать до 20 идентификаторов в массиве `reportIds`.
+||
+|#
+<!-- endsource: ru/_auto/changelog/main/2026-12-18.md -->
+
 <!-- source: ru/_auto/changelog/main/2026-12-17.md -->
 ### 17 декабря {#17-12-26}
 

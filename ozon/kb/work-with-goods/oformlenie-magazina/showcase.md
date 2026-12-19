@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/oformlenie-magazina/showcase
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/oformlenie-magazina/showcase"
-updated: "2026-08-26 12:31:24"
+updated: "2026-12-18 08:42:44"
 doc_id: 1040
-fetched_at: "2026-08-28T12:11:14Z"
-content_sha: b683cefe6c1c9101
+fetched_at: "2026-12-19T02:50:23Z"
+content_sha: 7ebc49f17660ad29
 ---
 
 # Витрина магазина
@@ -85,7 +85,7 @@ _Главная / Работа с товарами / Оформление маг
 
 Акции
 
-Этот блок всегда отображается первым, если у вас есть хотя бы одна активная акция — скидка от суммы заказа или скидка по промокоду. Его нельзя убрать. Нажмите **Создать**, чтобы добавить [собственную акцию](/ceny-i-akcii/akcii-skidki-i-kupony/my-promo#%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-%D0%B0%D0%BA%D1%86%D0%B8%D1%8E) или **Смотреть акции**, если хотите перейти к списку акций в разделе **[Цены и акции → Мои акции](https://seller.ozon.ru/app/highlights/my-highlights/list)**. Покупатели увидят на витрине все ваши активные акции.
+Этот блок всегда отображается первым, если у вас есть хотя бы одна активная акция «Скидка по промокоду». Его нельзя убрать. Нажмите **Создать**, чтобы добавить [собственную акцию](/ceny-i-akcii/akcii-skidki-i-kupony/my-promo#%D0%BA%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-%D0%B0%D0%BA%D1%86%D0%B8%D1%8E) или **Смотреть акции**, если хотите перейти к списку акций в разделе **[Цены и акции → Мои акции](https://seller.ozon.ru/app/highlights/my-highlights/list)**. Покупатели увидят на витрине все ваши активные акции.
 
 Баннер
 

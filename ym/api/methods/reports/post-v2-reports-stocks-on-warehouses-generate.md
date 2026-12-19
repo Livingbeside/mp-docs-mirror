@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 7edfe8849cfe616f
+content_sha: 2a87349e95868754
 ---
 
 # Отчет по остаткам на складах
@@ -44,7 +44,7 @@ content_sha: 7edfe8849cfe616f
 
 ⚠️ Не передавайте одновременно `campaignId` и `businessId`.
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% list tabs %}
 

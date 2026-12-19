@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-18T03:20:34Z"
-content_sha: 170ac09224e986ff
+fetched_at: "2026-12-19T02:52:57Z"
+content_sha: 0b50695a3d8cbd9b
 ---
 
 # Журнал изменений WB API
@@ -69,6 +69,22 @@ content_sha: 170ac09224e986ff
 
 Изменения
 
+## 18.12.2026
+
+Заказы FBS
+
+Поставки FBS
+
+Изменения в Поставках FBS
+
+Изменили количество грузомест в поставках на ПВЗ. В одном грузоместе может быть несколько заказов. Количество грузомест в поставке зависит от количества заказов в ней — максимальное количество грузомест должно быть вдвое меньше, чем количество заказов. Например, если в поставке 10 заказов, в неё можно добавить не больше 5 грузомест. Для 20 заказов — не больше 10 грузомест, для 21 — не больше 11.
+
+Сначала добавьте заказы в поставку, потом создайте грузоместа с помощью метода [POST /api/v3/supplies/{supplyId}/trbx](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbx). При превышении количества грузомест в поставке вы получите ошибку `409` `FailedToAddSupplyTrbx`.
+
+[Прежнее условие](/release-notes?id=595), по которому количество грузомест должно было совпадать с количеством заказов, больше не действует.
+
+Изменения
+
 ## 16.12.2026
 
 Заказы FBS
@@ -82,11 +98,38 @@ content_sha: 170ac09224e986ff
 - поставка отгружается на ПВЗ и в ней нет ни одного грузоместа — в ответе метода вы получите ошибку `409` `SupplyNeedBoxes`
 - поставка доставляется транспортной компанией, обязательный ID ЭТрН не добавлен или не прошёл проверку — в ответе метода вы получите ошибку `409` `WaybillRequired`
 
-С помощью метода [POST /api/v3/supplies/{supplyId}/trbx](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbx) теперь можно добавить в поставку только равное количество грузомест и заказов. Например, 10 грузомест для 10 заказов.
+С помощью метода [POST /api/v3/supplies/{supplyId}/trbx](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/postV3SuppliesSupplyIdTrbx) теперь можно добавить в поставку только равное количество грузомест и заказов. Например, 10 грузомест для 10 заказов. **Обновлено 18.12**: [условие больше не действует](/release-notes?id=627).
 
 Установить параметры отгрузки поставок с помощью метода [PATCH /api/marketplace/v3/fbs/supplies/shipping-method](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod) теперь можно только для поставок, в которых есть хотя бы один заказ. Если к поставке не добавлен ни один заказ, для этой поставки вы получите код `409` в объекте `error` массива `results` в ответе `200`.
 
 Планируемую дату отгрузки в запросе метода [PATCH /api/marketplace/v3/fbs/supplies/shipping-method](/docs/openapi/orders-fbs#tag/fbsSupplies/operation/patchV3FbsSuppliesShippingMethod) теперь обязательно передавать только для для заказов МГТ (`"cargoType":1`) и КГТ+ (`"cargoType":3`).
+
+Новое
+
+## 15.12.2026
+
+Отчёты
+
+Отчёт о возвратах и перемещении товаров
+
+Локализация и трансграничные возвраты в Отчёте о возвратах и перемещении товаров
+
+В ответ метода [GET /api/analytics/v1/item-returns](/docs/openapi/reports#tag/returnsAndItemMovementReport) добавили поля с информацией о трансграничных возвратах для продавцов из Китая, Турции и ОАЭ:
+
+- `repaymentMethod` — способ возврата
+- `trackingNumber` — трек-номер
+
+Также в запрос метода добавили параметр `locale`. Используйте его, чтобы указать язык ответа для полей:
+
+- `returnType` — тип возврата
+- `returnStatus` — статус возврата
+- `subjectName` — предмет
+- `repaymentMethod` — способ возврата
+
+При этом адреса ПВЗ для выдачи возврата продавцу в поле `dstOfficeAddress` возвращаются:
+
+- на английском языке для всех `locale`, кроме `ru`, для ПВЗ за пределами РФ
+- всегда на русском языке для ПВЗ в РФ
 
 Устарело
 
@@ -128,30 +171,20 @@ content_sha: 170ac09224e986ff
 
 Новое
 
-## 15.12.2026
+## 14.12.2026
 
-Отчёты
+Заказы DBW
 
-Отчёт о возвратах и перемещении товаров
+Сборочные задания DBW
 
-Локализация и трансграничные возвраты в Отчёте о возвратах и перемещении товаров
+Новые методы DBW
 
-В ответ метода [GET /api/analytics/v1/item-returns](/docs/openapi/reports#tag/returnsAndItemMovementReport) добавили поля с информацией о трансграничных возвратах для продавцов из Китая, Турции и ОАЭ:
+Добавили методы для работы со списками сборочных заданий [DBW](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders):
 
-- `repaymentMethod` — способ возврата
-- `trackingNumber` — трек-номер
+- Перевести сборочные задания на сборку — [POST /api/marketplace/v3/dbw/orders/status/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
+- Отменить сборочные задания — [POST /api/marketplace/v3/dbw/orders/status/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
 
-Также в запрос метода добавили параметр `locale`. Используйте его, чтобы указать язык ответа для полей:
-
-- `returnType` — тип возврата
-- `returnStatus` — статус возврата
-- `subjectName` — предмет
-- `repaymentMethod` — способ возврата
-
-При этом адреса ПВЗ для выдачи возврата продавцу в поле `dstOfficeAddress` возвращаются:
-
-- на английском языке для всех `locale`, кроме `ru`, для ПВЗ за пределами РФ
-- всегда на русском языке для ПВЗ в РФ
+Новые методы заменят устаревшие методы [PATCH /api/v3/dbw/orders/{orderId}/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm) и [PATCH /api/v3/dbw/orders/{orderId}/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel). С **8 февраля** устаревшие методы будут отключены.
 
 Новое
 
@@ -170,23 +203,6 @@ content_sha: 170ac09224e986ff
 - по креативам — [POST /advert/v1/media/creatives/stats](/docs/openapi/promotion#tag/statistics/operation/postV1MediaCreativesStats)
 
 Текущий метод получения статистики по медиакампаниям [POST /adv/v1/stats](/docs/openapi/promotion#tag/statistics/operation/postV1Stats) будет отключен **15 февраля**.
-
-Новое
-
-## 14.12.2026
-
-Заказы DBW
-
-Сборочные задания DBW
-
-Новые методы DBW
-
-Добавили методы для работы со списками сборочных заданий [DBW](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders):
-
-- Перевести сборочные задания на сборку — [POST /api/marketplace/v3/dbw/orders/status/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
-- Отменить сборочные задания — [POST /api/marketplace/v3/dbw/orders/status/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
-
-Новые методы заменят устаревшие методы [PATCH /api/v3/dbw/orders/{orderId}/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm) и [PATCH /api/v3/dbw/orders/{orderId}/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel). С **8 февраля** устаревшие методы будут отключены.
 
 Новое
 
@@ -779,20 +795,5 @@ DBS
 
 В предыдущей версии описания объекта `wholesale` было некорректно указано, что при `"enabled":true` товар предназначен для оптовой продажи.
  В исправленной версии описания объекта `wholesale` указано, что при `"enabled":true` товар предназначен для любой [B2B-продажи](https://seller.wildberries.ru/instructions/ru/ru/material/wholesale-of-goods), не только оптовой.
-
-Изменения
-
-## 10.09.2026
-
-Отчёты
-
-Отчёты об удержаниях
-
-Изменения в Отчётах об удержании
-
-Добавили новые поля в отчёт об удержаниях за занижение габаритов упаковки [GET /api/analytics/v1/measurement-penalties](/docs/openapi/reports#tag/retentionReports/operation/getV1MeasurementPenalties):
-
-- `dateStart` — дата начала действия коэффициента
-- `dateEnd` — дата окончания действия коэффициента
 
 Мы используем [cookies](https://legal.wildberries.ru/global-confidentiality-policy/country/ru/lang/ru/#anchor-4.4), чтобы анализировать, как вы пользуетесь сайтом, и улучшать его

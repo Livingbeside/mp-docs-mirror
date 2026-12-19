@@ -2,8 +2,8 @@
 title: Устаревшие методы и параметры
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/changelog/deprecated.md"
-fetched_at: "2026-12-18T02:52:35Z"
-content_sha: a466deea7210ec08
+fetched_at: "2026-12-19T02:53:20Z"
+content_sha: 509e72b7163a73e6
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/changelog/deprecated.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22740842
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22765380
 
 # Устаревшие методы и параметры
 
@@ -33,6 +33,21 @@ alternate:
 {% endnote %}
 
 <!-- source: ru/_auto/changelog/deprecated.md -->
+<!-- source: ru/_auto/changelog/deprecated/2026-12-18.md -->
+### 18 декабря {#18-12-26}
+
+#|
+|| **Методы или страницы документации**
+ | **Описание изменений**
+ ||
+||
+[GET v2/reports/info/{reportId}](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getReportInfo.md)
+|
+Метод устарел. С 1 марта 2027 года начнется постепенное отключение. 1 апреля 2027 года метод будет полностью отключен. Перейдите на [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md).
+||
+|#
+<!-- endsource: ru/_auto/changelog/deprecated/2026-12-18.md -->
+
 <!-- source: ru/_auto/changelog/deprecated/2026-12-02.md -->
 ### 2 декабря {#02-12-26}
 

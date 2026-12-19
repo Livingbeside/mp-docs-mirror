@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 69cb0de877c7cc4b
+content_sha: 6de86fc79b843ff9
 ---
 
 # Отчет по стоимости услуг
@@ -34,7 +34,7 @@ content_sha: 69cb0de877c7cc4b
 
 Заказать отчеты обоих типов одним запросом нельзя.
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [GET v2/reports/info/{reportId}](../../reference/reports/getReportInfo.md).
+Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports](../../_auto/reports/united/services/generator/united_marketplace_services.md) %}
 
