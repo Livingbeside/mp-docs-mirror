@@ -2,8 +2,8 @@
 title: Список невыкупов и возвратов
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/returns/getReturns.md"
-fetched_at: "2026-12-20T02:37:51Z"
-content_sha: d702c599a5e17389
+fetched_at: "2026-12-22T02:55:32Z"
+content_sha: e823a0f7488087d4
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/returns/getReturns.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22769781
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
     rel: describedby
 ---
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22769781
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
 
 <!-- source: ru/api/returns/getReturns.md -->
 <div class="openapi">
@@ -103,7 +103,7 @@ searchParams:
       uniqueItems: true
       items:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/4l1c/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/RefundStatusType
+          /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/RefundStatusType
   - description: |
       Фильтр по логистическим статусам невыкупов и возвратов.
 
@@ -119,7 +119,7 @@ searchParams:
       uniqueItems: true
       items:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/4l1c/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnShipmentStatusType
+          /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnShipmentStatusType
   - description: |
       Тип заказа для фильтрации:
 
@@ -133,7 +133,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/4l1c/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnType
+        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnType
   - description: |
       Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
 

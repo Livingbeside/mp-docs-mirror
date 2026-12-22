@@ -2,7 +2,7 @@
 title: Инструкция для продавцов Uzum Market — оглавление
 marketplace: uzum
 source: "https://seller.uzum.uz/manual/"
-content_sha: 255582948f51f261
+content_sha: 3fefa9e4810811bc
 ---
 
 # Инструкция для продавцов Uzum Market
@@ -82,6 +82,12 @@ content_sha: 255582948f51f261
   - 1.1 Принципы работы Uzum Market
   - 1.2 Как работает фулфилмент Uzum
 - [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-09/uz.md)
+  - 1.1 Uzum Market ning ishlash printsiplari
+  - 1.2 Uzum fulfilment qanday ishlaydi
+- [1. Как работает Uzum Market для продавцов](editions/2026-12-16.md)
+  - 1.1 Принципы работы Uzum Market
+  - 1.2 Как работает фулфилмент Uzum
+- [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-16/uz.md)
   - 1.1 Uzum Market ning ishlash printsiplari
   - 1.2 Uzum fulfilment qanday ishlaydi
 - [2. Требования к товарам и поставщикам](2-seller-requirements.md)
@@ -266,6 +272,32 @@ content_sha: 255582948f51f261
   - 2.10 «Xaridorlar tanlovi» belgisi»
   - 2.11 Tovarlarning yaroqlilik muddati
   - 2.12 Tovar kartochkalaridagi foto va videokontentni ko‘chirish
+- [2. Требования к товарам и поставщикам](editions/2026-12-16/2-seller-requirements.md)
+  - 2.1 Требования к поставщикам
+  - 2.2 Ограничение на размер и стоимость
+  - 2.3 Запрещено продавать на Uzum Market
+  - 2.4 Сертификаты качества
+  - 2.5 Категории с дополнительными ограничениями
+  - 2.6 Продажа брендированных товаров
+  - 2.7 Авторизация брендов
+  - 2.8 Бейдж «Original»
+  - 2.9 Бейдж «Надёжный продавец»
+  - 2.10 Бейдж «Выбор покупателей»
+  - 2.11 Срок годности товаров
+  - 2.12 Копирование фото- и видеоконтента в карточках товаров
+- [2. Tovar va yetkazib beruvchilarga qo‘yiladigan talablar](editions/2026-12-16/uz/2-seller-requirements.md)
+  - 2.1 Etkazib beruvchilarga qo’yiladigan talablar
+  - 2.2 О’lcham va qiymatga cheklоv
+  - 2.3 Uzum da sоtish taqiqlanadi
+  - 2.4 Sifat sertifikatlari
+  - 2.5 Qo’shimcha cheklоvli tоifalar
+  - 2.6 Brendlangan tоvarlarni sоtish
+  - 2.7 Brend avtorizatsiyasi
+  - 2.8 «Original» belgisi
+  - 2.9 «Ishonchli sotuvchi» belgisi
+  - 2.10 «Xaridorlar tanlovi» belgisi»
+  - 2.11 Tovarlarning yaroqlilik muddati
+  - 2.12 Tovar kartochkalaridagi foto va videokontentni ko‘chirish
 - [3. Тарифы и вывод выручки](3-tariffs.md)
   - 3.1 Вывод денег
   - 3.1.1 График выплат
@@ -388,6 +420,30 @@ content_sha: 255582948f51f261
   - 3.3 Marketpleysning boshqa mavjud xizmatlari ro‘yxati
   - 3.4 Marketpleysning ehtimoliy jarimalari ro‘yxati
   - 3.5 Hisоbоtlar va yopuvchi hujjatlar
+- [3. Тарифы и вывод выручки](editions/2026-12-16/3-tariffs.md)
+  - 3.1 Вывод денег
+  - 3.1.1 График выплат
+  - 3.1.2 Срочный вывод денег
+  - 3.1.3 Список выводов
+  - 3.2 Тарифы маркетплейса
+  - 3.2.1 Комиссия за продажу и логистический сбор
+  - 3.2.2 Плата за хранение товаров на складе
+  - 3.2.3 Особенности расчётов в рамках проекта EDBS
+  - 3.3 Список прочих доступных услуг маркетплейса
+  - 3.4 Список возможных штрафов маркетплейса
+  - 3.5 Отчеты и закрывающие документы
+- [3. Tariflar va daromadni chiqarish](editions/2026-12-16/uz/3-tariffs.md)
+  - 3.1 Pul yechib olish
+  - 3.1.1 Mablag‘larni to‘lash jadvali
+  - 3.1.2 Shoshilinch pul mablag‘larini yechib olish
+  - 3.1.3 Yechishlar ro‘yxati
+  - 3.2 Marketpleys tariflari
+  - 3.2.1. Sotuv komissiyasi va logistika yig‘imi
+  - 3.2.2 Tоvarlarni оmbоrda saqlash uchun to‘lov
+  - 3.2.3 EDBS loyihasi doirasida hisoblashning o‘ziga xos xususiyatlari
+  - 3.3 Marketpleysning boshqa mavjud xizmatlari ro‘yxati
+  - 3.4 Marketpleysning ehtimoliy jarimalari ro‘yxati
+  - 3.5 Hisоbоtlar va yopuvchi hujjatlar
 - [4. Начало работы](4-start-working.md)
   - 4.1 Регистрация и договор оферты
   - 4.2 Загрузка документов и заполнение данных
@@ -474,23 +530,24 @@ content_sha: 255582948f51f261
   - 4.3 EHA
   - 4.4 Do’kоn yaratish
 - [5. Создание карточек товара](5-product-creation.md)
+  - Зачем соблюдать правила
   - 5.1 Общие правила оформления карточек
   - 5.2 Категория товара
-  - 5.3 Наименование товара
+  - 5.3 Название
   - 5.4 Бренд
   - 5.5 НДС
-  - 5.6 Описание товара
-  - 5.7 Фотографии и видео в карточках товаров
-  - 5.8 Краткое описание товара
+  - 5.6 Описание
+  - 5.7 Фото и видео
+  - 5.8 Краткое описание
   - 5.9 Характеристики
   - 5.10 Дополнительные поля
-  - 5.11 Формирование SKU
-  - 5.12 Назначение штрихкода
-  - 5.13 Формирование ИКПУ
-  - 5.14 Формирование цены
-  - 5.15 Свойства товара для фильтра
-  - 5.16 Внесение весогабаритных характеристик (ВГХ) товара в упаковке
-  - 5.17 Соответствие с обязательным стандартным размером RUS
+  - 5.11 SKU
+  - 5.12 Штрихкод
+  - 5.13 ИКПУ
+  - 5.14 Цена
+  - 5.15 Свойства для фильтров
+  - 5.16 ВГХ — вес и габариты
+  - 5.17 Соответствие обязательному стандартному размеру RUS
   - 5.18 Инструкция по заполнению размерной сетки
 - [5. Создание карточек товара](editions/2022-11-25/5-product-creation.md)
   - 5.1 Общие правила оформления карточек
@@ -1745,6 +1802,18 @@ content_sha: 255582948f51f261
   - 8.3 FBS buyurtmarlari bilan qanday ishlanadi
   - 8.4 FBS qaytarishlari qanday ishlaydi
   - 8.5 Sotuvchining FBS bo‘yicha reytingi nima
+- [8. Работа с заказами по схеме FBS](editions/2026-12-16/8-fbs.md)
+  - 8.1 Как начать продавать по FBS
+  - 8.2 Как создать и настроить склад
+  - 8.3 Как работать с заказами FBS
+  - 8.4 Как работают возвраты FBS
+  - 8.5 Что такое рейтинг продавца по FBS
+- [8. FBS sxemasi bo‘yicha buyurtmalar bilan ishlash](editions/2026-12-16/uz/8-fbs.md)
+  - 8.1 FBS bo‘yicha sotish qanday boshlanadi
+  - 8.2 Ombor qanday yaratiladi va sozlanadi
+  - 8.3 FBS buyurtmarlari bilan qanday ishlanadi
+  - 8.4 FBS qaytarishlari qanday ishlaydi
+  - 8.5 Sotuvchining FBS bo‘yicha reytingi nima
 - [9. Работа с заказами по схеме DBS](9-dbs.md)
   - 9.1 Как начать продавать по DBS
   - 9.2 Как создать и настроить склад
@@ -1836,6 +1905,7 @@ content_sha: 255582948f51f261
   - 11.4 Буст в ТОП
   - 11.5 Буст заказов
   - 11.6 Рекламные ссылки
+  - 11.7 Артикулы
 - [11. Логистика](editions/2023-04-06/11-logistics.md)
   - Как заказать и оплатить услугу
 - [11. Логистика](editions/2023-08-22/11-logistics.md)

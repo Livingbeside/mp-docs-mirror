@@ -2,8 +2,8 @@
 title: Идентификаторы фулфилмент-складов Маркета
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/warehouses/getFulfillmentWarehouses.md"
-fetched_at: "2026-12-20T02:38:18Z"
-content_sha: 20bb6003ba66381d
+fetched_at: "2026-12-22T02:55:57Z"
+content_sha: 33e499af655f553c
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/warehouses/getFulfillmentWarehouses.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22769781
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
     rel: describedby
 ---
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/agent/overview?project=common%2Fdev-market-partner-api&lang=ru).
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22769781
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
 
 <!-- source: ru/api/warehouses/getFulfillmentWarehouses.md -->
 <div class="openapi">
@@ -46,7 +46,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/4l1c/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CampaignId
+        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CampaignId
 headers: []
 body: null
 schema: {}
@@ -411,27 +411,6 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
 ||
 ||
 
-_gps_{.json-schema-reset .json-schema-property .json-schema-required}
-{.table-cell}|
-**Type**: [GpsDTO](#entity-GpsDTO)
-
-GPS-координаты широты и долготы.
-
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-{
-  "latitude": 0.5,
-  "longitude": 0.5
-}
-```
-
-{% endcut %}
-{.table-cell}
-||
-||
-
 _block_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: string
@@ -454,6 +433,29 @@ _building_{.json-schema-reset .json-schema-property}
 _Max length:_{.json-schema-reset .json-schema-assertion} `16`
 
 _Example:_{.json-schema-reset .json-schema-example} `example`
+{.table-cell}
+||
+||
+
+_gps_{.json-schema-reset .json-schema-property}
+{.table-cell}|
+**Type**: [GpsDTO](#entity-GpsDTO)
+
+GPS-координаты склада. Может отсутствовать, если координаты неизвестны.
+
+GPS-координаты широты и долготы.
+
+
+{% cut "**Example**" %}{.json-schema-example}
+
+```json translate=no
+{
+  "latitude": 0.5,
+  "longitude": 0.5
+}
+```
+
+{% endcut %}
 {.table-cell}
 ||
 ||

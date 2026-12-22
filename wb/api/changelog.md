@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-21T02:44:45Z"
-content_sha: 99d4a0d58459491f
+fetched_at: "2026-12-22T02:54:27Z"
+content_sha: b1c6c4a7df21394e
 ---
 
 # Журнал изменений WB API
@@ -66,6 +66,60 @@ content_sha: 99d4a0d58459491f
 
 Декабрь
 2026
+
+Новое
+
+## 21.12.2026
+
+Аналитика и данные
+
+Аналитика продавца CSV
+
+История остатков
+
+Изменения в отображении складов в WB API с 21 декабря
+
+Добавили поля `countryName` — страна отгрузки — и `cargoType` — тип товара — в ответы методов:
+
+- Остатки на складах WB — [POST /api/analytics/v1/stocks-report/wb-warehouses](/docs/openapi/analytics#tag/stocksReport/operation/postV1StocksReportWbWarehouses)
+- Остатки на складах продавца — [POST /api/analytics/v1/stocks-report/seller-warehouses](/docs/openapi/analytics#tag/stocksReport/operation/postV1StocksReportSellerWarehouses)
+- Данные по размерам — [POST /api/v2/stocks-report/products/sizes](/docs/openapi/analytics#tag/stocksReport/operation/postV2StocksReportProductsSizes)
+- Данные по складам — [POST /api/v2/stocks-report/offices](/docs/openapi/analytics#tag/stocksReport/operation/postV2StocksReportOffices)
+
+Склады WB теперь [отображаются](https://seller.wildberries.ru/news-v2/news-details?id=15884) таким образом:
+
+- в строках отчёта [Остатки на складах WB](/docs/openapi/analytics#tag/stocksReport/operation/postV1StocksReportWbWarehouses):
+
+Список значений
+
+- в строках отчёта [Данные по размерам](/docs/openapi/analytics#tag/stocksReport/operation/postV2StocksReportProductsSizes):
+
+Список значений
+
+- в строках отчёта [Данные по складам](/docs/openapi/analytics#tag/stocksReport/operation/postV2StocksReportOffices):
+
+Список значений
+
+- в строках отчётов по остаткам [Аналитики продавца CSV](/docs/openapi/analytics#tag/sellerAnalyticsCsv/operation/getV2NmReportDownloadsFileDownloadId):
+
+Список значений
+
+Новое
+
+## 21.12.2026
+
+Работа с товарами
+
+Медиафайлы
+
+Проверка статуса загрузки медиафайлов
+
+Добавили метод проверки статуса загрузки медиафайлов в карточку товара — [GET /api/content/v3/media/ {taskId} /status](/docs/openapi/item-management#tag/mediaFiles/operation/getV3MediaTaskIdStatus).
+
+ID задания на загрузку `taskId` возвращается в объекте `data` ответов методов загрузки:
+
+- медиафайла — [POST /content/v3/media/file](/docs/openapi/item-management#tag/mediaFiles/operation/postV3MediaFile)
+- медиафайлов по ссылкам — [POST /content/v3/media/save](/docs/openapi/item-management#tag/mediaFiles/operation/postV3MediaSave)
 
 Изменения
 
@@ -128,6 +182,20 @@ content_sha: 99d4a0d58459491f
 - `cpcMaxBid` — максимальная ставка для кампаний CPC
 - `cpmMaxBid` — максимальная ставка для кампаний CPM
 
+Устарело
+
+## 15.12.2026
+
+Критичное изменение
+
+Маркетинг и продвижение
+
+Статистика
+
+Отключение метода Статистика кампаний
+
+С **8 февраля** отключим метод получения статистики кампаний — [GET /adv/v3/fullstats](/docs/openapi/promotion#tag/statistics/operation/getV3Fullstats). Вместо него используйте актуальную версию метода — [GET /api/advert/v4/fullstats](/docs/openapi/promotion#tag/statistics/operation/getV4Fullstats).
+
 Новое
 
 ## 15.12.2026
@@ -155,37 +223,6 @@ content_sha: 99d4a0d58459491f
 - на английском языке для всех `locale`, кроме `ru`, для ПВЗ за пределами РФ
 - всегда на русском языке для ПВЗ в РФ
 
-Устарело
-
-## 15.12.2026
-
-Критичное изменение
-
-Маркетинг и продвижение
-
-Статистика
-
-Отключение метода Статистика кампаний
-
-С **8 февраля** отключим метод получения статистики кампаний — [GET /adv/v3/fullstats](/docs/openapi/promotion#tag/statistics/operation/getV3Fullstats). Вместо него используйте актуальную версию метода — [GET /api/advert/v4/fullstats](/docs/openapi/promotion#tag/statistics/operation/getV4Fullstats).
-
-Новое
-
-## 14.12.2026
-
-Заказы DBW
-
-Сборочные задания DBW
-
-Новые методы DBW
-
-Добавили методы для работы со списками сборочных заданий [DBW](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders):
-
-- Перевести сборочные задания на сборку — [POST /api/marketplace/v3/dbw/orders/status/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
-- Отменить сборочные задания — [POST /api/marketplace/v3/dbw/orders/status/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
-
-Новые методы заменят устаревшие методы [PATCH /api/v3/dbw/orders/{orderId}/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm) и [PATCH /api/v3/dbw/orders/{orderId}/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel). С **8 февраля** устаревшие методы будут отключены.
-
 Новое
 
 ## 14.12.2026
@@ -203,6 +240,23 @@ content_sha: 99d4a0d58459491f
 - по креативам — [POST /advert/v1/media/creatives/stats](/docs/openapi/promotion#tag/statistics/operation/postV1MediaCreativesStats)
 
 Текущий метод получения статистики по медиакампаниям [POST /adv/v1/stats](/docs/openapi/promotion#tag/statistics/operation/postV1Stats) будет отключен **15 февраля**.
+
+Новое
+
+## 14.12.2026
+
+Заказы DBW
+
+Сборочные задания DBW
+
+Новые методы DBW
+
+Добавили методы для работы со списками сборочных заданий [DBW](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders):
+
+- Перевести сборочные задания на сборку — [POST /api/marketplace/v3/dbw/orders/status/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
+- Отменить сборочные задания — [POST /api/marketplace/v3/dbw/orders/status/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
+
+Новые методы заменят устаревшие методы [PATCH /api/v3/dbw/orders/{orderId}/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm) и [PATCH /api/v3/dbw/orders/{orderId}/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel). С **8 февраля** устаревшие методы будут отключены.
 
 Новое
 
@@ -406,39 +460,8 @@ C **9 ноября** будем по-новому отображать скла�
 
 - в строках отчётов [Заказы](/docs/openapi/reports#tag/mainReports/operation/getV1SupplierOrders) и [Продажи](/docs/openapi/reports#tag/mainReports/operation/getV1SupplierSales): выделим СГТ-склады отгрузки в РФ с помощью значения поля `warehouseName` — `Склад WB СГТ РФ`. Будет доступно для заказов и продаж со значением `date` от 9 ноября
 
-Октябрь
-2026
+$
 
-Новое
-
-## 27.10.2026
-
-Общее
-
-API коммуникаций
-
-Новый метод API коммуникаций
-
-Добавили метод [GET /api/communications/v1/notifications](/docs/openapi/api-information#tag/newsApi/operation/getV1Notifications). С его помощью вы можете получать уведомления [WB Partners](https://seller.wildberries.ru/) на русском языке.
-
-Метод доступен только для продавцов из РФ.
-
-Устарело
-
-## 21.10.2026
-
-Поставки FBW
-
-Маркетинг и продвижение
-
-Отчёты
-
-Отключение песочниц Статистика, Поставки FBW, Продвижение
-
-C **5 ноября** отключим [песочницы](https://dev.wildberries.ru/sandbox) на следующих адресах:
-
-- https://statistics-api-sandbox.wildberries.ru
-- https://supplies-api-sandbox.wildberries.ru
-- https://advert-api-sandbox.wildberries.ru
+/$
 
 Мы используем [cookies](https://legal.wildberries.ru/global-confidentiality-policy/country/ru/lang/ru/#anchor-4.4), чтобы анализировать, как вы пользуетесь сайтом, и улучшать его

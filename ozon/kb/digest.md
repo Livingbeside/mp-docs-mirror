@@ -6,8 +6,8 @@ path: /digest
 source: "https://seller-edu.ozon.ru/libra/digest"
 updated: "2026-01-16 15:26:37"
 doc_id: 34908
-fetched_at: "2026-12-15T03:10:14Z"
-content_sha: 699f9866b435028c
+fetched_at: "2026-12-22T02:51:56Z"
+content_sha: 275d6eed9e53e1b5
 ---
 
 # Дайджест изменений
@@ -39,3 +39,4 @@ _Главная_
 - [Что нового в Базе знаний: 23-27 ноября](https://seller-edu.ozon.ru/libra/digest/chto-novogo-23-27-noyabrya)
 - [Что нового в Базе знаний: 30 ноября — 4 декабря](https://seller-edu.ozon.ru/libra/digest/chto-novogo-v-baze-znanii-30-noyabrya--4-dekabrya)
 - [Что нового в Базе знаний: 7—11 декабря](https://seller-edu.ozon.ru/libra/digest/chto-novogo-v-baze-znanii-711-dekabrya)
+- [Что нового в Базе знаний: 14—18 декабря](https://seller-edu.ozon.ru/libra/digest/chto-novogo-v-baze-1418-dec)

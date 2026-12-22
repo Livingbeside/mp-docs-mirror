@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /contract-for-sellers/contract-digital-goods/izmeneniya-v-dogovore-cifrovyh-tovarov
 source: "https://seller-edu.ozon.ru/libra/contract-for-sellers/contract-digital-goods/izmeneniya-v-dogovore-cifrovyh-tovarov"
-updated: "2026-11-11 10:15:07"
+updated: "2026-12-21 11:19:38"
 doc_id: 30492
-fetched_at: "2026-11-12T02:52:27Z"
-content_sha: 46396e0b3b1e73a5
+fetched_at: "2026-12-22T02:51:57Z"
+content_sha: 66246c8945a510ec
 ---
 
 # Все версии договора о размещении и реализации цифровых товаров
@@ -20,6 +20,7 @@ _Главная / Договоры для Продавцов на платфор
 
 | **Дата вступления в силу** | **Список изменений** | **Файл для скачивания** |
 | --- | --- | --- |
+| 14.12.2026 (опубликовано 14.12.2026 г.) | **С 14 декабря** **2026 года** п. 1.3 уточнили, что к подключению услуг Premium, Premium Plus и Premium Pro применяются положения Договора для продавцов товаров. |  |
 | 01.10.2026 ([опубликовано](https://seller.ozon.ru/media/news/zakon-o-platformennoj-ekonomike-vnosim-finalnye-pravki-v-dogovor/) 16.09.2026 г.) | **С 1 октября** уточним основания для отказа в активации личного кабинета (п. 3, п. 4, п. 6, п. 9 ). |  |
 | 1.07.2026 ([опубликовано](https://seller.ozon.ru/media/news/dogovor-chto-novogo-s-1-iyulya-2026-goda/) 30.06.2026 г.) | **С 1 июля** перенесли часть правил из договора в отдельный документ [«Общие условия сотрудничества с Ozon»](https://seller-edu.ozon.ru/libra/contract-for-sellers/general-terms/general-terms-of-partnership). |  |
 | 15.07.2025  (с дополнениями от 17 октября) опубликовано 15.07.2025 г. | **С 17 октября 2025 года** закрепим, что некоторые положения, влияющие на цифровые товары, могут быть не описаны в договоре о них — в этом случае опираемся на договор для продавцов обычных товаров  (п. 14.7). |  |

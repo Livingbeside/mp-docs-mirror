@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /fbo/warehouses/table-klastery
 source: "https://seller-edu.ozon.ru/libra/fbo/warehouses/table-klastery"
-updated: "2026-12-18 15:29:47"
+updated: "2026-12-21 13:37:42"
 doc_id: 690
-fetched_at: "2026-12-19T02:50:23Z"
-content_sha: 176ed67634171ed8
+fetched_at: "2026-12-22T02:51:57Z"
+content_sha: 9ed27055c7680def
 ---
 
 # Кластеры доставки
@@ -197,6 +197,8 @@ _Главная / Продажа со склада Ozon (FBO) / Склады, а
 Махачкала РФЦ
 
 Невинномысск
+
+Армавир РФЦ
 
 Невинномысск РФЦ
 
