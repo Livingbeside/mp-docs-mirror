@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-biznesa/rabota-s-vozvratami
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-biznesa/rabota-s-vozvratami"
-updated: "2026-11-02 15:14:13"
+updated: "2026-12-22 11:32:36"
 doc_id: 72899
-fetched_at: "2026-11-03T02:46:41Z"
-content_sha: f242fba60947508d
+fetched_at: "2026-12-23T02:43:41Z"
+content_sha: f2a8a9ea3fe803f0
 ---
 
 # Работа с отменами
@@ -46,7 +46,7 @@ _Главная / Ozon Доставка / Ozon Доставка для бизн�
 
 Покупатель отказался от заказа при получении.
 
-Вы не отгрузили нам заказ в течение 5 дней после перехода в статус **Готов к отгрузке**.
+Вы не отгрузили нам заказ в течение 10 дней после перехода в статус **Готов к отгрузке**.
 
 Вы отменили заказ.
 

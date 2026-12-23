@@ -2,14 +2,14 @@
 title: Информация о товарах в каталоге
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/getOfferMappings.md"
-fetched_at: "2026-12-22T02:55:03Z"
-content_sha: 45f0c338d6ce7823
+fetched_at: "2026-12-23T02:46:49Z"
+content_sha: 849f035f6d348e63
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.73.3
+    content: Diplodoc Platform v5.74.1
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/business-offer-mappings/getOfferMappings.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/getOfferMappings.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/business-offer-mappings/getOfferMappings.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
 
 <!-- source: ru/api/business-offer-mappings/getOfferMappings.md -->
 <div class="openapi">
@@ -84,7 +84,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/business-offer-mappings/schemas.yaml#/CatalogLanguageType
+        /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/business-offer-mappings/schemas.yaml#/CatalogLanguageType
 headers: []
 body: |-
   {
@@ -3146,6 +3146,26 @@ _Enum:_{.json-schema-reset .json-schema-value} `UPLOADING`, `UPLOADED`, `FAILED`
 || **Name** | **Description** ||
 ||
 
+_marketUrl_{.json-schema-reset .json-schema-property}
+{.table-cell}|
+**Type**: [Url](#entity-Url)
+
+Ссылка на копию изображения в хранилище Маркета.
+Параметр может отсутствовать, например если изображение еще загружается или загрузка завершилась ошибкой.
+
+Если вы передали изображение по ссылке, в `url` возвращается исходная ссылка.
+Если вы загрузили файл в кабинете, значения `url` и `marketUrl` могут совпадать.
+
+
+_Min length:_{.json-schema-reset .json-schema-assertion} `1`
+
+_Max length:_{.json-schema-reset .json-schema-assertion} `2000`
+
+_Example:_{.json-schema-reset .json-schema-example} `example`
+{.table-cell}
+||
+||
+
 _title_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: string
@@ -3198,6 +3218,7 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
 ```json translate=no
 {
   "url": "example",
+  "marketUrl": null,
   "title": "example",
   "uploadState": "UPLOADING"
 }
@@ -3251,6 +3272,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
 [
   {
     "url": "example",
+    "marketUrl": null,
     "title": "example",
     "uploadState": "UPLOADING"
   }
@@ -3277,6 +3299,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
 [
   {
     "url": "example",
+    "marketUrl": null,
     "title": "example",
     "uploadState": "UPLOADING"
   }
@@ -3303,6 +3326,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
 [
   {
     "url": "example",
+    "marketUrl": null,
     "title": "example",
     "uploadState": "UPLOADING"
   }
@@ -3322,6 +3346,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
   "videos": [
     {
       "url": "example",
+      "marketUrl": null,
       "title": "example",
       "uploadState": "UPLOADING"
     }
@@ -3578,6 +3603,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
     "videos": [
       {
         "url": "example",
+        "marketUrl": null,
         "title": "example",
         "uploadState": "UPLOADING"
       }
@@ -3677,6 +3703,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
       "videos": [
         {
           "url": "example",
+          "marketUrl": null,
           "title": "example",
           "uploadState": "UPLOADING"
         }
@@ -3798,6 +3825,7 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
     "videos": [
       {
         "url": null,
+        "marketUrl": null,
         "title": "example",
         "uploadState": "UPLOADING"
       }
@@ -4214,6 +4242,7 @@ _offer_{.json-schema-reset .json-schema-property}
     "videos": [
       {
         "url": null,
+        "marketUrl": null,
         "title": "example",
         "uploadState": "UPLOADING"
       }

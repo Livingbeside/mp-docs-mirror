@@ -2,14 +2,14 @@
 title: Информация о заказах в магазине
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md"
-fetched_at: "2026-12-22T02:56:01Z"
-content_sha: 1dd4aa369c6dd0ab
+fetched_at: "2026-12-23T02:47:57Z"
+content_sha: ae2b31205bc4a1b4
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.73.3
+    content: Diplodoc Platform v5.74.1
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/orders/getOrders.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
 
 <!-- source: ru/api/orders/getOrders.md -->
 <div class="openapi">
@@ -94,7 +94,7 @@ searchParams:
       uniqueItems: true
       items:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderStatusType
+          /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderStatusType
   - description: >
       Этап обработки заказа (статус `PROCESSING`) или причина отмены заказа
       (статус `CANCELLED`).
@@ -176,7 +176,7 @@ searchParams:
       uniqueItems: true
       items:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderSubstatusType
+          /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderSubstatusType
   - description: >
       Начальная дата для фильтрации заказов по дате оформления.
 
@@ -309,7 +309,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderDeliveryDispatchType
+        /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderDeliveryDispatchType
   - description: |
       Фильтрация заказов по типам:
 
@@ -371,7 +371,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderBuyerType
+        /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/orders/schemas.yaml#/OrderBuyerType
   - name: page
     description: >
       {% note warning "Параметр устарел и будет отключен 05.10.2026." %}

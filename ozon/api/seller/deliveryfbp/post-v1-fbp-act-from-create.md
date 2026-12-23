@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 3d433949142a55a5
+content_sha: aafaf9a4d9dfe88b
 ---
 
 # Сгенерировать акт приёмки
@@ -23,6 +23,7 @@ content_sha: 3d433949142a55a5
 **Тело запроса** (`application/json`):
 
 - `supply_id` — string **обязательный**. Идентификатор поставки.
+- `language` — string (RU, EN, TR, ZH_HANS). Язык ответа: - `RU` — русский; - `EN` — английский; - `TR` — турецкий; - `ZH_HANS` — китайский. По умолчанию: `RU`.
 
 ## Ответы
 

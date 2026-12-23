@@ -2,14 +2,14 @@
 title: Получение файла со штрихкодами
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBarcodesReport.md"
-fetched_at: "2026-12-22T02:54:58Z"
-content_sha: 1a8ed2a8eab66c77
+fetched_at: "2026-12-23T02:46:44Z"
+content_sha: 4ca32dc60e90f814
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.73.3
+    content: Diplodoc Platform v5.74.1
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/reports/generateBarcodesReport.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBarcodesReport.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateBarcodesReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
 
 <!-- source: ru/api/reports/generateBarcodesReport.md -->
 <div class="openapi">
@@ -124,7 +124,7 @@ schema:
         `supplyRequestId`, но не оба сразу.
       $ref: '#/$defs/SupplyRequestId'
   $defs:
-    /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/supply-requests/schemas.yaml#/SupplyRequestId:
+    /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/supply-requests/schemas.yaml#/SupplyRequestId:
       type: integer
       format: int64
       minimum: 1

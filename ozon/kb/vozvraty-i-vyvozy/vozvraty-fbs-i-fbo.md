@@ -6,8 +6,8 @@ path: /vozvraty-i-vyvozy/vozvraty-fbs-i-fbo
 source: "https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo"
 updated: "2026-06-08 12:43:05"
 doc_id: 47259
-fetched_at: "2026-09-15T02:17:59Z"
-content_sha: 9bed43365d25823f
+fetched_at: "2026-12-23T02:43:40Z"
+content_sha: a8510ff84914d2f2
 ---
 
 # Клиентские возвраты FBS и FBO
@@ -15,7 +15,7 @@ content_sha: 9bed43365d25823f
 _Главная / Клиентские возвраты и вывозы товаров_
 
 ## Вложенные разделы
-- [Отправка некачественных возвратов в пункт получения](https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/vozvraty-nenadlezhashchego-kachestva)
+- [Как получить некачественные возвраты](https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/vozvraty-nenadlezhashchego-kachestva)
 - [Отправка качественных возвратов на объекты Ozon](https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/vozvraty-nadlezhashchego-kachestva)
 - [Статусы возвратов, компенсаций и отмен](https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/statusy-vozvratov-i-kompensacii)
 - [Как отслеживать возвраты от покупателей](https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/kak-otslezhivat-vozvraty)

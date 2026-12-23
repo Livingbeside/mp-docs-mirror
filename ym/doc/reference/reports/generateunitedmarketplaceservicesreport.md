@@ -2,14 +2,14 @@
 title: Отчет по стоимости услуг
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md"
-fetched_at: "2026-12-22T02:55:42Z"
-content_sha: 1b542be9210803b1
+fetched_at: "2026-12-23T02:47:42Z"
+content_sha: 46786467e88d9e82
 ---
 
 ---
 metadata:
   - name: generator
-    content: Diplodoc Platform v5.73.3
+    content: Diplodoc Platform v5.74.1
 alternate:
   - https://yandex.ru/dev/market/partner-api/doc/en/reference/reports/generateUnitedMarketplaceServicesReport.md
   - https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22779938
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -47,14 +47,14 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+        /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
   - description: Язык отчета или документа.
     name: language
     in: query
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
+        /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
 headers: []
 body: |-
   {
@@ -190,12 +190,12 @@ schema:
         format: int64
         minimum: 1
   $defs:
-    /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Year:
+    /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Year:
       description: Год.
       type: integer
       format: int32
       example: 2025
-    /home/sandbox/.ya/build/build_root/eer7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Month:
+    /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Month:
       description: Номер месяца.
       type: integer
       format: int32
@@ -1076,6 +1076,49 @@ servicePriceBeforeTariff
 number
 ||
 || LOCALITY_COEFFICIENT | localityCoefficient | Информация об услуге/Коэффициент локальности | number ||
+|| NETTING | netting | Информация об услуге/Скидка за участие в совместных акциях | number ||
+|| SERVICE_DATE_TIME | serviceDateTime | Информация об услуге/Дата и время оказания услуги | string ||
+|| ACT_DATE | actDate | Информация об услуге/Дата формирования акта | string ||
+|| SERVICE_PRICE | servicePrice | Информация об услуге/Стоимость услуги | number ||
+|#
+
+{% endcut %}
+
+{% cut "Лист **Сборка и распределение заказов** (файл **order_assembly**)" %}
+
+#|
+|| **Название колонки в CSV** | **Название колонки в JSON** | **Название колонки в XLSX** | **Тип значения** ||
+|| BUSINESS_ID | businessId | Информация о бизнесе/ID бизнес-аккаунта | integer ||
+|| PLACEMENT_MODEL | placementModel | Информация о бизнесе/Модели работы | string ||
+|| PARTNER_ID | partnerId | Информация о бизнесе/ID магазинов | integer ||
+|| PARTNER_NAME | partnerName | Информация о бизнесе/Названия магазинов | string ||
+|| INN | inn | Информация о бизнесе/ИНН | string ||
+|| PLACEMENT_CONTRACT | placementContract | Информация о бизнесе/Номера договоров на размещение | string ||
+|| PROMOTION_CONTRACT | promotionContract | Информация о бизнесе/Номера договоров на продвижение | string ||
+|| ORDER_ID | orderId | Информация о заказе и товаре/Номер заказа или отгрузки | integer ||
+||
+ORDER_CREATION_DATE_TIME
+|
+orderCreationDateTime
+|
+Информация о заказе и товаре/Дата создания заказа или возврата
+|
+string
+||
+|| SHOP_SKU | shopSku | Информация о заказе и товаре/Ваш SKU | string ||
+|| OFFER_NAME | offerName | Информация о заказе и товаре/Название товара | string ||
+|| PRICE | price | Информация о заказе и товаре/Ваша цена за шт. | number ||
+|| COUNT | count | Информация о заказе и товаре/Количество, шт. | integer ||
+|| WEIGHT | weight | Информация о заказе и товаре/Вес, кг | number ||
+|| DIMENSIONAL_WEIGHT | dimensionalWeight | Информация о заказе и товаре/Объёмный вес, кг | number ||
+|| VOLUME | volume | Информация о заказе и товаре/Объем, л | number ||
+|| LENGTH | length | Информация о заказе и товаре/Длина, см | number ||
+|| WIDTH | width | Информация о заказе и товаре/Ширина, см | number ||
+|| HEIGHT | height | Информация о заказе и товаре/Высота, см | number ||
+|| DIMENSIONS_SUM | dimensionsSum | Информация о заказе и товаре/Сумма трёх измерений, см | number ||
+|| SERVICE_NAME | serviceName | Информация об услуге/Услуга | string ||
+|| TARIFF | tariff | Информация об услуге/Тариф за шт. | number ||
+|| UNIT | unit | Информация об услуге/Единица измерения | string ||
 || NETTING | netting | Информация об услуге/Скидка за участие в совместных акциях | number ||
 || SERVICE_DATE_TIME | serviceDateTime | Информация об услуге/Дата и время оказания услуги | string ||
 || ACT_DATE | actDate | Информация об услуге/Дата формирования акта | string ||

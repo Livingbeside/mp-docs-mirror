@@ -1,16 +1,16 @@
 ---
-title: Отправка некачественных возвратов в пункт получения
+title: Как получить некачественные возвраты
 marketplace: ozon
 kind: article
 path: /vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/vozvraty-nenadlezhashchego-kachestva
 source: "https://seller-edu.ozon.ru/libra/vozvraty-i-vyvozy/vozvraty-fbs-i-fbo/vozvraty-nenadlezhashchego-kachestva"
-updated: "2026-12-21 12:53:35"
+updated: "2026-12-22 11:42:03"
 doc_id: 36414
-fetched_at: "2026-12-22T02:51:57Z"
-content_sha: 147848659506f12a
+fetched_at: "2026-12-23T02:43:40Z"
+content_sha: 40e66129cde59338
 ---
 
-# Отправка некачественных возвратов в пункт получения
+# Как получить некачественные возвраты
 
 _Главная / Клиентские возвраты и вывозы товаров / Клиентские возвраты FBS и FBO_
 

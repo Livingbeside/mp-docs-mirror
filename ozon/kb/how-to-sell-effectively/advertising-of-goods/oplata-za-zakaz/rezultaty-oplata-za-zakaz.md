@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /how-to-sell-effectively/advertising-of-goods/oplata-za-zakaz/rezultaty-oplata-za-zakaz
 source: "https://seller-edu.ozon.ru/libra/how-to-sell-effectively/advertising-of-goods/oplata-za-zakaz/rezultaty-oplata-za-zakaz"
-updated: "2026-12-21 10:31:20"
+updated: "2026-12-22 10:00:21"
 doc_id: 25630
-fetched_at: "2026-12-22T02:51:57Z"
-content_sha: 8ab50265cf83b2dd
+fetched_at: "2026-12-23T02:43:41Z"
+content_sha: b2f72117e1d8058c
 ---
 
 # Как посмотреть результаты продвижения в «Оплате за заказ»
@@ -66,7 +66,7 @@ _Главная / Продвижение / Продвижение товаров
 
 В разделе «Оплата за заказ»
 
-В разделе **[Продвижение → Оплата за заказ](https://seller.ozon.ru/app/advertisement/product/cpo/all)**[ ](https://seller.ozon.ru/app/advertisement/product/cpo/all)**[→ Все товары](https://seller.ozon.ru/app/advertisement/product/cpo/all)** выберите период, за который хотите посмотреть метрики по продвижению всех товаров:
+В разделе **[Продвижение → Оплата за заказ](https://seller.ozon.ru/app/advertisement/product/cpo/all)**[ ](https://seller.ozon.ru/app/advertisement/product/cpo/all)**[→ Все товары](https://seller.ozon.ru/app/advertisement/product/cpo/all)** в блоке **Показатели** выберите период, за который хотите посмотреть метрики по продвижению всех товаров:
 
 **Продажи в продвижении**:
 Из поиска — сумма, на которую вы продали в результате продвижения в поисковой выдаче, с учётом кампаний с оплатой за клики, если подключали. Учитываем продажи моделей товаров, объединённых в одну карточку. Здесь же показываем прирост продаж по сравнению с прогнозируемым объёмом, который вы получили бы без продвижения.

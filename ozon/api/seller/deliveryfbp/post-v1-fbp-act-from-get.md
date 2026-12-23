@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 9c82b01dab6d1745
+content_sha: 037e5c95bffafb92
 ---
 
 # Получить статус генерации акта приёмки
@@ -23,6 +23,7 @@ content_sha: 9c82b01dab6d1745
 **Тело запроса** (`application/json`):
 
 - `file_uuid` — string **обязательный**. Идентификатор акта приёмки.
+- `language` — string (RU, EN, TR, ZH_HANS). Язык ответа: - `RU` — русский; - `EN` — английский; - `TR` — турецкий; - `ZH_HANS` — китайский. По умолчанию: `RU`.
 
 ## Ответы
 

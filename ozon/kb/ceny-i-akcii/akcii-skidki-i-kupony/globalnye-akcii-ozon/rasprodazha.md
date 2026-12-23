@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ceny-i-akcii/akcii-skidki-i-kupony/globalnye-akcii-ozon/rasprodazha
 source: "https://seller-edu.ozon.ru/libra/ceny-i-akcii/akcii-skidki-i-kupony/globalnye-akcii-ozon/rasprodazha"
-updated: "2026-12-14 08:26:35"
+updated: "2026-12-22 07:26:24"
 doc_id: 12376
-fetched_at: "2026-12-15T03:10:15Z"
-content_sha: 60ec0f68874b87e4
+fetched_at: "2026-12-23T02:43:41Z"
+content_sha: 95eebd8c5b302e52
 ---
 
 # Распродажи Ozon
@@ -126,8 +126,6 @@ Ozon регулярно проводит масштабные распродаж
 ## FBO
 
 На наших складах должно быть столько ваших товаров, чтобы хватило на весь период акций. Раздел **[Доступность товаров](https://seller.ozon.ru/app/analytics/supply/goods-availability/index)** и рекомендации по товарам при создании заявки подскажут примерные объёмы продукции, которые потребуются в акции. А раздел **[Аналитика → Планирование поставок → Локальность продаж](https://seller.ozon.ru/app/analytics/sales-geography/local-packaging)** подскажет, на какие склады и сколько товаров отвезти, чтобы повысить показатель и меньше платить за логистику.
-
-Можете не ждать конца акции и получить деньги за товары на нашем складе ещё до их продажи. Для этого оформите [«Деньги до продаж»](https://invest.ozon.ru/borrower/cabinet/money-first/?perehod=sellerEdu_saleSeasons) — спишем с вас долг, когда товары продадутся. [Узнать о других финсервисах](/fintech)
 
 При отправке кросс-докингом учитывайте сроки поставки для каждого направления — отправляйте товары заранее, чтобы они успели поступить на склад до начала акции.
 

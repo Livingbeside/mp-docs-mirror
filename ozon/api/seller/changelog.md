@@ -5,12 +5,18 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: e705f94310e0438f
+content_sha: 6005681d7e094130
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 22 декабря 2026
+
+| Метод | Изменение |
+|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
+| [/v1/fbp/act-from/create](#operation/FbpAPI_FbpCreateAct) <br> [/v1/fbp/act-from/get](#operation/FbpAPI_FbpCheckActState) | Добавили параметр `language` в запрос метода. |
 
 ## 17 декабря 2026
 
