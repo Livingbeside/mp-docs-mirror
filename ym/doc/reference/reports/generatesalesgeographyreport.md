@@ -2,8 +2,8 @@
 title: Отчет по географии продаж
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateSalesGeographyReport.md"
-fetched_at: "2026-12-23T02:47:32Z"
-content_sha: d181e228b1474fd5
+fetched_at: "2026-12-24T02:47:54Z"
+content_sha: 59625ee8095277fc
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateSalesGeographyReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -37,6 +37,8 @@ alternate:
 
 <!-- markdownlint-disable-file -->
 
+[Deprecated](*Deprecated){.openapi-deprecated}
+
 ```openapi-sandbox translate=no
 presentation: drawer
 pathParams: []
@@ -47,7 +49,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/2mv0/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+        /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
 headers: []
 body: |-
   {
@@ -148,9 +150,18 @@ host: https://api.partner.market.yandex.ru
 {% endcut %}
 <!-- endsource: ru/_auto/method_scopes/generateSalesGeographyReport.md -->
 
-Запускает генерацию отчета по географии продаж. [Что это за отчет](https://yandex.ru/support/marketplace/ru/analytics/sales-geography)
+{% note warning "Метод устарел" %}
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md).
+Отчет по географии продаж больше не содержит данных. Удалите вызов этого метода из интеграции.
+С 11 января 2027 года доля запросов, которые возвращают ошибку 403, будет увеличиваться.
+С 8 февраля 2027 года метод перестанет принимать запросы на генерацию отчета.
+
+{% endnote %}
+
+Запускает генерацию отчета по географии продаж.
+
+Узнать статус ранее запрошенного отчета и получить ссылку на готовый файл можно в течение срока его хранения.
+Для этого используйте [POST v3/businesses/{businessId}/reports/info](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/getBusinessReportInfo.md).
 
 <!-- source: ru/_auto/reports/locality/locality_offers_report_v2.md -->
 Пояснение к колонкам отчета:
@@ -218,10 +229,6 @@ integer
 
 {% endnote %}
 <!-- endsource: ru/_includes/common/report-data-period-400-days.md -->
-
-**Пошаговые инструкции**
-
-* [Заказать отчёт или документ](https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/reports.md#generate)
 
 <!-- source: ru/_auto/method_limits/generateSalesGeographyReport.md -->
 |<div style="text-align: left;">**⚙️ Лимит без подписки:** 1 запрос в 2 минуты<br>**⭐️ [Лимит с подпиской Медиум](https://yandex.ru/support/marketplace/ru/marketing/subscription):** 1 запрос в минуту</div>|

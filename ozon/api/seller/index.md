@@ -4,7 +4,7 @@ api: ozon-seller
 spec_version: 2.1
 operations: 498
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 4aa8e8218472434f
+content_sha: 18292eb6e5f1d1fd
 ---
 
 # Документация Ozon Seller API
@@ -19,8 +19,6 @@ content_sha: 4aa8e8218472434f
 > [Инструкции по работе с маркетплейсом](https://seller-edu.ozon.ru)
 
 > [Информационная платформа и сообщество разработчиков Ozon for dev](https://dev.ozon.ru/)
-
-[](https://dev.ozon.ru/event/223-Obnovleniia-vitriny-Servisy-dlia-biznesa/)
 
 Версия спеки: `2.1` · методов: **498** · разделов справки: **29**
 

@@ -2,8 +2,8 @@
 title: Заявки на поставку товаров на склад, вывоз или утилизацию
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/supplies.md"
-fetched_at: "2026-12-23T02:46:31Z"
-content_sha: f1d3366f87f8617f
+fetched_at: "2026-12-24T02:46:43Z"
+content_sha: 498e6b79b40c8996
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/supplies.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
 
 # Заявки на поставку товаров на склад, вывоз или утилизацию
 
@@ -174,11 +174,6 @@ sequenceDiagram
 
 #|
 || **Отчет или метод API** | **Какую информацию дает**  ||
-
-|| [Отчет по оборачиваемости](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateGoodsTurnoverReport.md) |
-Как ваши товары продаются cо складов Маркета.
-
-Вовремя поставляйте на склад товары, которые заканчиваются, и забирайте те, которые раскупаются медленно. ||
 
 || [Отчет по движению товаров](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateGoodsMovementReport.md) | Сколько товаров поставлено, заказано, возвращено покупателями, перемещено на другой склад или вывезено вами. ||
 

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/commissions-tariffs-ozon/rashody-ozon-dostavka-dlya-biznesa
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-ozon-dostavka-dlya-biznesa"
-updated: "2026-11-12 15:56:25"
+updated: "2026-12-23 15:24:19"
 doc_id: 75030
-fetched_at: "2026-11-13T02:53:58Z"
-content_sha: 6bec353754714c29
+fetched_at: "2026-12-24T02:43:56Z"
+content_sha: 76aede7c52a27576
 ---
 
 # Ozon Доставка для бизнеса: расходы на доставку, невыкупы, отмены и другие услуги
@@ -145,9 +145,19 @@ _Главная / Комиссии и тарифы / Комиссии и тар�
 
 С 16 июня по 31 декабря 2026 года действуют специальные тарифы на услугу.
 
-[Скачать таблицу с тарифами](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/commissions-tariffs/Ozon-logistica/tariffs-logistika-ozon-dostavka-16-06-26_1781508677.xlsx)
+[Скачать таблицу с тарифами](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/commissions-tariffs/Ozon-logistica/tariffs-logistika-ozon-dostavka-2412-31122026_HW0oU4hAuJ.xlsx)
 
-С 30 октября 2026 г.
+С 24 декабря 2026 г.
+
+Тариф на логистику** **зависит от объёма отправления и конкретного направления доставки. Кластеры определяем по точке приёма отправления.
+
+[Посмотреть адреса и кластеры пунктов приёма](https://seller-edu.ozon.ru/fbs/punkty-priema)
+
+Если определить кластер отправки или назначения по техническим причинам не удалось, начислим плату по универсальному тарифу в зависимости от объёма отправления.
+
+[Скачать таблицу с тарифами](https://cdn.ozone.ru/s3/ozon-disk-api/Seller-edu/files/commissions-tariffs/Ozon-logistica/tariffs-logistika-ozon-dostavka-24122026_WssajscVcO.xlsx)
+
+С 30 октября по 23 декабря 2026 г.
 
 Тариф на логистику** **зависит от объёма отправления и конкретного направления доставки. Кластеры определяем по точке приёма отправления.
 

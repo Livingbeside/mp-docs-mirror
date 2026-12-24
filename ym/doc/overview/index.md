@@ -2,8 +2,8 @@
 title: Обзор методов
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/overview/index.md"
-fetched_at: "2026-12-23T02:46:36Z"
-content_sha: c8e2c150efc31fb8
+fetched_at: "2026-12-24T02:46:47Z"
+content_sha: 09c23ece403f3db0
 ---
 
 ---
@@ -17,12 +17,12 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/overview/index.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22814705
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
 
 # Обзор методов
 
@@ -58,7 +58,8 @@ alternate:
 
 В зависимости от типа отчета может потребоваться как `businessId`, так и `campaignId`. [Как получить](#get-id)
 
-Например, чтобы запустить генерацию отчета по оборачиваемости — [POST v2/reports/goods-turnover/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateGoodsTurnoverReport.md), необходим идентификатор кампании — `campaignId`.
+Например, чтобы заказать отчет по движению товаров, укажите идентификатор кампании `campaignId` в запросе
+[POST v2/reports/goods-movement/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateGoodsMovementReport.md).
 
 [Запросы к reports](https://yandex.ru/dev/market/partner-api/doc/ru/overview/business.md#otchety)
 

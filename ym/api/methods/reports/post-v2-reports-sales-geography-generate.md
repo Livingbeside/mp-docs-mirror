@@ -12,27 +12,34 @@ tags:
   - express
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
-deprecated: false
-content_sha: 2cb639981c27061b
+deprecated: true
+content_sha: 950e29ac935133b2
 ---
 
 # Отчет по географии продаж
 
 `POST /v2/reports/sales-geography/generate`
 
+> ⚠️ Метод помечен как **deprecated**.
+
 {% include notitle [access](../../_auto/method_scopes/generateSalesGeographyReport.md) %}
 
-Запускает генерацию отчета по географии продаж. [Что это за отчет](https://yandex.ru/support/marketplace/ru/analytics/sales-geography)
+{% note warning "Метод устарел" %}
 
-Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
+Отчет по географии продаж больше не содержит данных. Удалите вызов этого метода из интеграции.
+С 11 января 2027 года доля запросов, которые возвращают ошибку 403, будет увеличиваться.
+С 8 февраля 2027 года метод перестанет принимать запросы на генерацию отчета.
+
+{% endnote %}
+
+Запускает генерацию отчета по географии продаж.
+
+Узнать статус ранее запрошенного отчета и получить ссылку на готовый файл можно в течение срока его хранения.
+Для этого используйте [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports](../../_auto/reports/locality/locality_offers_report_v2.md) %}
 
 {% include notitle [tariff-period](../../_includes/common/report-data-period-400-days.md) %}
-
-**Пошаговые инструкции**
-
-* [Заказать отчёт или документ](../../step-by-step/reports.md#generate)
 
 {% include notitle [limit](../../_auto/method_limits/generateSalesGeographyReport.md) %}
 

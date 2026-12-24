@@ -9,27 +9,29 @@ tags:
   - fby
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
-deprecated: false
-content_sha: 20c66e067585e0f9
+deprecated: true
+content_sha: 491101c0ecf89db1
 ---
 
 # Отчет по оборачиваемости
 
 `POST /v2/reports/goods-turnover/generate`
 
+> ⚠️ Метод помечен как **deprecated**.
+
 {% include notitle [access](../../_auto/method_scopes/generateGoodsTurnoverReport.md) %}
 
-Запускает генерацию отчета по оборачиваемости за заданную дату. [Что это за отчет](https://yandex.ru/support/marketplace/ru/storage/logistics#turnover)
+Запускает генерацию отчета по оборачиваемости за заданную дату.
+
+Данные для отчета больше не обновляются. Отключите автоматические запросы к методу до 11 января 2027 года.
+С 11 января доля запросов с ошибкой `403 Forbidden` будет увеличиваться.
+С 8 февраля 2027 года заказать отчет через API будет нельзя.
 
 Узнать статус генерации и получить ссылку на готовый отчет можно с помощью запроса [POST v3/businesses/{businessId}/reports/info](../../reference/reports/getBusinessReportInfo.md).
 
 {% include notitle [reports](../../_auto/reports/turnover/turnover.md) %}
 
 {% include notitle [tariff-period](../../_includes/common/report-data-period-unchanged.md) %}
-
-**Пошаговые инструкции**
-
-* [Заказать отчёт или документ](../../step-by-step/reports.md#generate)
 
 {% include notitle [limit](../../_auto/method_limits/generateGoodsTurnoverReport.md) %}
 
