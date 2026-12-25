@@ -2,8 +2,8 @@
 title: Получение отзывов о товарах продавца
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/goods-feedback/getGoodsFeedbacks.md"
-fetched_at: "2026-12-24T02:47:43Z"
-content_sha: bba52f0a88176f0e
+fetched_at: "2026-12-25T02:42:03Z"
+content_sha: 1f69174a66169652
 ---
 
 ---
@@ -17,12 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/goods-feedback/getGoodsFeedbacks.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
     rel: describedby
 ---
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
+> **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
+
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
 
 <!-- source: ru/api/goods-feedback/getGoodsFeedbacks.md -->
 <div class="openapi">
@@ -175,20 +177,6 @@ schema:
       items:
         type: integer
         format: int32
-    modelIds:
-      description: "{% note warning \"Параметр устарел и будет отключен 19.10.2026.\" %}\n\n\_\n\n{% endnote %}\n\nФильтр по идентификатору модели товара.\n\nПолучить идентификатор модели можно с помощью одного из запросов:\n\n* [POST\_v2/businesses/{businessId}/offer-mappings](../../reference/business-offer-mappings/getOfferMappings.md);\n\n* [POST\_v2/businesses/{businessId}/offer-cards](../../reference/content/getOfferCardsContentStatus.md).\n"
-      deprecated: true
-      x-deprecation-config:
-        shutdown-date: '2026-10-19'
-      x-hidden: true
-      type: array
-      uniqueItems: true
-      maxItems: 20
-      nullable: true
-      minItems: 1
-      items:
-        type: integer
-        format: int64
     offerIds:
       description: |
         Фильтр по идентификатору товара.
@@ -208,7 +196,7 @@ schema:
       description: Фильтр отзывов за баллы Плюса.
       type: boolean
   $defs:
-    /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/goods-feedback/schemas.yaml#/FeedbackReactionStatusType:
+    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/goods-feedback/schemas.yaml#/FeedbackReactionStatusType:
       description: |
         Статус реакции на отзыв:
 

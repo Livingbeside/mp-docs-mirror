@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-prodavcov/fbo
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/fbo"
-updated: "2026-12-02 09:17:36"
+updated: "2026-12-24 11:09:41"
 doc_id: 36161
-fetched_at: "2026-12-03T02:55:38Z"
-content_sha: d0b50b688dd60548
+fetched_at: "2026-12-25T02:38:27Z"
+content_sha: fc7b0a1f39bee822
 ---
 
 # Ozon Доставка для продавцов на FBO
@@ -74,7 +74,9 @@ UDS — если ваш интернет-магазин создан на это
 
 ## Маркировка «Честный знак»
 
-**При подключении собственной площадки ****[через Seller API](https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/kak-podkluchit-ozon-dostavku#%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%D1%8F-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5-ozon)**** или с помощью ****[готовых решений](https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/kak-podkluchit-ozon-dostavku#%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BD%D0%B0%D1%88%D0%B8%D1%85-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%91%D1%80%D0%BE%D0%B2)**
+**При подключении собственной площадки ****[через Seller API](https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/kak-podkluchit-ozon-dostavku#%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%D1%8F-api-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5-ozon)**** или с помощью ****[готовых решений](https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/kak-podkluchit-ozon-dostavku#%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B5-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F)**
+
+Чтобы получать по Seller API коды маркировки заказанных товаров, включите в карточке товара признак [«Нужен код маркировки»](https://seller-edu.ozon.ru/libra/work-with-goods/trebovaniya-k-kartochkam-tovarov/product-information/obyazatelnaya-markirovka-tovarov#%D0%BA%D0%B0%D0%BA-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%8F%D0%B5%D0%BC-%D1%87%D1%82%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80-%D0%BF%D0%BE%D0%B4%D0%BB%D0%B5%D0%B6%D0%B8%D1%82-%D0%BE%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B8-%D0%BC%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5-%C2%AB%D1%87%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B8-%D0%B7%D0%BD%D0%B0%D0%BA%C2%BB). С этого момента будем сканировать коды маркировки при приёмке и передавать их вам по API.
 
 1. После оформления заказа отправьте покупателю авансовый чек без кодов маркировки.
 2. Чтобы узнать, какие коды маркировки у заказанных товаров, воспользуйтесь методом **v1/posting/marks** Seller API.

@@ -2,8 +2,8 @@
 title: Калькулятор стоимости услуг
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md"
-fetched_at: "2026-12-24T02:47:05Z"
-content_sha: beb3458c34fc02c9
+fetched_at: "2026-12-25T02:41:32Z"
+content_sha: 8e7625ae87af1d66
 ---
 
 ---
@@ -17,12 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
     rel: describedby
 ---
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
+> **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
+
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
 
 <!-- source: ru/api/tariffs/calculateTariffs.md -->
 <div class="openapi">
@@ -89,7 +91,7 @@ schema:
             minimum: 0
             exclusiveMinimum: true
           price:
-            description: Цена товара в рублях.
+            description: Цена товара в валюте расчета.
             type: number
             minimum: 0
             exclusiveMinimum: true
@@ -122,7 +124,7 @@ schema:
             minimum: 1
             default: 1
   $defs:
-    /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SellingProgramType:
+    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SellingProgramType:
       description: |
         Модель работы:
 
@@ -138,29 +140,31 @@ schema:
         - DBS
         - EXPRESS
         - LAAS
-    /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/PaymentFrequencyType:
+    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/PaymentFrequencyType:
       description: >
-        Частота выплат:
+        Для магазинов в России доступны только выплаты каждый день (`DAILY`) или
+        раз в неделю (`WEEKLY`). Для еженедельных выплат укажите отсрочку в
+        параметре `paymentDelayWeeks`.
 
 
-        * `DAILY` — ежедневно.
-
-        * `WEEKLY` — раз в неделю.
-
-        * `BIWEEKLY` — раз в две недели.
-
-        * `MONTHLY` — раз в месяц.
+        Если продаете товары из-за рубежа в Россию по модели `FBS` или `FBY`,
+        укажите `WEEKLY` и отсрочку в 1, 2 или 4 недели.
 
 
-        Подробнее о графике выплат читайте [в Справке Маркета для
-        продавцов](https://yandex.ru/support/marketplace/introduction/rates/acquiring.html).
+        На Market Yandex Go в Узбекистане выплаты доступны без отсрочки. Кроме
+        `DAILY` и `WEEKLY` можно выбрать выплаты раз в 2 недели (`BIWEEKLY`) или
+        раз в месяц (`MONTHLY`).
+
+
+        [Как график выплат влияет на стоимость перевода
+        платежей](https://yandex.ru/support/marketplace/ru/introduction/rates/acquiring.html).
       type: string
       enum:
         - DAILY
         - WEEKLY
         - BIWEEKLY
         - MONTHLY
-    /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
+    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
       type: string
       description: |
         Коды валют:
@@ -294,7 +298,7 @@ schema:
         - NAD
         - TL
         - UE
-    /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/CalculateTariffsParametersDTO:
+    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/CalculateTariffsParametersDTO:
       description: >-
         Параметры для расчета стоимости услуг. Обязательно необходимо указать
         параметр `campaignId` либо `sellingProgram`. Совместное использование
@@ -322,27 +326,31 @@ schema:
           $ref: '#/$defs/PaymentFrequencyType'
         paymentDelayWeeks:
           description: >
-            Отсрочка выплат при еженедельном графике — сколько недель назад были
-            доставлены заказы, за которые приходит выплата.
+            Отсрочка выплат в неделях.
 
 
-            Допустимые значения: 0, 1, 2 или 4.
+            Если передаете `paymentDelayWeeks`, обязательно укажите `frequency`.
 
 
-            Значения параметра `paymentDelayWeeks`, отличные от 0, допускаются
-            только вместе с параметром `frequency` равным 'WEEKLY'.
+            Для ежедневных выплат (`DAILY`) в России и для любого графика выплат
+            на Market Yandex Go в Узбекистане передайте `0` или пропустите
+            параметр.
 
-            Использование других значений параметра `frequency` совместно с
-            `paymentDelayWeeks` приведет к ошибке.
+
+            Для еженедельных выплат (`WEEKLY`) в России укажите `1`, `2` или
+            `4`. Это правило действует и при продажах из-за рубежа в Россию по
+            модели `FBS` или `FBY`.
           type: integer
           format: int32
           minimum: 0
           maximum: 4
         currency:
-          description: |
-            Валюта, в которой рассчитывается услуга.
+          description: >
+            Валюта расчета. Указывайте только вместе с `sellingProgram`.
 
-            Значение по умолчанию: `RUR`.
+
+            По умолчанию стоимость услуг рассчитывается в российских рублях
+            (`RUR`). Для расчета в узбекских сумах укажите `UZS`.
           $ref: '#/$defs/CurrencyType'
 bodyType: application/json
 method: post
@@ -376,14 +384,32 @@ host: https://api.partner.market.yandex.ru
 {% endcut %}
 <!-- endsource: ru/_auto/method_scopes/calculateTariffs.md -->
 
-Рассчитывает стоимость услуг Маркета для товаров с заданными параметрами. Порядок товаров в запросе и ответе сохраняется, чтобы определить,
-для какого товара рассчитана стоимость услуги.
+Рассчитывает примерную стоимость услуг Маркета для каждого товара. В ответе товары идут в том же порядке, что и в запросе.
 
-Обратите внимание: калькулятор осуществляет примерные расчеты. Финальная стоимость для каждого заказа зависит от предоставленных услуг.
+Итоговая стоимость зависит от того, какие услуги Маркет оказал по заказу.
 
-Если у вас оформлена подписка, сниженный тариф применится в расчетах. Подробнее о подписке для продавцов читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/marketing/subscription).
+**Как выбрать параметры расчета**
 
-В запросе можно указать либо параметр `campaignId`, либо `sellingProgram`. Совместное использование параметров приведет к ошибке.
+Для своего магазина укажите идентификатор кампании в `campaignId`. Параметры `sellingProgram` и `currency` не передавайте. [Как узнать идентификатор кампании](https://yandex.ru/dev/market/partner-api/doc/ru/reference/campaigns/getCampaigns.md).
+
+Используйте `campaignId`, если продаете товары из-за рубежа в Россию или хотите учесть сниженный тариф по подписке. [Как работает подписка для продавцов](https://yandex.ru/support/marketplace/ru/marketing/subscription).
+
+Для расчета без привязки к магазину укажите модель работы в `sellingProgram` вместо `campaignId`. Для Market Yandex Go дополнительно передайте `UZS` в параметре `currency`.
+
+**Как указать график выплат**
+
+Стоимость перевода платежа покупателя (`PAYMENT_TRANSFER`) зависит от частоты выплат и отсрочки. Чтобы рассчитать стоимость для заданного графика, выберите его из таблицы и передайте значения в `parameters`. При расчете по `campaignId` пропустите `frequency` и `paymentDelayWeeks`, чтобы использовать график выплат по договору магазина.
+
+| Продажи | Частота выплат (`frequency`) | Отсрочка в неделях (`paymentDelayWeeks`) |
+| --- | --- | --- |
+| В России | `DAILY` | `0` или пропустите параметр |
+| В России | `WEEKLY` | `1`, `2` или `4` |
+| Из-за рубежа в Россию по модели `FBS` или `FBY` | `WEEKLY` | `1`, `2` или `4` |
+| В Узбекистане на Market Yandex Go | `DAILY`, `WEEKLY`, `BIWEEKLY` или `MONTHLY` | `0` или пропустите параметр |
+
+Например, для еженедельных выплат с отсрочкой в 4 недели укажите `WEEKLY` в параметре `frequency` и `4` в `paymentDelayWeeks`.
+
+Если запрос выполнен успешно (`200 OK`), но в списке `tariffs` нет `PAYMENT_TRANSFER`, проверьте, подходит ли график выплат для вашего магазина.
 
 <!-- source: ru/_auto/method_limits/calculateTariffs.md -->
 |<div style="text-align: left;">**⚙️ Лимит:** 100 запросов в минуту</div>|
@@ -548,14 +574,13 @@ _Enum:_{.json-schema-reset .json-schema-value} `FBY`, `FBS`, `DBS`, `EXPRESS`, `
 
 ### PaymentFrequencyType {#entity-PaymentFrequencyType}
 
-Частота выплат:
+Для магазинов в России доступны только выплаты каждый день (`DAILY`) или раз в неделю (`WEEKLY`). Для еженедельных выплат укажите отсрочку в параметре `paymentDelayWeeks`.
 
-* `DAILY` — ежедневно.
-* `WEEKLY` — раз в неделю.
-* `BIWEEKLY` — раз в две недели.
-* `MONTHLY` — раз в месяц.
+Если продаете товары из-за рубежа в Россию по модели `FBS` или `FBY`, укажите `WEEKLY` и отсрочку в 1, 2 или 4 недели.
 
-Подробнее о графике выплат читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/introduction/rates/acquiring.html).
+На Market Yandex Go в Узбекистане выплаты доступны без отсрочки. Кроме `DAILY` и `WEEKLY` можно выбрать выплаты раз в 2 недели (`BIWEEKLY`) или раз в месяц (`MONTHLY`).
+
+[Как график выплат влияет на стоимость перевода платежей](https://yandex.ru/support/marketplace/ru/introduction/rates/acquiring.html).
 
 
 **Type**: string
@@ -620,9 +645,9 @@ _currency_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: [CurrencyType](#entity-CurrencyType)
 
-Валюта, в которой рассчитывается услуга.
+Валюта расчета. Указывайте только вместе с `sellingProgram`.
 
-Значение по умолчанию: `RUR`.
+По умолчанию стоимость услуг рассчитывается в российских рублях (`RUR`). Для расчета в узбекских сумах укажите `UZS`.
 
 
 Коды валют:
@@ -645,14 +670,13 @@ _frequency_{.json-schema-reset .json-schema-property}
 
 Частота выплат.
 
-Частота выплат:
+Для магазинов в России доступны только выплаты каждый день (`DAILY`) или раз в неделю (`WEEKLY`). Для еженедельных выплат укажите отсрочку в параметре `paymentDelayWeeks`.
 
-* `DAILY` — ежедневно.
-* `WEEKLY` — раз в неделю.
-* `BIWEEKLY` — раз в две недели.
-* `MONTHLY` — раз в месяц.
+Если продаете товары из-за рубежа в Россию по модели `FBS` или `FBY`, укажите `WEEKLY` и отсрочку в 1, 2 или 4 недели.
 
-Подробнее о графике выплат читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/introduction/rates/acquiring.html).
+На Market Yandex Go в Узбекистане выплаты доступны без отсрочки. Кроме `DAILY` и `WEEKLY` можно выбрать выплаты раз в 2 недели (`BIWEEKLY`) или раз в месяц (`MONTHLY`).
+
+[Как график выплат влияет на стоимость перевода платежей](https://yandex.ru/support/marketplace/ru/introduction/rates/acquiring.html).
 
 
 _Enum:_{.json-schema-reset .json-schema-value} `DAILY`, `WEEKLY`, `BIWEEKLY`, `MONTHLY`
@@ -664,12 +688,13 @@ _paymentDelayWeeks_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: integer
 
-Отсрочка выплат при еженедельном графике — сколько недель назад были доставлены заказы, за которые приходит выплата.
+Отсрочка выплат в неделях.
 
-Допустимые значения: 0, 1, 2 или 4.
+Если передаете `paymentDelayWeeks`, обязательно укажите `frequency`.
 
-Значения параметра `paymentDelayWeeks`, отличные от 0, допускаются только вместе с параметром `frequency` равным 'WEEKLY'.
-Использование других значений параметра `frequency` совместно с `paymentDelayWeeks` приведет к ошибке.
+Для ежедневных выплат (`DAILY`) в России и для любого графика выплат на Market Yandex Go в Узбекистане передайте `0` или пропустите параметр.
+
+Для еженедельных выплат (`WEEKLY`) в России укажите `1`, `2` или `4`. Это правило действует и при продажах из-за рубежа в Россию по модели `FBS` или `FBY`.
 
 
 _Min value:_{.json-schema-reset .json-schema-assertion} `0`
@@ -778,7 +803,7 @@ _price_{.json-schema-reset .json-schema-property .json-schema-required}
 {.table-cell}|
 **Type**: number
 
-Цена товара в рублях.
+Цена товара в валюте расчета.
 
 _Min value:_{.json-schema-reset .json-schema-assertion} `0`
 
@@ -1233,7 +1258,7 @@ _amount_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: number
 
-Стоимость услуги в рублях.
+Стоимость услуги. Валюта указана в `currency`.
 {.table-cell}
 ||
 ||

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /seller-rating/premium-program
 source: "https://seller-edu.ozon.ru/libra/seller-rating/premium-program"
-updated: "2026-12-03 13:37:39"
+updated: "2026-12-24 08:26:24"
 doc_id: 1005
-fetched_at: "2026-12-04T02:44:15Z"
-content_sha: 6cb8efc96e791cfa
+fetched_at: "2026-12-25T02:38:27Z"
+content_sha: 1fa8609c2c277c75
 ---
 
 # Подписка Premium
@@ -76,7 +76,7 @@ Premium — это подписка для продавцов, которые т
 
 **Продвижение и реклама → Подписка Premium**;
 
-**Продвижение и реклама → Подписка Аналитика Premium.**
+**Продвижение и реклама → Аналитика Premium.**
 
 Чтобы посмотреть списания за конкретные месяцы, измените период в фильтре. Также списания будут в актах оказанных услуг по итогам месяца.
 

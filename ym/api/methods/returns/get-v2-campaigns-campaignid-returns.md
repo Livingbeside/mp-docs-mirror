@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 9a7f93f0bbb04a4d
+content_sha: a2192c6c69ef2a8d
 ---
 
 # Список невыкупов и возвратов
@@ -54,8 +54,6 @@ content_sha: 9a7f93f0bbb04a4d
 | `type` | query | string (UNREDEEMED, RETURN) | нет | Тип заказа для фильтрации: * `UNREDEEMED` — невыкуп. * `RETURN` — возврат. Если не указать, в ответе будут и невыкупы, и возвраты. |
 | `fromDate` | query | string<date> | нет | Начальная дата для фильтрации невыкупов или возвратов по дате обновления. Формат: `ГГГГ-ММ-ДД`. |
 | `toDate` | query | string<date> | нет | Конечная дата для фильтрации невыкупов или возвратов по дате обновления. Формат: `ГГГГ-ММ-ДД`. |
-| `from_date` | query | string<date> | нет | {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `fromDate`. {% endnote %} Начальная дата для фильтрации невыкупов или возвратов по дате обновления. |
-| `to_date` | query | string<date> | нет | {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `toDate`. {% endnote %} Конечная дата для фильтрации невыкупов или возвратов по дате обновления. |
 
 ## Ответы
 

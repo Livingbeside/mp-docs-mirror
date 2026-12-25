@@ -2,8 +2,8 @@
 title: Список невыкупов и возвратов
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/returns/getReturns.md"
-fetched_at: "2026-12-24T02:47:30Z"
-content_sha: 19ee6a14a3147e2e
+fetched_at: "2026-12-25T02:41:51Z"
+content_sha: 5788091ee54d8a72
 ---
 
 ---
@@ -17,12 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/returns/getReturns.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
     rel: describedby
 ---
-> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru).
+> **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22837552
+> **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
+
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
 
 <!-- source: ru/api/returns/getReturns.md -->
 <div class="openapi">
@@ -103,7 +105,7 @@ searchParams:
       uniqueItems: true
       items:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/RefundStatusType
+          /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/RefundStatusType
   - description: |
       Фильтр по логистическим статусам невыкупов и возвратов.
 
@@ -119,7 +121,7 @@ searchParams:
       uniqueItems: true
       items:
         $ref: >-
-          /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnShipmentStatusType
+          /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnShipmentStatusType
   - description: |
       Тип заказа для фильтрации:
 
@@ -133,7 +135,7 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/cdy4/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnType
+        /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/ReturnType
   - description: |
       Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
 
@@ -151,44 +153,6 @@ searchParams:
       Формат: `ГГГГ-ММ-ДД`.
     in: query
     name: toDate
-    required: false
-    example: '2022-11-30'
-    schema:
-      type: string
-      format: date
-  - description: |
-      {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-      Вместо него используйте `fromDate`.
-
-      {% endnote %}
-
-      Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
-    deprecated: true
-    x-deprecation-config:
-      shutdown-date: '2026-10-12'
-      replacement-field: fromDate
-    in: query
-    name: from_date
-    required: false
-    example: '2022-10-31'
-    schema:
-      type: string
-      format: date
-  - description: |
-      {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-      Вместо него используйте `toDate`.
-
-      {% endnote %}
-
-      Конечная дата для фильтрации невыкупов или возвратов по дате обновления.
-    deprecated: true
-    x-deprecation-config:
-      shutdown-date: '2026-10-12'
-      replacement-field: toDate
-    in: query
-    name: to_date
     required: false
     example: '2022-11-30'
     schema:
@@ -301,24 +265,6 @@ _Min value:_{.json-schema-reset .json-schema-assertion} `1`
 || **Name** | **Description** ||
 ||
 
-_from_date_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: string&lt;date&gt;
-
-{% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-Вместо него используйте `fromDate`.
-
-{% endnote %}
-
-Начальная дата для фильтрации невыкупов или возвратов по дате обновления.
-
-
-_Example:_{.json-schema-reset .json-schema-example} `2022-10-31`
-{.table-cell}
-||
-||
-
 _fromDate_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: string&lt;date&gt;
@@ -411,24 +357,6 @@ _statuses_{.json-schema-reset .json-schema-property}
 _Unique items:_{.json-schema-reset .json-schema-assertion} `true`
 
 _Example:_{.json-schema-reset .json-schema-example} `STARTED_BY_USER,WAITING_FOR_DECISION`
-{.table-cell}
-||
-||
-
-_to_date_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: string&lt;date&gt;
-
-{% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-Вместо него используйте `toDate`.
-
-{% endnote %}
-
-Конечная дата для фильтрации невыкупов или возвратов по дате обновления.
-
-
-_Example:_{.json-schema-reset .json-schema-example} `2022-11-30`
 {.table-cell}
 ||
 ||
