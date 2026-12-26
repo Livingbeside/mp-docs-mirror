@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: e4956a3dde536106
+content_sha: 2d79bee8999889d3
 ---
 
 # Получить список отправлений
@@ -216,6 +216,14 @@ content_sha: e4956a3dde536106
     - `next_tariff_rate` — number<double>. Процент, по которому будет тарифицироваться отправление через время из параметра `next_tariff_starts_at`.
     - `next_tariff_starts_at` — string<date-time>. Дата и время, когда начнёт применяться новый тариф.
     - `next_tariff_type` — string. Тип тарификации через время из параметра `next_tariff_starts_at` — скидка или надбавка.
+  - `tariffication_fact` — object. Информация о фактической тарификации.
+    - `defect_types` — array[string]. Типы дефектов отправления, за которые начислили штраф.
+    - `extra_discount_rate` — number<double>. Дополнительная скидка за раннюю отгрузку в процентах. Если `null`, дополнительной скидки нет.
+    - `min_comission` — object. Минимальная сумма тарификации.
+      - `amount` — string. Сумма.
+      - `currency` — string. Валюта.
+    - `tariff_rate` — number<double>. Процент тарификации.
+    - `tariff_type` — string. Тип тарификации.
   - `tariffication_steps` — array[object]. Этапы тарификации.
     - `min_charge` — object. Минимальная скидка или надбавка.
       - `amount` — string. Сумма.
@@ -226,6 +234,19 @@ content_sha: e4956a3dde536106
     - `tariff_deadline_at` — string<date-time>. Дата и время окончания этапа тарификации. После этой даты автоматически начинается следующий этап.
     - `tariff_rate` — number<double>. Процент скидки или надбавки.
     - `tariff_type` — string. Тип тарификации.
+  - `tariffication_tariffs` — object. Информация о предварительной тарификации.
+    - `base_tariff` — object. Основной тариф.
+      - `amount` — object. Сумма тарификации.
+        - `amount` — string. Сумма.
+        - `currency` — string. Валюта.
+      - `tariff_rate` — number<double>. Процент тарификации.
+      - `tariff_type` — string. Тип тарификации: - `sla_discount` — скидка; - `sla_no_discount` — нет скидки; - `sla_comission` — комиссия.
+    - `extra_discount` — object. Дополнительная скидка за раннюю отгрузку.
+      - `amount` — object. Сумма дополнительной скидки.
+        - `amount` — string. Сумма.
+        - `currency` — string. Валюта.
+      - `deadline_at` — string<date-time>. Дата и время, до которых действует дополнительная скидка.
+      - `tariff_rate` — number<double>. Дополнительная скидка в процентах.
   - `tpl_integration_type` — string. Тип интеграции со службой доставки: - `ozon` — доставка службой Ozon; - `3pl_tracking` — доставка интегрированной службой; - `non_integrated` — доставка сторонней службой; - `aggregator` — доставка через партнёрскую доставку Ozon; - `hybryd` — схема доставки Почты России.
   - `tracking_number` — string. Трек-номер отправления.
   - `volume_weight` — number<double>. Объёмный вес товара.

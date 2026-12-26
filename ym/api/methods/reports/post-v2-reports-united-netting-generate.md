@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 2cd61f1c95111b4d
+content_sha: 5114664c0694c0bd
 ---
 
 # Отчет по платежам
@@ -61,8 +61,6 @@ content_sha: 2cd61f1c95111b4d
 **Тело запроса** (`application/json`):
 
 - `businessId` — integer<int64> **обязательный**. Идентификатор кабинета. {% if audience == "partner" %}Чтобы его узнать, воспользуйтесь запросом [GET v2/campaigns](../../reference/campaigns/getCampaigns.md). ℹ️ [Что такое кабинет и магазин на Маркете](https://yandex.ru/support/marketplace/account/introduction.html) {% endif %}
-- `dateTimeFrom` — string<date-time>. {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `dateFrom`. {% endnote %} Начало периода, включительно.
-- `dateTimeTo` — string<date-time>. {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `dateTo`. {% endnote %} Конец периода, включительно. Максимальный период — 3 месяца.
 - `dateFrom` — string<date>. Начало периода, включительно. Формат даты: `ГГГГ-ММ-ДД`.
 - `dateTo` — string<date>. Конец периода, включительно. Максимальный период — 3 месяца. Формат даты: `ГГГГ-ММ-ДД`.
 - `bankOrderId` — integer<int64>. Номер платежного поручения.

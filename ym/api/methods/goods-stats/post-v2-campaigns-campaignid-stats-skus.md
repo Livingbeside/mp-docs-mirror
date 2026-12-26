@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 8ba2cfbdc4ad12ee
+content_sha: 82800be8a1d5658c
 ---
 
 # Отчет по товарам
@@ -64,7 +64,6 @@ content_sha: 8ba2cfbdc4ad12ee
         - `count` — integer<int64> **обязательный**. Значение остатков.
     - `tariffs` — array[object]. Информация о тарифах, по которым нужно заплатить за услуги Маркета. По некоторым услугам могут возвращаться несколько разных стоимостей. Например, в модели FBS стоимость услуги `SORTING` (обработка заказа) зависит от способа отгрузки и количества заказов в отгрузке. Подробнее о тарифах на услуги читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/introduction/rates/models/).
       - `type` — string (AGENCY_COMMISSION, PAYMENT_TRANSFER, STORAGE, WITHDRAW, SURPLUS, FEE, DELIVERY_TO_CUSTOMER, CROSSREGIONAL_DELIVERY, CROSSREGIONAL_DELIVERY_RETURN, DISPOSAL, SORTING_CENTER_STORAGE, EXPRESS_DELIVERY…) **обязательный**. Услуга Маркета, за которую начисляется тариф.
-      - `percent` — number. {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `amount`. {% endnote %} Значение тарифа в процентах.
       - `amount` — number **обязательный**. Значение тарифа.
       - `currency` — string (RUR, USD, EUR, UAH, AUD, GBP, BYR, BYN, DKK, ISK, KZT, CAD…) **обязательный**. Валюта, в которой указано значение тарифа.
       - `parameters` — array[object] **обязательный**. Параметры расчета тарифа.

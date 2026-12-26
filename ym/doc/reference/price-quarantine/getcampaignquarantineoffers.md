@@ -2,8 +2,8 @@
 title: Список товаров, находящихся в карантине по цене в магазине
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/getCampaignQuarantineOffers.md"
-fetched_at: "2026-12-25T02:41:34Z"
-content_sha: 80814a8e3ccbc82b
+fetched_at: "2026-12-26T02:55:03Z"
+content_sha: e5e46ce02d85a506
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/price-quarantine/getCampaignQuarantineOffers.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 <!-- source: ru/api/price-quarantine/getCampaignQuarantineOffers.md -->
 <div class="openapi">
@@ -564,8 +564,6 @@ _Enum:_{.json-schema-reset .json-schema-value} `HAS_CARD_CAN_NOT_UPDATE`, `HAS_C
     "offers": [
       {
         "offerId": "example",
-        "currentPrice": {},
-        "lastValidPrice": null,
         "verdicts": [
           null
         ]
@@ -616,11 +614,6 @@ _Enum:_{.json-schema-reset .json-schema-value} `HAS_CARD_CAN_NOT_UPDATE`, `HAS_C
     "offers": [
       {
         "offerId": "example",
-        "currentPrice": {
-          "value": 0,
-          "currencyId": "RUR"
-        },
-        "lastValidPrice": null,
         "verdicts": [
           {
             "type": "PRICE_CHANGE",
@@ -652,11 +645,6 @@ _Enum:_{.json-schema-reset .json-schema-value} `HAS_CARD_CAN_NOT_UPDATE`, `HAS_C
       "offers": [
         {
           "offerId": "example",
-          "currentPrice": {
-            "value": 0,
-            "currencyId": "RUR"
-          },
-          "lastValidPrice": null,
           "verdicts": [
             {}
           ]
@@ -752,81 +740,6 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
 ```json translate=no
 {
   "nextPageToken": "example"
-}
-```
-
-{% endcut %}
-
-</div>
-
-<div class="openapi-entity">
-
-### CurrencyType {#entity-CurrencyType}
-
-Коды валют:
-
-* `RUR` — российский рубль.
-* `UAH` — украинская гривна.
-* `BYR` — белорусский рубль.
-* `KZT` — казахстанский тенге.
-* `UZS` — узбекский сум.
-
-
-**Type**: string
-
-_Enum:_{.json-schema-reset .json-schema-value} `RUR`, `USD`, `EUR`, `UAH`, `AUD`, `GBP`, `BYR`, `BYN`, `DKK`, `ISK`, `KZT`, `CAD`, `CNY`, `NOK`, `XDR`, `SGD`, `TRY`, `SEK`, `CHF`, `JPY`, `AZN`, `ALL`, `DZD`, `AOA`, `ARS`, `AMD`, `AFN`, `BHD`, `BGN`, `BOB`, `BWP`, `BND`, `BRL`, `BIF`, `HUF`, `VEF`, `KPW`, `VND`, `GMD`, `GHS`, `GNF`, `HKD`, `GEL`, `AED`, `EGP`, `ZMK`, `ILS`, `INR`, `IDR`, `JOD`, `IQD`, `IRR`, `YER`, `QAR`, `KES`, `KGS`, `COP`, `CDF`, `CRC`, `KWD`, `CUP`, `LAK`, `LVL`, `SLL`, `LBP`, `LYD`, `SZL`, `LTL`, `MUR`, `MRO`, `MKD`, `MWK`, `MGA`, `MYR`, `MAD`, `MXN`, `MZN`, `MDL`, `MNT`, `NPR`, `NGN`, `NIO`, `NZD`, `OMR`, `PKR`, `PYG`, `PEN`, `PLN`, `KHR`, `SAR`, `RON`, `SCR`, `SYP`, `SKK`, `SOS`, `SDG`, `SRD`, `TJS`, `THB`, `TWD`, `BDT`, `TZS`, `TND`, `TMM`, `UGX`, `UZS`, `UYU`, `PHP`, `DJF`, `XAF`, `XOF`, `HRK`, `CZK`, `CLP`, `LKR`, `EEK`, `ETB`, `RSD`, `ZAR`, `KRW`, `NAD`, `TL`, `UE`
-
-</div>
-
-<div class="openapi-entity">
-
-### BasePriceDTO {#entity-BasePriceDTO}
-
-Цена товара.
-
-#|
-|| **Name** | **Description** ||
-||
-
-_currencyId_{.json-schema-reset .json-schema-property .json-schema-required}
-{.table-cell}|
-**Type**: [CurrencyType](#entity-CurrencyType)
-
-Валюта.
-
-Коды валют:
-
-* `RUR` — российский рубль.
-* `UAH` — украинская гривна.
-* `BYR` — белорусский рубль.
-* `KZT` — казахстанский тенге.
-* `UZS` — узбекский сум.
-
-
-_Enum:_{.json-schema-reset .json-schema-value} `RUR`, `USD`, `EUR`, `UAH`, `AUD`, `GBP`, `BYR`, `BYN`, `DKK`, `ISK`, `KZT`, `CAD`, `CNY`, `NOK`, `XDR`, `SGD`, `TRY`, `SEK`, `CHF`, `JPY`, `AZN`, `ALL`, `DZD`, `AOA`, `ARS`, `AMD`, `AFN`, `BHD`, `BGN`, `BOB`, `BWP`, `BND`, `BRL`, `BIF`, `HUF`, `VEF`, `KPW`, `VND`, `GMD`, `GHS`, `GNF`, `HKD`, `GEL`, `AED`, `EGP`, `ZMK`, `ILS`, `INR`, `IDR`, `JOD`, `IQD`, `IRR`, `YER`, `QAR`, `KES`, `KGS`, `COP`, `CDF`, `CRC`, `KWD`, `CUP`, `LAK`, `LVL`, `SLL`, `LBP`, `LYD`, `SZL`, `LTL`, `MUR`, `MRO`, `MKD`, `MWK`, `MGA`, `MYR`, `MAD`, `MXN`, `MZN`, `MDL`, `MNT`, `NPR`, `NGN`, `NIO`, `NZD`, `OMR`, `PKR`, `PYG`, `PEN`, `PLN`, `KHR`, `SAR`, `RON`, `SCR`, `SYP`, `SKK`, `SOS`, `SDG`, `SRD`, `TJS`, `THB`, `TWD`, `BDT`, `TZS`, `TND`, `TMM`, `UGX`, `UZS`, `UYU`, `PHP`, `DJF`, `XAF`, `XOF`, `HRK`, `CZK`, `CLP`, `LKR`, `EEK`, `ETB`, `RSD`, `ZAR`, `KRW`, `NAD`, `TL`, `UE`
-{.table-cell}
-||
-||
-
-_value_{.json-schema-reset .json-schema-property .json-schema-required}
-{.table-cell}|
-**Type**: number
-
-Цена товара.
-
-_Min value:_{.json-schema-reset .json-schema-assertion} `0`
-
-_Exclusive min:_{.json-schema-reset .json-schema-assertion} `true`
-{.table-cell}
-||
-|#{.json-schema-properties}
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-{
-  "value": 0,
-  "currencyId": "RUR"
 }
 ```
 
@@ -1000,64 +913,6 @@ _Enum:_{.json-schema-reset .json-schema-value} `PRICE_CHANGE`, `LOW_PRICE`, `LOW
 || **Name** | **Description** ||
 ||
 
-_currentPrice_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: [BasePriceDTO](#entity-BasePriceDTO)
-
-{% note warning "Параметр устарел и будет отключен 19.10.2026." %}
-
-Вместо него используйте `verdicts.params`.
-
-{% endnote %}
-
-Новая цена.
-
-
-Цена товара.
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-{
-  "value": 0,
-  "currencyId": "RUR"
-}
-```
-
-{% endcut %}
-{.table-cell}
-||
-||
-
-_lastValidPrice_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: [BasePriceDTO](#entity-BasePriceDTO)
-
-{% note warning "Параметр устарел и будет отключен 19.10.2026." %}
-
-Вместо него используйте `verdicts.params`.
-
-{% endnote %}
-
-Последняя цена до попадания в карантин.
-
-
-Цена товара.
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-{
-  "value": 0,
-  "currencyId": "RUR"
-}
-```
-
-{% endcut %}
-{.table-cell}
-||
-||
-
 _offerId_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: [ShopSku](#entity-ShopSku)
@@ -1126,11 +981,6 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
 ```json translate=no
 {
   "offerId": "example",
-  "currentPrice": {
-    "value": 0,
-    "currencyId": "RUR"
-  },
-  "lastValidPrice": null,
   "verdicts": [
     {
       "type": "PRICE_CHANGE",
@@ -1171,11 +1021,6 @@ _offers_{.json-schema-reset .json-schema-property .json-schema-required}
 [
   {
     "offerId": "example",
-    "currentPrice": {
-      "value": 0,
-      "currencyId": "RUR"
-    },
-    "lastValidPrice": null,
     "verdicts": [
       {
         "type": "PRICE_CHANGE",
@@ -1223,11 +1068,6 @@ _paging_{.json-schema-reset .json-schema-property}
   "offers": [
     {
       "offerId": "example",
-      "currentPrice": {
-        "value": 0,
-        "currencyId": "RUR"
-      },
-      "lastValidPrice": null,
       "verdicts": [
         {
           "type": "PRICE_CHANGE",

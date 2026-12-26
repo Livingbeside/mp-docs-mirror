@@ -2,8 +2,8 @@
 title: Отчет по стоимости услуг
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md"
-fetched_at: "2026-12-25T02:42:00Z"
-content_sha: 6be4aed7f2900bb3
+fetched_at: "2026-12-26T02:55:38Z"
+content_sha: 258652f2ae6cbf6f
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -49,20 +49,18 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+        /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
   - description: Язык отчета или документа.
     name: language
     in: query
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
+        /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
 headers: []
 body: |-
   {
     "businessId": 1,
-    "dateTimeFrom": "2025-01-01T00:00:00Z",
-    "dateTimeTo": "2025-01-01T00:00:00Z",
     "dateFrom": "2025-08-22",
     "dateTo": "2025-01-01",
     "yearFrom": 2025,
@@ -93,36 +91,6 @@ schema:
       format: int64
       minimum: 1
       x-business-id: true
-    dateTimeFrom:
-      description: |
-        {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-        Вместо него используйте `dateFrom`.
-
-        {% endnote %}
-
-        Начало периода, включительно.
-      format: date-time
-      type: string
-      deprecated: true
-      x-deprecation-config:
-        shutdown-date: '2026-10-12'
-        replacement-field: dateFrom
-    dateTimeTo:
-      description: |
-        {% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-        Вместо него используйте `dateTo`.
-
-        {% endnote %}
-
-        Конец периода, включительно. Максимальный период — 3 месяца.
-      format: date-time
-      type: string
-      deprecated: true
-      x-deprecation-config:
-        shutdown-date: '2026-10-12'
-        replacement-field: dateTo
     dateFrom:
       type: string
       format: date
@@ -192,12 +160,12 @@ schema:
         format: int64
         minimum: 1
   $defs:
-    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Year:
+    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Year:
       description: Год.
       type: integer
       format: int32
       example: 2025
-    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Month:
+    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Month:
       description: Номер месяца.
       type: integer
       format: int32
@@ -2223,8 +2191,6 @@ _Enum:_{.json-schema-reset .json-schema-value} `RU`, `EN`
 ```json translate=no
 {
   "businessId": 1,
-  "dateTimeFrom": "2025-01-01T00:00:00Z",
-  "dateTimeTo": "2025-01-01T00:00:00Z",
   "dateFrom": "2025-08-22",
   "dateTo": "2025-01-01",
   "yearFrom": 2025,
@@ -2299,42 +2265,6 @@ _dateFrom_{.json-schema-reset .json-schema-property}
 
 
 _Example:_{.json-schema-reset .json-schema-example} `2025-08-22`
-{.table-cell}
-||
-||
-
-_dateTimeFrom_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: string&lt;date-time&gt;
-
-{% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-Вместо него используйте `dateFrom`.
-
-{% endnote %}
-
-Начало периода, включительно.
-
-
-_Example:_{.json-schema-reset .json-schema-example} `2025-01-01T00:00:00Z`
-{.table-cell}
-||
-||
-
-_dateTimeTo_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: string&lt;date-time&gt;
-
-{% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-Вместо него используйте `dateTo`.
-
-{% endnote %}
-
-Конец периода, включительно. Максимальный период — 3 месяца.
-
-
-_Example:_{.json-schema-reset .json-schema-example} `2025-01-01T00:00:00Z`
 {.table-cell}
 ||
 ||

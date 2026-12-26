@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /commissions-tariffs/legal-information/full-actual-commissions
 source: "https://seller-edu.ozon.ru/libra/commissions-tariffs/legal-information/full-actual-commissions"
-updated: "2026-12-24 09:15:33"
+updated: "2026-12-25 09:28:18"
 doc_id: 700
-fetched_at: "2026-12-25T02:38:27Z"
-content_sha: b38b012aed3f7c25
+fetched_at: "2026-12-26T02:51:53Z"
+content_sha: 19a09543d2d1c568
 ---
 
 # Полный список комиссий и тарифов
@@ -522,7 +522,7 @@ _Главная / Комиссии и тарифы / Юридическая ин
 
 При отгрузке поставки курьеру Ozon скидка применится только на плату за доставку грузоместа до точки приёмки.
 
-Скидка не применяется на услуги, которые оказаны партнёрами.
+Скидка не применяется на услуги, которые оказаны партнёрами: «Обработка грузоместа на точке отгрузки партнёрами» и «Доставка грузоместа до СЦ партнёрами».
 
 #### Обработка грузоместа на точке отгрузки
 

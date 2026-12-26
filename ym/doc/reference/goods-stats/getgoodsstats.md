@@ -2,8 +2,8 @@
 title: Отчет по товарам
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/goods-stats/getGoodsStats.md"
-fetched_at: "2026-12-25T02:41:56Z"
-content_sha: 188b2692bc856fc2
+fetched_at: "2026-12-26T02:55:35Z"
+content_sha: 58d712f0a07820eb
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/goods-stats/getGoodsStats.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 <!-- source: ru/api/goods-stats/getGoodsStats.md -->
 <div class="openapi">
@@ -343,7 +343,6 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
         "tariffs": [
           {
             "type": "AGENCY_COMMISSION",
-            "percent": 0.5,
             "amount": 0.5,
             "currency": "RUR",
             "parameters": [
@@ -729,6 +728,8 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
 
 * `SORTING` — обработка заказа.
 
+* `ORDER_ASSEMBLY` — сборка и распределение заказов.
+
 * `MIDDLE_MILE` — средняя миля.
 
 * `RETURN_PROCESSING` — обработка невыкупов и возвратов.
@@ -766,7 +767,7 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
 
 **Type**: string
 
-_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `STORAGE`, `WITHDRAW`, `SURPLUS`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `CROSSREGIONAL_DELIVERY_RETURN`, `DISPOSAL`, `SORTING_CENTER_STORAGE`, `EXPRESS_DELIVERY`, `FF_XDOC_SUPPLY_BOX`, `FF_XDOC_SUPPLY_PALLET`, `SORTING`, `MIDDLE_MILE`, `RETURN_PROCESSING`, `EXPRESS_CANCELLED_BY_PARTNER`, `CROSSBORDER_DELIVERY`, `INTAKE_SORTING_BULKY_CARGO`, `INTAKE_SORTING_SMALL_GOODS`, `INTAKE_SORTING_DAILY`, `FF_STORAGE_BILLING`, `CANCELLED_ORDER_FEE_QI`, `LATE_ORDER_EXECUTION_FEE_QI`, `VOLUME_STORAGE`, `GOODS_ACCEPTANCE`, `CARGO_ACCEPTANCE`, `ORDER_PROCESSING`, `WITHDRAW_EXTERNAL`, `ITEM_BOOKING`
+_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `STORAGE`, `WITHDRAW`, `SURPLUS`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `CROSSREGIONAL_DELIVERY_RETURN`, `DISPOSAL`, `SORTING_CENTER_STORAGE`, `EXPRESS_DELIVERY`, `FF_XDOC_SUPPLY_BOX`, `FF_XDOC_SUPPLY_PALLET`, `SORTING`, `ORDER_ASSEMBLY`, `MIDDLE_MILE`, `RETURN_PROCESSING`, `EXPRESS_CANCELLED_BY_PARTNER`, `CROSSBORDER_DELIVERY`, `INTAKE_SORTING_BULKY_CARGO`, `INTAKE_SORTING_SMALL_GOODS`, `INTAKE_SORTING_DAILY`, `FF_STORAGE_BILLING`, `CANCELLED_ORDER_FEE_QI`, `LATE_ORDER_EXECUTION_FEE_QI`, `VOLUME_STORAGE`, `GOODS_ACCEPTANCE`, `CARGO_ACCEPTANCE`, `ORDER_PROCESSING`, `WITHDRAW_EXTERNAL`, `ITEM_BOOKING`
 
 </div>
 
@@ -990,6 +991,8 @@ _type_{.json-schema-reset .json-schema-property .json-schema-required}
 
 * `SORTING` — обработка заказа.
 
+* `ORDER_ASSEMBLY` — сборка и распределение заказов.
+
 * `MIDDLE_MILE` — средняя миля.
 
 * `RETURN_PROCESSING` — обработка невыкупов и возвратов.
@@ -1025,23 +1028,7 @@ _type_{.json-schema-reset .json-schema-property .json-schema-required}
 Подробнее об услугах Маркета читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/introduction/rates/index.html).
 
 
-_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `STORAGE`, `WITHDRAW`, `SURPLUS`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `CROSSREGIONAL_DELIVERY_RETURN`, `DISPOSAL`, `SORTING_CENTER_STORAGE`, `EXPRESS_DELIVERY`, `FF_XDOC_SUPPLY_BOX`, `FF_XDOC_SUPPLY_PALLET`, `SORTING`, `MIDDLE_MILE`, `RETURN_PROCESSING`, `EXPRESS_CANCELLED_BY_PARTNER`, `CROSSBORDER_DELIVERY`, `INTAKE_SORTING_BULKY_CARGO`, `INTAKE_SORTING_SMALL_GOODS`, `INTAKE_SORTING_DAILY`, `FF_STORAGE_BILLING`, `CANCELLED_ORDER_FEE_QI`, `LATE_ORDER_EXECUTION_FEE_QI`, `VOLUME_STORAGE`, `GOODS_ACCEPTANCE`, `CARGO_ACCEPTANCE`, `ORDER_PROCESSING`, `WITHDRAW_EXTERNAL`, `ITEM_BOOKING`
-{.table-cell}
-||
-||
-
-_percent_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: number
-
-{% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
-Вместо него используйте `amount`.
-
-{% endnote %}
-
-Значение тарифа в процентах.
-
+_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `STORAGE`, `WITHDRAW`, `SURPLUS`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `CROSSREGIONAL_DELIVERY_RETURN`, `DISPOSAL`, `SORTING_CENTER_STORAGE`, `EXPRESS_DELIVERY`, `FF_XDOC_SUPPLY_BOX`, `FF_XDOC_SUPPLY_PALLET`, `SORTING`, `ORDER_ASSEMBLY`, `MIDDLE_MILE`, `RETURN_PROCESSING`, `EXPRESS_CANCELLED_BY_PARTNER`, `CROSSBORDER_DELIVERY`, `INTAKE_SORTING_BULKY_CARGO`, `INTAKE_SORTING_SMALL_GOODS`, `INTAKE_SORTING_DAILY`, `FF_STORAGE_BILLING`, `CANCELLED_ORDER_FEE_QI`, `LATE_ORDER_EXECUTION_FEE_QI`, `VOLUME_STORAGE`, `GOODS_ACCEPTANCE`, `CARGO_ACCEPTANCE`, `ORDER_PROCESSING`, `WITHDRAW_EXTERNAL`, `ITEM_BOOKING`
 {.table-cell}
 ||
 |#{.json-schema-properties}
@@ -1051,7 +1038,6 @@ _percent_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](
 ```json translate=no
 {
   "type": "AGENCY_COMMISSION",
-  "percent": 0.5,
   "amount": 0.5,
   "currency": "RUR",
   "parameters": [
@@ -1221,7 +1207,6 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
 [
   {
     "type": "AGENCY_COMMISSION",
-    "percent": 0.5,
     "amount": 0.5,
     "currency": "RUR",
     "parameters": [
@@ -1332,7 +1317,6 @@ _weightDimensions_{.json-schema-reset .json-schema-property}
   "tariffs": [
     {
       "type": "AGENCY_COMMISSION",
-      "percent": 0.5,
       "amount": 0.5,
       "currency": "RUR",
       "parameters": [
@@ -1398,7 +1382,6 @@ _shopSkus_{.json-schema-reset .json-schema-property .json-schema-required}
     "tariffs": [
       {
         "type": "AGENCY_COMMISSION",
-        "percent": 0.5,
         "amount": 0.5,
         "currency": "RUR",
         "parameters": [
@@ -1448,7 +1431,6 @@ _shopSkus_{.json-schema-reset .json-schema-property .json-schema-required}
       "tariffs": [
         {
           "type": "AGENCY_COMMISSION",
-          "percent": 0.5,
           "amount": 0.5,
           "currency": "RUR",
           "parameters": [

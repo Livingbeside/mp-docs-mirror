@@ -2,8 +2,8 @@
 title: Управление акциями
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/promos.md"
-fetched_at: "2026-12-25T02:41:15Z"
-content_sha: 882705cd546b2ff4
+fetched_at: "2026-12-26T02:54:37Z"
+content_sha: 2f67de5604459a97
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/step-by-step/promos.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 # Управление акциями
 
@@ -122,7 +122,7 @@ sequenceDiagram
 
     rect rgb(251, 243, 232)
         note right of Merchant: Получение списка товаров, которые добавлены в акцию
-        Merchant ->>+ Market: Идентификатор акции<br>и параметр statusType со значением MANUALLY_ADDED<br>POST v2/businesses/{businessId}/promos/offers
+        Merchant ->>+ Market: Идентификатор акции<br>и массив statuses со значениями<br>MANUALLY_ADDED и RENEWED<br>POST v2/businesses/{businessId}/promos/offers
         Market -->> Merchant: OK: товары, которые добавлены в акцию.
     end
 
@@ -137,7 +137,7 @@ sequenceDiagram
 <!-- endsource: ru/_includes/mermaid/promo-change-price.md -->
 
 1. Получите список акций Маркета с помощью запроса [POST v2/businesses/{businessId}/promos](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/getPromos.md).
-2. Передайте идентификатор акции и параметр `statusType` со значением `MANUALLY_ADDED` в запросе [POST v2/businesses/{businessId}/promos/offers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/getPromoOffers.md), чтобы узнать, какие товары добавлены в акцию.
+2. Передайте идентификатор акции и параметр `statuses` со значением `["MANUALLY_ADDED", "RENEWED"]` в запросе [POST v2/businesses/{businessId}/promos/offers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/getPromoOffers.md), чтобы узнать, какие товары добавлены в акцию.
 3. Передайте SKU товаров и их новые цены — запрос [POST v2/businesses/{businessId}/promos/offers/update](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/updatePromoOffers.md).
 
 ## Удалить товары из акции {#delete-goods}
@@ -177,7 +177,7 @@ sequenceDiagram
 
     rect rgb(251, 243, 232)
         note right of Merchant: Получение списка товаров, которые добавлены в акцию
-        Merchant ->>+ Market: Идентификатор акции<br>и параметр statusType со значением MANUALLY_ADDED<br>POST v2/businesses/{businessId}/promos/offers
+        Merchant ->>+ Market: Идентификатор акции<br>и массив statuses со значениями<br>MANUALLY_ADDED и RENEWED<br>POST v2/businesses/{businessId}/promos/offers
         Market -->> Merchant: OK: товары, которые добавлены в акцию.
     end
 
@@ -192,7 +192,7 @@ sequenceDiagram
 <!-- endsource: ru/_includes/mermaid/promo-delete-goods.md -->
 
 1. Получите список акций Маркета с помощью запроса [POST v2/businesses/{businessId}/promos](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/getPromos.md).
-2. Передайте идентификатор акции и параметр `statusType` со значением `MANUALLY_ADDED` в запросе [POST v2/businesses/{businessId}/promos/offers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/getPromoOffers.md), чтобы узнать, какие товары добавлены в акцию.
+2. Передайте идентификатор акции и параметр `statuses` со значением `["MANUALLY_ADDED", "RENEWED"]` в запросе [POST v2/businesses/{businessId}/promos/offers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/getPromoOffers.md), чтобы узнать, какие товары добавлены в акцию.
 3. Выполните запрос [POST v2/businesses/{businessId}/promos/offers/delete](https://yandex.ru/dev/market/partner-api/doc/ru/reference/promos/deletePromoOffers.md), чтобы удалить из акции:
 
     * все товары — параметр `deleteAllOffers` со значением `true`;

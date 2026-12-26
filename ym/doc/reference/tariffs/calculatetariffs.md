@@ -2,8 +2,8 @@
 title: Калькулятор стоимости услуг
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md"
-fetched_at: "2026-12-25T02:41:32Z"
-content_sha: 8e7625ae87af1d66
+fetched_at: "2026-12-26T02:55:01Z"
+content_sha: da557f47a94506ad
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 <!-- source: ru/api/tariffs/calculateTariffs.md -->
 <div class="openapi">
@@ -124,7 +124,7 @@ schema:
             minimum: 1
             default: 1
   $defs:
-    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SellingProgramType:
+    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SellingProgramType:
       description: |
         Модель работы:
 
@@ -140,7 +140,7 @@ schema:
         - DBS
         - EXPRESS
         - LAAS
-    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/PaymentFrequencyType:
+    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/PaymentFrequencyType:
       description: >
         Для магазинов в России доступны только выплаты каждый день (`DAILY`) или
         раз в неделю (`WEEKLY`). Для еженедельных выплат укажите отсрочку в
@@ -164,7 +164,7 @@ schema:
         - WEEKLY
         - BIWEEKLY
         - MONTHLY
-    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
+    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
       type: string
       description: |
         Коды валют:
@@ -298,7 +298,7 @@ schema:
         - NAD
         - TL
         - UE
-    /home/sandbox/.ya/build/build_root/61u7/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/CalculateTariffsParametersDTO:
+    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/CalculateTariffsParametersDTO:
       description: >-
         Параметры для расчета стоимости услуг. Обязательно необходимо указать
         параметр `campaignId` либо `sellingProgram`. Совместное использование
@@ -1073,6 +1073,8 @@ _Enum:_{.json-schema-reset .json-schema-value} `OK`, `ERROR`
 
 * `SORTING` — обработка заказа.
 
+* `ORDER_ASSEMBLY` — сборка и распределение заказов.
+
 * `MIDDLE_MILE` — средняя миля.
 
 * `ITEM_BOOKING` — бронирование товара.
@@ -1082,7 +1084,7 @@ _Enum:_{.json-schema-reset .json-schema-value} `OK`, `ERROR`
 
 **Type**: string
 
-_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `EXPRESS_DELIVERY`, `SORTING`, `MIDDLE_MILE`, `ITEM_BOOKING`
+_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `EXPRESS_DELIVERY`, `SORTING`, `ORDER_ASSEMBLY`, `MIDDLE_MILE`, `ITEM_BOOKING`
 
 </div>
 
@@ -1242,6 +1244,8 @@ _type_{.json-schema-reset .json-schema-property .json-schema-required}
 
 * `SORTING` — обработка заказа.
 
+* `ORDER_ASSEMBLY` — сборка и распределение заказов.
+
 * `MIDDLE_MILE` — средняя миля.
 
 * `ITEM_BOOKING` — бронирование товара.
@@ -1249,7 +1253,7 @@ _type_{.json-schema-reset .json-schema-property .json-schema-required}
 Подробнее об услугах Маркета читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/introduction/rates/index.html).
 
 
-_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `EXPRESS_DELIVERY`, `SORTING`, `MIDDLE_MILE`, `ITEM_BOOKING`
+_Enum:_{.json-schema-reset .json-schema-value} `AGENCY_COMMISSION`, `PAYMENT_TRANSFER`, `FEE`, `DELIVERY_TO_CUSTOMER`, `CROSSREGIONAL_DELIVERY`, `EXPRESS_DELIVERY`, `SORTING`, `ORDER_ASSEMBLY`, `MIDDLE_MILE`, `ITEM_BOOKING`
 {.table-cell}
 ||
 ||

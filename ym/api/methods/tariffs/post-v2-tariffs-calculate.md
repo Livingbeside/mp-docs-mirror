@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 86960044d227e5ad
+content_sha: e209164641a3abed
 ---
 
 # Калькулятор стоимости услуг
@@ -86,7 +86,7 @@ content_sha: 86960044d227e5ad
       - `weight` — number **обязательный**. Вес товара в килограммах.
       - `quantity` — integer<int32>. Квант продажи — количество единиц товара в одном товарном предложении. По умолчанию: `1`.
     - `tariffs` — array[object] **обязательный**. Список услуг и их стоимость. По некоторым услугам могут возвращаться несколько разных стоимостей. Например, в модели FBS стоимость услуги `SORTING` (обработка заказа) зависит от способа отгрузки и количества заказов в отгрузке. Подробнее о тарифах на услуги читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/introduction/rates/models/).
-      - `type` — string (AGENCY_COMMISSION, PAYMENT_TRANSFER, FEE, DELIVERY_TO_CUSTOMER, CROSSREGIONAL_DELIVERY, EXPRESS_DELIVERY, SORTING, MIDDLE_MILE, ITEM_BOOKING) **обязательный**. Услуга Маркета.
+      - `type` — string (AGENCY_COMMISSION, PAYMENT_TRANSFER, FEE, DELIVERY_TO_CUSTOMER, CROSSREGIONAL_DELIVERY, EXPRESS_DELIVERY, SORTING, ORDER_ASSEMBLY, MIDDLE_MILE, ITEM_BOOKING) **обязательный**. Услуга Маркета.
       - `amount` — number. Стоимость услуги. Валюта указана в `currency`.
       - `currency` — string (RUR, USD, EUR, UAH, AUD, GBP, BYR, BYN, DKK, ISK, KZT, CAD…). Валюта, в которой рассчитывается услуга.
       - `parameters` — array[object] **обязательный**. Параметры расчета тарифа.

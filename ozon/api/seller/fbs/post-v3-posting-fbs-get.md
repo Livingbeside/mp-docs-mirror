@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 8641139fcce16018
+content_sha: 78aab9abb88d8e9b
 ---
 
 # Получить информацию об отправлении по идентификатору
@@ -225,6 +225,14 @@ content_sha: 8641139fcce16018
     - `next_tariff_charge` — string. Сумма скидки или надбавки на следующем шаге тарификации.
     - `next_tariff_starts_at` — string<date-time>. Дата и время, когда начнёт применяться новый тариф. Формат: `YYYY-MM-DDThh:mm:ss.mcsZ`. Пример: `2023-11-13T08:05:57.657Z`.
     - `next_tariff_charge_currency_code` — string. Валюта нового тарифа.
+  - `tariffication_fact` — object. Информация о фактической тарификации.
+    - `defect_types` — array[string]. Типы дефектов отправления, за которые начислили штраф.
+    - `extra_discount_rate` — number<double>. Дополнительная скидка за раннюю отгрузку в процентах. Если `null`, дополнительной скидки нет.
+    - `min_comission` — object. Минимальная сумма тарификации.
+      - `amount` — string. Сумма.
+      - `currency` — string. Валюта.
+    - `tariff_rate` — number<double>. Процент тарификации.
+    - `tariff_type` — string. Тип тарификации.
   - `tariffication_steps` — array[object]. Этапы тарификации.
     - `min_charge` — object. Минимальная скидка или надбавка.
       - `amount` — string. Сумма.

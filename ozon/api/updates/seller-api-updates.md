@@ -3,17 +3,23 @@ title: Обновления Seller API
 marketplace: ozon
 kind: changelog
 chat_type: SELLER_API_UPDATES
-messages: 39
+messages: 40
 source: "https://api-seller.ozon.ru/v3/chat/history (OAuth через fbs-hub)"
-fetched_at: "2026-12-19T02:50:39Z"
-content_sha: 2ed5b4853f61d28c
+fetched_at: "2026-12-26T02:52:09Z"
+content_sha: 0b8ebdc310b64b41
 ---
 
 # Обновления Seller API
 
 _обновления самого API_
 
-Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 39.
+Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 40.
+
+## 2026-12-25 13:36:36
+
+**Параметр is_preorder в методах Seller API**  
+В ответ методов /v4/posting/fbs/unfulfilled/list, /v4/posting/fbs/list и /v3/posting/fbs/get добавили параметр is_preorder.  
+[Подробнее по ссылке](https://dev.ozon.ru/news/850-Parametr-is-preorder-v-metodakh-Seller-API/)
 
 ## 2026-12-18 09:14:12
 

@@ -2,8 +2,8 @@
 title: Все обновления
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/changelog/all.md"
-fetched_at: "2026-12-25T02:41:23Z"
-content_sha: 36f902ae8bacb296
+fetched_at: "2026-12-26T02:54:50Z"
+content_sha: 49bd4dc9d373668f
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/changelog/all.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 # Все обновления
 
@@ -35,6 +35,41 @@ alternate:
 {% endnote %}
 
 <!-- source: ru/_auto/changelog/all.md -->
+<!-- source: ru/_auto/changelog/all/2026-12-25.md -->
+### 25 декабря {#25-12-26}
+
+#|
+|| **Методы или страницы документации**
+ | **Описание изменений**
+ ||
+||
+[POST v2/campaigns/{campaignId}/stats/skus](https://yandex.ru/dev/market/partner-api/doc/ru/reference/goods-stats/getGoodsStats.md)<br> [POST v2/tariffs/calculate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md)<br> [POST v2/campaigns/{campaignId}/stats/orders](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders-stats/getOrdersStats.md)
+|
+Добавили услугу `ORDER_ASSEMBLY` — сборку и распределение заказов. Теперь она может возвращаться в статистике товаров и заказов, а также в расчете тарифов.
+||
+|#
+<!-- endsource: ru/_auto/changelog/all/2026-12-25.md -->
+
+<!-- source: ru/_auto/changelog/all/2026-12-23.md -->
+### 23 декабря {#23-12-26}
+
+#|
+|| **Методы или страницы документации**
+ | **Описание изменений**
+ ||
+||
+[POST v2/reports/goods-turnover/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateGoodsTurnoverReport.md)
+|
+Метод устарел. Данные для отчета по оборачиваемости больше не обновляются. С 11 января 2027 года начнется постепенное отключение метода. С 8 февраля 2027 года заказать отчет через API будет нельзя.
+||
+||
+[POST v2/reports/sales-geography/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateSalesGeographyReport.md)
+|
+Метод устарел. Отчет по географии продаж больше не содержит данных. С 11 января 2027 года начнется постепенное отключение метода. С 8 февраля 2027 года заказать отчет через API будет нельзя.
+||
+|#
+<!-- endsource: ru/_auto/changelog/all/2026-12-23.md -->
+
 <!-- source: ru/_auto/changelog/all/2026-12-22.md -->
 ### 22 декабря {#22-12-26}
 

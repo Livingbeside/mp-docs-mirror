@@ -2,8 +2,8 @@
 title: Устаревшие методы и параметры
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/changelog/deprecated.md"
-fetched_at: "2026-12-25T02:41:22Z"
-content_sha: a2ab333cbeca0ec4
+fetched_at: "2026-12-26T02:54:50Z"
+content_sha: 02a02ff27ab05b6d
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/changelog/deprecated.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 # Устаревшие методы и параметры
 
@@ -35,6 +35,26 @@ alternate:
 {% endnote %}
 
 <!-- source: ru/_auto/changelog/deprecated.md -->
+<!-- source: ru/_auto/changelog/deprecated/2026-12-23.md -->
+### 23 декабря {#23-12-26}
+
+#|
+|| **Методы или страницы документации**
+ | **Описание изменений**
+ ||
+||
+[POST v2/reports/goods-turnover/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateGoodsTurnoverReport.md)
+|
+Метод устарел. Данные для отчета по оборачиваемости больше не обновляются. С 11 января 2027 года начнется постепенное отключение метода. С 8 февраля 2027 года заказать отчет через API будет нельзя.
+||
+||
+[POST v2/reports/sales-geography/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateSalesGeographyReport.md)
+|
+Метод устарел. Отчет по географии продаж больше не содержит данных. С 11 января 2027 года начнется постепенное отключение метода. С 8 февраля 2027 года заказать отчет через API будет нельзя.
+||
+|#
+<!-- endsource: ru/_auto/changelog/deprecated/2026-12-23.md -->
+
 <!-- source: ru/_auto/changelog/deprecated/2026-12-18.md -->
 ### 18 декабря {#18-12-26}
 

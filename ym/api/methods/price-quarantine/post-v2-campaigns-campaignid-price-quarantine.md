@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: ee2834ae43566f2a
+content_sha: 96905fcd71ffc8bb
 ---
 
 # Список товаров, находящихся в карантине по цене в магазине
@@ -70,12 +70,6 @@ content_sha: ee2834ae43566f2a
     - `nextPageToken` — string. Идентификатор следующей страницы результатов.
   - `offers` — array[object] **обязательный**. Страница списка товаров в карантине.
     - `offerId` — string. Ваш SKU — идентификатор товара в вашей системе. Правила использования SKU: * У каждого товара SKU должен быть свой. * Уже заданный SKU нельзя освободить и использовать заново для другого товара. Каждый товар должен получать новый идентификатор, до того никогда не использовавшийся в вашем каталоге. SKU товара можно изменить в кабинете продавца на Маркете. О том, как это сделать, читайте [в Справке Маркета для продавцов](https://yandex.ru/support2/marketplace/ru/assortment/operations/edit-sku). {% note warning %} Пробельные символы в начале и конце значения автоматически удаляются. Например, `" SKU123 "` и `"SKU123"` будут обработаны как одинаковые значения. {% endnote %} [Что такое SKU и как его назначать](https://yandex.ru/support/marketplace/assortment/add/index.html#fields)
-    - `currentPrice` — object. {% note warning "Параметр устарел и будет отключен 19.10.2026." %} Вместо него используйте `verdicts.params`. {% endnote %} Новая цена.
-      - `value` — number **обязательный**. Цена товара.
-      - `currencyId` — string (RUR, USD, EUR, UAH, AUD, GBP, BYR, BYN, DKK, ISK, KZT, CAD…) **обязательный**. Валюта.
-    - `lastValidPrice` — object. {% note warning "Параметр устарел и будет отключен 19.10.2026." %} Вместо него используйте `verdicts.params`. {% endnote %} Последняя цена до попадания в карантин.
-      - `value` — number **обязательный**. Цена товара.
-      - `currencyId` — string (RUR, USD, EUR, UAH, AUD, GBP, BYR, BYN, DKK, ISK, KZT, CAD…) **обязательный**. Валюта.
     - `verdicts` — array[object]. Причины попадания товара в карантин.
       - `type` — string (PRICE_CHANGE, LOW_PRICE, LOW_PRICE_PROMO). Тип карантина.
       - `params` — array[object] **обязательный**. Цена, из-за которой товар попал в карантин, и значения для сравнения. Конкретный набор параметров зависит от типа карантина.

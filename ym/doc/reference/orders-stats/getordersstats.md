@@ -2,8 +2,8 @@
 title: Детальная информация по заказам
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders-stats/getOrdersStats.md"
-fetched_at: "2026-12-25T02:41:55Z"
-content_sha: 9a3c83a98f4aad14
+fetched_at: "2026-12-26T02:55:34Z"
+content_sha: e8ed7bb85c35d6fc
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders-stats/getOrdersStats.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 <!-- source: ru/api/orders-stats/getOrdersStats.md -->
 <div class="openapi">
@@ -1794,6 +1794,7 @@ _Enum:_{.json-schema-reset .json-schema-value} `PAYMENT`, `REFUND`
 * `INSTALLMENT` — рассрочка. Не возвращается с 24 февраля 2022 года.
 * `DELIVERY_TO_CUSTOMER` — доставка покупателю (FBY, FBS). Для DBS и Экспресс — если заказ возвращается через логистику Маркета.
 * `DELIVERY_TO_BUSINESS_CUSTOMER` — доставка товаров бизнесу.
+* `ORDER_ASSEMBLY` — сборка и распределение заказов.
 * `EXPRESS_DELIVERY_TO_CUSTOMER` — экспресс-доставка покупателю (Экспресс).
 * `AGENCY` — прием платежа покупателя.
 * `AGENCY_COMMISSION_3PL` — услуги перевозки и ТЭО.
@@ -1811,7 +1812,7 @@ _Enum:_{.json-schema-reset .json-schema-value} `PAYMENT`, `REFUND`
 
 **Type**: string
 
-_Enum:_{.json-schema-reset .json-schema-value} `FEE`, `FULFILLMENT`, `LOYALTY_PARTICIPATION_FEE`, `AUCTION_PROMOTION`, `INSTALLMENT`, `DELIVERY_TO_CUSTOMER`, `DELIVERY_TO_BUSINESS_CUSTOMER`, `EXPRESS_DELIVERY_TO_CUSTOMER`, `AGENCY`, `AGENCY_COMMISSION_3PL`, `PAYMENT_TRANSFER`, `RETURNED_ORDERS_STORAGE`, `SORTING`, `INTAKE_SORTING`, `RETURN_PROCESSING`, `ILLIQUID_GOODS_SALE`, `CROSSREGIONAL_DELIVERY`, `FULFILLMENT_WITHDRAW`, `ITEM_BOOKING`, `SHOP_SERVICE_PLACEMENT`
+_Enum:_{.json-schema-reset .json-schema-value} `FEE`, `FULFILLMENT`, `LOYALTY_PARTICIPATION_FEE`, `AUCTION_PROMOTION`, `INSTALLMENT`, `DELIVERY_TO_CUSTOMER`, `DELIVERY_TO_BUSINESS_CUSTOMER`, `ORDER_ASSEMBLY`, `EXPRESS_DELIVERY_TO_CUSTOMER`, `AGENCY`, `AGENCY_COMMISSION_3PL`, `PAYMENT_TRANSFER`, `RETURNED_ORDERS_STORAGE`, `SORTING`, `INTAKE_SORTING`, `RETURN_PROCESSING`, `ILLIQUID_GOODS_SALE`, `CROSSREGIONAL_DELIVERY`, `FULFILLMENT_WITHDRAW`, `ITEM_BOOKING`, `SHOP_SERVICE_PLACEMENT`
 
 </div>
 
@@ -1854,6 +1855,7 @@ _type_{.json-schema-reset .json-schema-property}
 * `INSTALLMENT` — рассрочка. Не возвращается с 24 февраля 2022 года.
 * `DELIVERY_TO_CUSTOMER` — доставка покупателю (FBY, FBS). Для DBS и Экспресс — если заказ возвращается через логистику Маркета.
 * `DELIVERY_TO_BUSINESS_CUSTOMER` — доставка товаров бизнесу.
+* `ORDER_ASSEMBLY` — сборка и распределение заказов.
 * `EXPRESS_DELIVERY_TO_CUSTOMER` — экспресс-доставка покупателю (Экспресс).
 * `AGENCY` — прием платежа покупателя.
 * `AGENCY_COMMISSION_3PL` — услуги перевозки и ТЭО.
@@ -1869,7 +1871,7 @@ _type_{.json-schema-reset .json-schema-property}
 * `SHOP_SERVICE_PLACEMENT` — размещение услуг магазина (DBS). Начисления и корректировки возвращаются отдельными элементами массива `commissions` с этим типом: в одном заказе может быть несколько таких элементов. Корректировки могут быть отрицательными.
 
 
-_Enum:_{.json-schema-reset .json-schema-value} `FEE`, `FULFILLMENT`, `LOYALTY_PARTICIPATION_FEE`, `AUCTION_PROMOTION`, `INSTALLMENT`, `DELIVERY_TO_CUSTOMER`, `DELIVERY_TO_BUSINESS_CUSTOMER`, `EXPRESS_DELIVERY_TO_CUSTOMER`, `AGENCY`, `AGENCY_COMMISSION_3PL`, `PAYMENT_TRANSFER`, `RETURNED_ORDERS_STORAGE`, `SORTING`, `INTAKE_SORTING`, `RETURN_PROCESSING`, `ILLIQUID_GOODS_SALE`, `CROSSREGIONAL_DELIVERY`, `FULFILLMENT_WITHDRAW`, `ITEM_BOOKING`, `SHOP_SERVICE_PLACEMENT`
+_Enum:_{.json-schema-reset .json-schema-value} `FEE`, `FULFILLMENT`, `LOYALTY_PARTICIPATION_FEE`, `AUCTION_PROMOTION`, `INSTALLMENT`, `DELIVERY_TO_CUSTOMER`, `DELIVERY_TO_BUSINESS_CUSTOMER`, `ORDER_ASSEMBLY`, `EXPRESS_DELIVERY_TO_CUSTOMER`, `AGENCY`, `AGENCY_COMMISSION_3PL`, `PAYMENT_TRANSFER`, `RETURNED_ORDERS_STORAGE`, `SORTING`, `INTAKE_SORTING`, `RETURN_PROCESSING`, `ILLIQUID_GOODS_SALE`, `CROSSREGIONAL_DELIVERY`, `FULFILLMENT_WITHDRAW`, `ITEM_BOOKING`, `SHOP_SERVICE_PLACEMENT`
 {.table-cell}
 ||
 |#{.json-schema-properties}

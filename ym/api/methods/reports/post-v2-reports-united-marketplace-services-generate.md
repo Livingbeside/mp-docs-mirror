@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 7891b4f4c026d0d3
+content_sha: cc1040d796403f75
 ---
 
 # Отчет по стоимости услуг
@@ -56,8 +56,6 @@ content_sha: 7891b4f4c026d0d3
 **Тело запроса** (`application/json`):
 
 - `businessId` — integer<int64> **обязательный**. Идентификатор кабинета. {% if audience == "partner" %}Чтобы его узнать, воспользуйтесь запросом [GET v2/campaigns](../../reference/campaigns/getCampaigns.md). ℹ️ [Что такое кабинет и магазин на Маркете](https://yandex.ru/support/marketplace/account/introduction.html) {% endif %}
-- `dateTimeFrom` — string<date-time>. {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `dateFrom`. {% endnote %} Начало периода, включительно.
-- `dateTimeTo` — string<date-time>. {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `dateTo`. {% endnote %} Конец периода, включительно. Максимальный период — 3 месяца.
 - `dateFrom` — string<date>. Начало периода, включительно. Формат даты: `ГГГГ-ММ-ДД`.
 - `dateTo` — string<date>. Конец периода, включительно. Максимальный период — 3 месяца. Формат даты: `ГГГГ-ММ-ДД`.
 - `yearFrom` — integer<int32>. Начальный год формирования акта.

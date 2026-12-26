@@ -5,12 +5,19 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 6005681d7e094130
+content_sha: 0cb5908461757ffb
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 25 декабря 2026
+
+| Метод | Изменение |
+|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| [/v4/posting/fbs/unfulfilled/list](#operation/PostingFbsUnfulfilledList)<br>[/v4/posting/fbs/list](#operation/PostingFbsList) | Добавили параметры `postings.tariffication_fact` и `postings.tariffication_tariffs` в ответ методов. |
+| [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3) | Добавили параметры `result.tariffication_fact` и `result.tariffication_tariffs` в ответ метода. |
 
 ## 22 декабря 2026
 

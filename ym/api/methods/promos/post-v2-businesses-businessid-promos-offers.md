@@ -13,7 +13,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: fcdcb63802ba5a79
+content_sha: a5b52a33a2efc143
 ---
 
 # Получение списка товаров, которые участвуют или могут участвовать в акции
@@ -51,7 +51,6 @@ content_sha: fcdcb63802ba5a79
 **Тело запроса** (`application/json`):
 
 - `promoId` — string **обязательный**. Идентификатор акции.
-- `statusType` — string (MANUALLY_ADDED, NOT_MANUALLY_ADDED). {% note warning "Параметр устарел и будет отключен 12.10.2026." %} Вместо него используйте `statuses`. {% endnote %} Фильтр для товаров, которые добавлены в акцию вручную. Если не передать параметр `statusType`, вернутся все товары.
 - `statuses` — array[string (MANUALLY_ADDED, RENEWED, RENEW_FAILED, NOT_MANUALLY_ADDED, MINIMUM_FOR_PROMOS)]. Фильтр для товаров, которые могут участвовать в акции. Можно задать несколько значений.
 
 ## Ответы

@@ -2,8 +2,8 @@
 title: Типы ошибок и что с ними делать
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md"
-fetched_at: "2026-12-25T02:41:09Z"
-content_sha: ab56ab719df8487e
+fetched_at: "2026-12-26T02:54:32Z"
+content_sha: 8bc5e33c870b2c0e
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22860552
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
 
 # Типы ошибок и что с ними делать
 
@@ -404,6 +404,10 @@ alternate:
 ||**Periods "orderDate" and "orderUpdate" can't be specified simultaneously!** | Нельзя одновременно указывать периоды по дате формирования заказа и по дате изменения. | Укажите только один период: либо по дате формирования, либо по дате изменения. | [POST v2/campaigns/{campaignId}/stats/orders](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders-stats/getOrdersStats.md) ||
 
 ||**Without subscription, you cannot request data older than 90 days. The dateFrom ('dateFrom') is too far in the past.** | Без подписки нельзя запрашивать данные старше 90 дней. | Оформите подписку для доступа к данным за более длительный период, либо укажите `dateFrom` не ранее чем 90 дней от текущей даты. Подробнее о подписке для продавцов читайте [в Справке Маркета для продавцов](https://yandex.ru/support/marketplace/ru/marketing/subscription). | Встречается в методах генерации отчетов. ||
+
+||**You can specify exactly one type of parameters - dateFrom and dateTo or bankOrderId and bankOrderDateTime or monthOfYear.** | Нужно указать ровно один набор параметров. | Для отчета о платежах за период передайте `dateFrom` и `dateTo`, для отчета о платежном поручении — `bankOrderId` и `bankOrderDateTime`, для отчета о баллах Маркета — `monthOfYear`. | [POST v2/reports/united-netting/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedNettingReport.md) ||
+
+||**You can specify exactly one type of parameters - dateFrom and dateTo or yearFrom, monthFrom, yearTo and monthTo.** | Нужно указать ровно один набор параметров. | Для отчета по дате начисления услуги передайте `dateFrom` и `dateTo`, для отчета по дате формирования акта — `yearFrom`, `monthFrom`, `yearTo` и `monthTo`. | [POST v2/reports/united-marketplace-services/generate](https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md) ||
 
 ||**You cannot request data older than 400 days. The dateFrom ('dateFrom') is too far in the past.** | Нельзя запрашивать данные старше 400 дней. | Укажите `dateFrom` не ранее чем 400 дней от текущей даты. | Встречается в методах генерации отчетов. ||
 |#
