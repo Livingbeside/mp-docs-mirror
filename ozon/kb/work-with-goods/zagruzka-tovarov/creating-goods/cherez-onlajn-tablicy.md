@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/zagruzka-tovarov/creating-goods/cherez-onlajn-tablicy
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/creating-goods/cherez-onlajn-tablicy"
-updated: "2026-08-17 13:00:29.476173"
+updated: "2026-12-28 12:49:47"
 doc_id: 8459
-fetched_at: "2026-08-28T12:11:15Z"
-content_sha: bf486cc9f3b81e62
+fetched_at: "2026-12-29T02:42:46Z"
+content_sha: 4ee336412faa0b2e
 ---
 
 # Создание и редактирование товаров через онлайн-таблицы
@@ -93,7 +93,9 @@ _Главная / Работа с товарами / Создание и ред�
 
 **[Рассрочка](/how-to-sell-effectively/loyalty/besprotsentnaya-rassrochka)** — помогает увеличить продажи: покупателям проще купить товар, оплачивая его частями без переплаты. Дисконт удерживается только за проданные товары вместе с другими комиссиями, а полную стоимость Ozon переводит вам сразу. Изменить список товаров, для которых доступна рассрочка, можно в разделе **[Цены и акции → Мои акции](https://seller.ozon.ru/app/highlights/my-highlights/list)**.
 
-**[Ускоренный сбор отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy-za-bally/chto-takoe-otzyvy-za-baly)**** **— с помощью инструмента можно быстрее собрать отзывы и повысить продажи: товары с отзывами покупают значительно чаще. Изменить список товаров, участвующих в акции, можно в разделе **[Товары → Ускоренный сбор отзывов](https://seller.ozon.ru/app/reviews/promotions)****.**
+**[Ускоренный сбор отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy-za-bally/chto-takoe-otzyvy-za-baly)**** **— с помощью инструмента можно быстрее собрать отзывы и повысить продажи: товары с отзывами покупают значительно чаще. Изменить список товаров в сборе можно в разделе **[Товары → Ускоренный сбор отзывов](https://seller.ozon.ru/app/reviews/promotions)**.
+
+**[Сбор первых отзывов](https://seller-edu.ozon.ru/work-with-byuers/otzyvy/sbor-otzyvov/sbor-pervyh-otzyvov)**** **— инструмент приносит первые заказы и видеообзоры с оценкой 5 звёзд, а это помогает привлечь ещё больше покупателей. Изменить список товаров в сборе можно в разделе **[Товары → Сбор первых отзывов](https://seller.ozon.ru/app/reviews/collect-reviews)**.
 
 ## Как ускорить работу с таблицей
 

@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon
 source: "https://seller-edu.ozon.ru/libra/contract-for-sellers/contract-goods/contract-for-sell-goods-on-ozon"
-updated: "2026-12-24 10:54:41"
+updated: "2026-12-28 08:59:08"
 doc_id: 663
-fetched_at: "2026-12-25T02:38:27Z"
-content_sha: d0623ab1c8b65f48
+fetched_at: "2026-12-29T02:42:45Z"
+content_sha: 07fb574212a35ec7
 ---
 
 # Договор для Продавцов товаров на Платформе Ozon
@@ -1694,7 +1694,7 @@ Ozon вправе определить конкретные товары и ка
 
 Иные условия оказания услуг и обработки товара в фулфилмент-центре установлены в Разделе «Продажа с Фулфилмента (FBO)» и [Регламенте FBO](https://seller-edu.ozon.ru/libra/contract-for-sellers/regulations-fbo/reglament-postavok-na-fulfilment).
 
-### 6. Возврат товара Продавц
+### 6. Возврат товара Продавцу
 
 #### 6.1. Способы возврата
 

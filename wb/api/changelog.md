@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-28T02:58:14Z"
-content_sha: cc3b724f4e8c76af
+fetched_at: "2026-12-29T02:45:24Z"
+content_sha: d3616a4a8a4c9a66
 ---
 
 # Журнал изменений WB API
@@ -66,6 +66,23 @@ content_sha: cc3b724f4e8c76af
 
 Декабрь
 2026
+
+Новое
+
+## 28.12.2026
+
+Документы и бухгалтерия
+
+Финансовые отчёты
+
+Удержание Агентского НДС в отчётах реализации
+
+В ежедневных отчётах реализации за **1 января** и еженедельных отчётах реализации за **1-3 января** и далее:
+
+- продавцам из Китая, ОАЭ, Таджикистана и Узбекистана будет возвращаться поле `agencyVatSum` в ответах метода получения списка отчётов реализации — [POST /api/finance/v1/sales-reports/list](/docs/openapi/documents-and-accounting#tag/financialReports/operation/postV1SalesReportsList)
+- продавцам из [Китая](https://seller.wildberries.ru/news-v2/news-details?id=16026), Кыргызстана, [ОАЭ](https://seller.wildberries.ru/news-v2/news-details?id=16024), [Таджикистана](https://seller.wildberries.ru/news-v2/news-details?id=16028), Турции и [Узбекистана](https://seller.wildberries.ru/news-v2/news-details?id=16027) будет возвращаться поле `agencyVatAmount` в ответах методов получения детализаций к отчётам реализации:   по ID отчётов — [POST /api/finance/v1/sales-reports/detailed/ {reportId}](/docs/openapi/documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) за период — [POST /api/finance/v1/sales-reports/detailed](/docs/openapi/documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed)
+
+Поле `agencyVat`, которое возвращается в ответах методов [POST /api/finance/v1/sales-reports/detailed/ {reportId}](/docs/openapi/documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailedReportId) и [POST /api/finance/v1/sales-reports/detailed](/docs/openapi/documents-and-accounting#tag/financialReports/operation/postV1SalesReportsDetailed) продавцам из Кыргызстана, будет отключено **2 февраля**. Используйте вместо него поле `agencyVatAmount`.
 
 Новое
 
@@ -162,6 +179,33 @@ ID задания на загрузку `taskId` возвращается в о�
 
 ## 15.12.2026
 
+Отчёты
+
+Отчёт о возвратах и перемещении товаров
+
+Локализация и трансграничные возвраты в Отчёте о возвратах и перемещении товаров
+
+В ответ метода [GET /api/analytics/v1/item-returns](/docs/openapi/reports#tag/returnsAndItemMovementReport) добавили поля с информацией о трансграничных возвратах для продавцов из Китая, Турции и ОАЭ:
+
+- `repaymentMethod` — способ возврата
+- `trackingNumber` — трек-номер
+
+Также в запрос метода добавили параметр `locale`. Используйте его, чтобы указать язык ответа для полей:
+
+- `returnType` — тип возврата
+- `returnStatus` — статус возврата
+- `subjectName` — предмет
+- `repaymentMethod` — способ возврата
+
+При этом адреса ПВЗ для выдачи возврата продавцу в поле `dstOfficeAddress` возвращаются:
+
+- на английском языке для всех `locale`, кроме `ru`, для ПВЗ за пределами РФ
+- всегда на русском языке для ПВЗ в РФ
+
+Новое
+
+## 15.12.2026
+
 Маркетинг и продвижение
 
 Управление кампаниями
@@ -198,30 +242,20 @@ ID задания на загрузку `taskId` возвращается в о�
 
 Новое
 
-## 15.12.2026
+## 14.12.2026
 
-Отчёты
+Заказы DBW
 
-Отчёт о возвратах и перемещении товаров
+Сборочные задания DBW
 
-Локализация и трансграничные возвраты в Отчёте о возвратах и перемещении товаров
+Новые методы DBW
 
-В ответ метода [GET /api/analytics/v1/item-returns](/docs/openapi/reports#tag/returnsAndItemMovementReport) добавили поля с информацией о трансграничных возвратах для продавцов из Китая, Турции и ОАЭ:
+Добавили методы для работы со списками сборочных заданий [DBW](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders):
 
-- `repaymentMethod` — способ возврата
-- `trackingNumber` — трек-номер
+- Перевести сборочные задания на сборку — [POST /api/marketplace/v3/dbw/orders/status/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
+- Отменить сборочные задания — [POST /api/marketplace/v3/dbw/orders/status/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
 
-Также в запрос метода добавили параметр `locale`. Используйте его, чтобы указать язык ответа для полей:
-
-- `returnType` — тип возврата
-- `returnStatus` — статус возврата
-- `subjectName` — предмет
-- `repaymentMethod` — способ возврата
-
-При этом адреса ПВЗ для выдачи возврата продавцу в поле `dstOfficeAddress` возвращаются:
-
-- на английском языке для всех `locale`, кроме `ru`, для ПВЗ за пределами РФ
-- всегда на русском языке для ПВЗ в РФ
+Новые методы заменят устаревшие методы [PATCH /api/v3/dbw/orders/{orderId}/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm) и [PATCH /api/v3/dbw/orders/{orderId}/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel). С **8 февраля** устаревшие методы будут отключены.
 
 Новое
 
@@ -240,23 +274,6 @@ ID задания на загрузку `taskId` возвращается в о�
 - по креативам — [POST /advert/v1/media/creatives/stats](/docs/openapi/promotion#tag/statistics/operation/postV1MediaCreativesStats)
 
 Текущий метод получения статистики по медиакампаниям [POST /adv/v1/stats](/docs/openapi/promotion#tag/statistics/operation/postV1Stats) будет отключен **15 февраля**.
-
-Новое
-
-## 14.12.2026
-
-Заказы DBW
-
-Сборочные задания DBW
-
-Новые методы DBW
-
-Добавили методы для работы со списками сборочных заданий [DBW](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders):
-
-- Перевести сборочные задания на сборку — [POST /api/marketplace/v3/dbw/orders/status/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusConfirm)
-- Отменить сборочные задания — [POST /api/marketplace/v3/dbw/orders/status/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/postV3DbwOrdersStatusCancel)
-
-Новые методы заменят устаревшие методы [PATCH /api/v3/dbw/orders/{orderId}/confirm](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdConfirm) и [PATCH /api/v3/dbw/orders/{orderId}/cancel](/docs/openapi/orders-dbw#tag/dbwAssemblyOrders/operation/patchV3DbwOrdersOrderIdCancel). С **8 февраля** устаревшие методы будут отключены.
 
 Новое
 
@@ -423,42 +440,6 @@ C **24 ноября** по-новому отображаем склады WB в 
 Теперь с помощью WB API вы можете получить информацию не только по списку ID кампаний, но и по всем рекламным кампаниям — для этого используйте параметры пагинации limit и next.
 
 Текущий метод [GET /api/advert/v2/adverts](/docs/openapi/promotion#tag/campaigns/operation/getV2Adverts) будет отключен **10 января**.
-
-Изменения
-
-## 03.11.2026
-
-Аналитика и данные
-
-Аналитика продавца CSV
-
-История остатков
-
-Отчёты
-
-Основные отчёты
-
-Изменения в отображении складов в WB API с 9 ноября
-
-C **9 ноября** будем по-новому отображать склады:
-
-- в строках отчёта [Остатки на складах WB](/docs/openapi/analytics#tag/stocksReport/operation/postV1StocksReportWbWarehouses):
-
-Список значений
-
-- в строках отчёта [Данные по размерам](/docs/openapi/analytics#tag/stocksReport/operation/postV2StocksReportProductsSizes):
-
-Список значений
-
-- в строках отчёта [Данные по складам](/docs/openapi/analytics#tag/stocksReport/operation/postV2StocksReportOffices):
-
-Список значений
-
-- в строках отчётов по остаткам [Аналитики продавца CSV](/docs/openapi/analytics#tag/sellerAnalyticsCsv/operation/getV2NmReportDownloadsFileDownloadId):
-
-Список значений
-
-- в строках отчётов [Заказы](/docs/openapi/reports#tag/mainReports/operation/getV1SupplierOrders) и [Продажи](/docs/openapi/reports#tag/mainReports/operation/getV1SupplierSales): выделим СГТ-склады отгрузки в РФ с помощью значения поля `warehouseName` — `Склад WB СГТ РФ`. Будет доступно для заказов и продаж со значением `date` от 9 ноября
 
 $
 

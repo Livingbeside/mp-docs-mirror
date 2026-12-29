@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 7c8cd06687026e98
+content_sha: 5a6133732f7daecf
 ---
 
 # Получить информацию о цене товара
@@ -86,7 +86,7 @@ content_sha: 7c8cd06687026e98
     - `price` — number<double>. Предельная цена товара без акций. Выше этого значения цену для покупателя не поднимем.
     - `retail_price` — number<double>. Цена поставщика по договору. Поле вернётся пустым, если нет договора на поставку.
     - `vat` — number<double>. Ставка НДС для товара.
-  - `price_indexes` — object. Индексы цены товара. [Подробнее об индексе цен в Базе знаний продавца](https://seller-edu.ozon.ru/seller-rating/metrics/price-index)
+  - `price_indexes` — object. Индексы цены товара. [Подробнее об индексе цен в Базе знаний продавца](https://seller-edu.ozon.ru/libra/ceny-i-akcii/rabota-s-cenami/indeks-cen/indeks-cen)
     - `color_index` — string (WITHOUT_INDEX, GREEN, YELLOW, RED, SUPER). Итоговый индекс цены товара: - `WITHOUT_INDEX` — нет индекса, - `SUPER` — супервыгодный, - `GREEN` — выгодный, - `YELLOW` — умеренный, - `RED` — невыгодный. По умолчанию: `WITHOUT_INDEX`.
     - `competitor_index_data` — object. Цена товара у конкурентов.
       - `min_price` — number<double>. Минимальная цена товара у конкурентов.

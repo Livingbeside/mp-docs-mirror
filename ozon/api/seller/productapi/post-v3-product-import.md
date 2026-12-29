@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: fe41fb783365177f
+content_sha: 5f68ef9a6e8431ed
 ---
 
 # Создать или обновить товар
@@ -35,7 +35,7 @@ content_sha: fe41fb783365177f
 Например, если у вас установлена валюта юань, передавайте значение `CNY`, иначе вернётся ошибка.
 
 Товар не будет создан или обновлён, если вы заполните неправильно или не укажете:
- - **Обязательные характеристики**: характеристики отличаются для разных категорий — их можно посмотреть в [Базе знаний продавца](https://global-help.ozon.com/products/requirements/product-info/product-characteristics/#обязательные-характеристики) или получить методом [/v1/description-category/attribute](#operation/DescriptionCategoryAPI_GetAttributes).
+ - **Обязательные характеристики**: характеристики отличаются для разных категорий — их можно посмотреть в [Базе знаний продавца](https://seller-edu.ozon.ru/libra/work-with-goods/trebovaniya-k-kartochkam-tovarov/characteristics) или получить методом [/v1/description-category/attribute](#operation/DescriptionCategoryAPI_GetAttributes).
  - **Реальные объёмно-весовые характеристики**: `depth`, `width`, `height`, `dimension_unit`, `weight`, `weight_unit`. Не пропускайте эти параметры в запросе и не указывайте 0.
 
 Для некоторых характеристик можно использовать HTML-теги.
@@ -179,7 +179,7 @@ __Пример__:
 
 [Конструктор в формате JSON](https://table-constructor.ozon.ru/schema.json)
 
-[Подробнее о конструкторе в Базе знаний продавца](https://global-help.ozon.com/products/requirements/size-table-constructor/)
+[Подробнее о конструкторе в Базе знаний продавца](https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/zagruzka-media/size-constructor#зачем-нужен-конструктор)
 
 ## Параметры
 

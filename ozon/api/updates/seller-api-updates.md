@@ -3,17 +3,25 @@ title: Обновления Seller API
 marketplace: ozon
 kind: changelog
 chat_type: SELLER_API_UPDATES
-messages: 40
+messages: 41
 source: "https://api-seller.ozon.ru/v3/chat/history (OAuth через fbs-hub)"
-fetched_at: "2026-12-26T02:52:09Z"
-content_sha: 0b8ebdc310b64b41
+fetched_at: "2026-12-29T02:43:01Z"
+content_sha: 25b643ecc203deed
 ---
 
 # Обновления Seller API
 
 _обновления самого API_
 
-Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 40.
+Служебный чат кабинета продавца, `chat_type: SELLER_API_UPDATES`. Сообщений: 41.
+
+## 2026-12-28 09:03:08
+
+**Обновления Seller API: /oauth2/token и цена реализации в постингах **  
+Новый метод /oauth2/token. Вместо /v1/oauth/token появился метод получения токена по стандарту OAuth 2.0 с поддержкой PKCE и входа по коду устройства для приложений без браузера (1С, ERP, desktop). Также обновились форматы запроса/ответа, scope, expires_in, token_type и refresh_token — проверьте, нужны ли доработки интеграции.  
+[Подробнее по ссылке](https://dev.ozon.ru/news/851-Novyi-metod-oauth2-token-dlia-polucheniia-tokena-dostupa/)  
+Цена реализации в методах по постингам. В методы получения информации по постингам FBS, FBP и FBO добавили параметр selling_price, который показывает цену реализации.  
+[Подробнее по ссылке](https://dev.ozon.ru/news/852-Dobavlena-tsena-realizatsii-v-metody-dlia-polucheniia-informatsii-po-postingu/)
 
 ## 2026-12-25 13:36:36
 

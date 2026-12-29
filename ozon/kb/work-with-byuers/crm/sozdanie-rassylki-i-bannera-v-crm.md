@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-byuers/crm/sozdanie-rassylki-i-bannera-v-crm
 source: "https://seller-edu.ozon.ru/libra/work-with-byuers/crm/sozdanie-rassylki-i-bannera-v-crm"
-updated: "2026-12-18 08:43:36"
+updated: "2026-12-28 10:04:24"
 doc_id: 23577
-fetched_at: "2026-12-19T02:50:23Z"
-content_sha: ff813a6e9a8f8a2c
+fetched_at: "2026-12-29T02:42:46Z"
+content_sha: 2714eacb28101290
 ---
 
 # Создание рассылки или баннера в разделе «Покупатели»
@@ -16,7 +16,7 @@ _Главная / Работа с покупателями / Покупател�
 
 Как работать с инструментами CRM и писать эффективный текст рассылки для покупателей
 
-# Видео «Как отправлять автоматические рассылки покупателям»
+# Видео «Как создать автоматическую рассылку»
 
 С подпиской [Premium Plus](https://seller-edu.ozon.ru/seller-rating/about-rating/subscription-premium-plus) или [Premium Pro](https://seller-edu.ozon.ru/seller-rating/about-rating/podpiska-premium-pro) можно бесплатно отправлять рассылки со скидками и товарами — на 50 000 покупателей: топовых, лояльных, рискованных, новых или всех покупателей за последние 90 дней.
 С [Premium Pro](https://seller-edu.ozon.ru/seller-rating/about-rating/podpiska-premium-pro) — дополнительно на 5 000 покупателей: потенциальные из категории, не завершили заказ, добавили товар в корзину, добавили товар в избранное, потенциальные, спящие, интересовались вашими товарами или интересовались вашими категориями.

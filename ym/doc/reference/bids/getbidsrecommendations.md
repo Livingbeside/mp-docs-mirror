@@ -2,8 +2,8 @@
 title: Рекомендованные ставки для заданных товаров
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/bids/getBidsRecommendations.md"
-fetched_at: "2026-12-26T02:55:43Z"
-content_sha: 8a56da06d8a54193
+fetched_at: "2026-12-29T02:47:04Z"
+content_sha: 34fdf718913f5a09
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/bids/getBidsRecommendations.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
 
 <!-- source: ru/api/bids/getBidsRecommendations.md -->
 <div class="openapi">
@@ -275,9 +275,6 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
         "bid": 570,
         "bidRecommendations": [
           null
-        ],
-        "priceRecommendations": [
-          null
         ]
       }
     ]
@@ -332,12 +329,6 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
               null
             ]
           }
-        ],
-        "priceRecommendations": [
-          {
-            "campaignId": 1,
-            "price": 1
-          }
         ]
       }
     ]
@@ -361,9 +352,6 @@ _Example:_{.json-schema-reset .json-schema-example} `example`
           "sku": "example",
           "bid": 570,
           "bidRecommendations": [
-            {}
-          ],
-          "priceRecommendations": [
             {}
           ]
         }
@@ -554,86 +542,6 @@ _Unique items:_{.json-schema-reset .json-schema-assertion} `true`
 
 <div class="openapi-entity">
 
-### CampaignId {#entity-CampaignId}
-
-Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
-
-Его можно узнать с помощью запроса [GET v2/campaigns](https://yandex.ru/dev/market/partner-api/doc/ru/reference/campaigns/getCampaigns.md) или найти в кабинете продавца на Маркете. Нажмите на иконку вашего аккаунта → **Настройки** и в меню слева выберите **API и модули**:
-
-* блок **Идентификатор кампании**;
-* вкладка **Лог запросов** → выпадающий список в блоке **Показывать логи**.
-
-⚠️ Не путайте его с:
-- идентификатором магазина, который отображается в личном кабинете продавца;
-- рекламными кампаниями.
-
-
-**Type**: integer
-
-_Min value:_{.json-schema-reset .json-schema-assertion} `1`
-
-</div>
-
-<div class="openapi-entity">
-
-### PriceRecommendationItemDTO {#entity-PriceRecommendationItemDTO}
-
-Рекомендованная цена.
-
-#|
-|| **Name** | **Description** ||
-||
-
-_campaignId_{.json-schema-reset .json-schema-property .json-schema-required}
-{.table-cell}|
-**Type**: [CampaignId](#entity-CampaignId)
-
-Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
-
-Его можно узнать с помощью запроса [GET v2/campaigns](https://yandex.ru/dev/market/partner-api/doc/ru/reference/campaigns/getCampaigns.md) или найти в кабинете продавца на Маркете. Нажмите на иконку вашего аккаунта → **Настройки** и в меню слева выберите **API и модули**:
-
-* блок **Идентификатор кампании**;
-* вкладка **Лог запросов** → выпадающий список в блоке **Показывать логи**.
-
-⚠️ Не путайте его с:
-- идентификатором магазина, который отображается в личном кабинете продавца;
-- рекламными кампаниями.
-
-
-_Min value:_{.json-schema-reset .json-schema-assertion} `1`
-
-_Example:_{.json-schema-reset .json-schema-example} `1`
-{.table-cell}
-||
-||
-
-_price_{.json-schema-reset .json-schema-property .json-schema-required}
-{.table-cell}|
-**Type**: number
-
-Рекомендованная цена товара. Чтобы продвижение хорошо работало, цена товара должна быть не выше этого значения. [Подробно о рекомендованных ценах](https://yandex.ru/support/marketplace/marketing/campaigns.html#prices)
-
-
-_Min value:_{.json-schema-reset .json-schema-assertion} `1`
-{.table-cell}
-||
-|#{.json-schema-properties}
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-{
-  "campaignId": 1,
-  "price": 1
-}
-```
-
-{% endcut %}
-
-</div>
-
-<div class="openapi-entity">
-
 ### SkuBidRecommendationItemDTO {#entity-SkuBidRecommendationItemDTO}
 
 Список товаров с рекомендованными ставками.
@@ -734,37 +642,6 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
 {% endcut %}
 {.table-cell}
 ||
-||
-
-_priceRecommendations_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: [PriceRecommendationItemDTO](#entity-PriceRecommendationItemDTO)[] &#124; null
-
-{% note warning "Параметр устарел и будет отключен 12.10.2026." %}
-
- 
-
-{% endnote %}
-
-Рекомендованные цены.
-
-
-_Min items:_{.json-schema-reset .json-schema-assertion} `1`
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-[
-  {
-    "campaignId": 1,
-    "price": 1
-  }
-]
-```
-
-{% endcut %}
-{.table-cell}
-||
 |#{.json-schema-properties}
 
 {% cut "**Example**" %}{.json-schema-example}
@@ -780,12 +657,6 @@ _Min items:_{.json-schema-reset .json-schema-assertion} `1`
       "benefits": [
         "BESTS"
       ]
-    }
-  ],
-  "priceRecommendations": [
-    {
-      "campaignId": 1,
-      "price": 1
     }
   ]
 }
@@ -826,12 +697,6 @@ _recommendations_{.json-schema-reset .json-schema-property .json-schema-required
           "BESTS"
         ]
       }
-    ],
-    "priceRecommendations": [
-      {
-        "campaignId": 1,
-        "price": 1
-      }
     ]
   }
 ]
@@ -857,12 +722,6 @@ _recommendations_{.json-schema-reset .json-schema-property .json-schema-required
           "benefits": [
             null
           ]
-        }
-      ],
-      "priceRecommendations": [
-        {
-          "campaignId": 1,
-          "price": 1
         }
       ]
     }

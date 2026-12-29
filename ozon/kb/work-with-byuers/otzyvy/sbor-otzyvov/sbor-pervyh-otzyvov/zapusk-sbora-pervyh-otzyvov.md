@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-byuers/otzyvy/sbor-otzyvov/sbor-pervyh-otzyvov/zapusk-sbora-pervyh-otzyvov
 source: "https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy/sbor-otzyvov/sbor-pervyh-otzyvov/zapusk-sbora-pervyh-otzyvov"
-updated: "2026-10-27 12:21:06"
+updated: "2026-12-28 12:35:44"
 doc_id: 75468
-fetched_at: "2026-10-28T02:51:57Z"
-content_sha: 18701105488986cb
+fetched_at: "2026-12-29T02:42:46Z"
+content_sha: 4968e839c63d6055
 ---
 
 # Запуск сбора первых отзывов
@@ -39,6 +39,14 @@ _Главная / Работа с покупателями / Отзывы / Ин
   Товары, у которых менее 10 отзывов.
 3. Откроется страница добавления, где уже выбраны подходящие товары — вы можете проверить и отредактировать список.
 4. В блоке **Прогноз расходов** рассчитаем итоговую стоимость сбора. Проверьте данные и нажмите **Запустить сбор отзывов**.
+
+# Как запустить сбор при создании или редактировании товара
+
+1. Начните редактировать или [создавать товар](https://seller-edu.ozon.ru/work-with-goods/zagruzka-tovarov/creating-goods/zagruzka-tovarov#%D0%B2%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E-%D0%B2-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82%D0%B5).
+2. На последнем шаге в блоке **Платное продвижение** поставьте галочку в поле **Сбор первых отзывов**.
+3. Отправьте карточку на модерацию. Добавим товар в сбор и по умолчанию установим цель в 3 отзыва.
+
+Найти добавленный товар можно в разделе **[Товары → Сбор первых отзывов](https://seller.ozon.ru/app/reviews/collect-reviews)****.**
 
 # Как работает автоматический запуск сбора отзывов
 

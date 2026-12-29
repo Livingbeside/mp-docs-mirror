@@ -2,8 +2,8 @@
 title: Типы ошибок и что с ними делать
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md"
-fetched_at: "2026-12-26T02:54:32Z"
-content_sha: 8bc5e33c870b2c0e
+fetched_at: "2026-12-29T02:45:32Z"
+content_sha: ef29864cae9f4490
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
 
 # Типы ошибок и что с ними делать
 
@@ -637,6 +637,9 @@ alternate:
 ||**Описание**|**Перевод**|**Что делать**|**Методы, в которых ошибка встречается**||
 
 ||**Content type 'content-type' not supported** | Запрашиваемый тип контента не поддерживается. | Передайте один из поддерживаемых типов контента. | Встречается во всех методах. ||
+
+||**Form data is not supported for this method** | Метод не поддерживает данные формы. | Отправьте запрос без тела и заголовка `Content-Type`. При необходимости передайте `businessId` или `campaignId` в строке запроса. | [POST v2/category/{categoryId}/parameters](https://yandex.ru/dev/market/partner-api/doc/ru/reference/content/getCategoryContentParameters.md)
+[GET v2/warehouses](https://yandex.ru/dev/market/partner-api/doc/ru/reference/warehouses/getFulfillmentWarehouses.md) ||
 
 ||**Unknown content-type: 'content-type'** | Запрашиваемый тип контента — неизвестен. | Передайте один из поддерживаемых типов контента. | Встречается во всех методах. ||
 |#

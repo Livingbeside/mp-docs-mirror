@@ -2,8 +2,8 @@
 title: Калькулятор стоимости услуг
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md"
-fetched_at: "2026-12-26T02:55:01Z"
-content_sha: da557f47a94506ad
+fetched_at: "2026-12-29T02:46:26Z"
+content_sha: 24875809d57919eb
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/tariffs/calculateTariffs.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22888899
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
 
 <!-- source: ru/api/tariffs/calculateTariffs.md -->
 <div class="openapi">
@@ -124,7 +124,7 @@ schema:
             minimum: 1
             default: 1
   $defs:
-    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SellingProgramType:
+    /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/SellingProgramType:
       description: |
         Модель работы:
 
@@ -140,7 +140,7 @@ schema:
         - DBS
         - EXPRESS
         - LAAS
-    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/PaymentFrequencyType:
+    /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/PaymentFrequencyType:
       description: >
         Для магазинов в России доступны только выплаты каждый день (`DAILY`) или
         раз в неделю (`WEEKLY`). Для еженедельных выплат укажите отсрочку в
@@ -164,7 +164,7 @@ schema:
         - WEEKLY
         - BIWEEKLY
         - MONTHLY
-    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
+    /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/CurrencyType:
       type: string
       description: |
         Коды валют:
@@ -298,7 +298,7 @@ schema:
         - NAD
         - TL
         - UE
-    /home/sandbox/.ya/build/build_root/28cu/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/CalculateTariffsParametersDTO:
+    /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/tariffs/api/calculateTariffs.yaml#/CalculateTariffsParametersDTO:
       description: >-
         Параметры для расчета стоимости услуг. Обязательно необходимо указать
         параметр `campaignId` либо `sellingProgram`. Совместное использование
@@ -310,6 +310,7 @@ schema:
           type: integer
           format: int64
           minimum: 1
+          x-campaign-id: true
         sellingProgram:
           description: >
             Модель работы.
@@ -531,7 +532,7 @@ _parameters_{.json-schema-reset .json-schema-property .json-schema-required}
 
 <div class="openapi-entity">
 
-### CampaignId {#entity-CampaignId}
+### AuthorizationCampaignId {#entity-AuthorizationCampaignId}
 
 Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
 
@@ -620,7 +621,7 @@ _Enum:_{.json-schema-reset .json-schema-value} `RUR`, `USD`, `EUR`, `UAH`, `AUD`
 
 _campaignId_{.json-schema-reset .json-schema-property}
 {.table-cell}|
-**Type**: [CampaignId](#entity-CampaignId)
+**Type**: [AuthorizationCampaignId](#entity-AuthorizationCampaignId)
 
 Идентификатор кампании (магазина) — технический идентификатор, который представляет ваш магазин в системе Яндекс Маркета при работе через API. Он однозначно связывается с вашим магазином, но предназначен только для автоматизированного взаимодействия.
 

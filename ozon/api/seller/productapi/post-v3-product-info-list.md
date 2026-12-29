@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: f272a302cac033e7
+content_sha: ec2a8fd3c4ca22f8
 ---
 
 # Получить информацию о товарах по идентификаторам
@@ -98,7 +98,7 @@ content_sha: f272a302cac033e7
   - `old_price` — string. Цена, которую покупатели видят зачёркнутой.
   - `price` — string. Предельная цена товара без акций. Выше этого значения цену для покупателя не поднимем.
   - `price_indexes` — object. Ценовые индексы товара.
-    - `color_index` — string (COLOR_INDEX_UNSPECIFIED, COLOR_INDEX_WITHOUT_INDEX, COLOR_INDEX_SUPER, COLOR_INDEX_GREEN, COLOR_INDEX_YELLOW, COLOR_INDEX_RED). Виды индекса цен: - `COLOR_INDEX_UNSPECIFIED` — не определён, - `COLOR_INDEX_WITHOUT_INDEX` — отсутствует, - `COLOR_INDEX_SUPER` — супервыгодный, - `COLOR_INDEX_GREEN` — выгодный, - `COLOR_INDEX_YELLOW` — умеренный, - `COLOR_INDEX_RED` — невыгодный. [Подробнее об индексе цен в Базе знаний продавца](https://seller-edu.ozon.ru/ceny-i-akcii/rabota-s-cenami/price-index) По умолчанию: `COLOR_INDEX_UNSPECIFIED`.
+    - `color_index` — string (COLOR_INDEX_UNSPECIFIED, COLOR_INDEX_WITHOUT_INDEX, COLOR_INDEX_SUPER, COLOR_INDEX_GREEN, COLOR_INDEX_YELLOW, COLOR_INDEX_RED). Виды индекса цен: - `COLOR_INDEX_UNSPECIFIED` — не определён, - `COLOR_INDEX_WITHOUT_INDEX` — отсутствует, - `COLOR_INDEX_SUPER` — супервыгодный, - `COLOR_INDEX_GREEN` — выгодный, - `COLOR_INDEX_YELLOW` — умеренный, - `COLOR_INDEX_RED` — невыгодный. [Подробнее об индексе цен в Базе знаний продавца](https://seller-edu.ozon.ru/libra/ceny-i-akcii/rabota-s-cenami/indeks-cen/indeks-cen) По умолчанию: `COLOR_INDEX_UNSPECIFIED`.
     - `external_index_data` — object. Цена товара у конкурентов на других площадках.
       - `minimal_price` — string. Минимальная цена товара у конкурентов на другой площадке.
       - `minimal_price_currency` — string. Валюта цены.

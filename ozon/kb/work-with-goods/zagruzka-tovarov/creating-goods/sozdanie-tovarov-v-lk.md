@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /work-with-goods/zagruzka-tovarov/creating-goods/sozdanie-tovarov-v-lk
 source: "https://seller-edu.ozon.ru/libra/work-with-goods/zagruzka-tovarov/creating-goods/sozdanie-tovarov-v-lk"
-updated: "2026-11-27 12:02:54"
+updated: "2026-12-28 12:40:21"
 doc_id: 9342
-fetched_at: "2026-11-28T02:50:47Z"
-content_sha: 47858e54c48d1361
+fetched_at: "2026-12-29T02:42:46Z"
+content_sha: c95d665b0f57b87c
 ---
 
 # Создание и редактирование товаров в личном кабинете
@@ -103,7 +103,9 @@ _Главная / Работа с товарами / Создание и ред�
 2. Настройте продвижение и лояльность. По умолчанию подключим товару:
   [рассрочку](https://seller-edu.ozon.ru/how-to-sell-effectively/loyalty/besprotsentnaya-rassrochka) — тогда покупатели смогут заказывать товар и оплачивать его с рассрочкой на 6 месяцев;
   
-  [ускоренный сбор отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy-za-bally) — так товар быстрее соберёт первые отзывы;
+  [ускоренный сбор отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy-za-bally) — так товар быстрее соберёт отзывы;
+  
+  [сбор первых отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy/sbor-otzyvov/sbor-pervyh-otzyvov) — получите первые заказы и видеообзоры с оценкой 5 звёзд от топ-авторов;
   
   продвижение бренда — если вы выбрали [продвигаемый бренд](https://seller-edu.ozon.ru/how-to-sell-effectively/advertising-of-goods/promoted-brands).
 3. Если всё в порядке, нажмите **Отправить на модерацию**.
@@ -200,6 +202,8 @@ _Главная / Работа с товарами / Создание и ред�
   [рассрочку](https://seller-edu.ozon.ru/how-to-sell-effectively/loyalty/besprotsentnaya-rassrochka) —  тогда покупатели смогут заказывать товар и оплачивать его с рассрочкой на 6 месяцев;
   
   [ускоренный сбор отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy-za-bally) — так у товара всегда будут новые отзывы;
+  
+  [сбор первых отзывов](https://seller-edu.ozon.ru/libra/work-with-byuers/otzyvy/sbor-otzyvov/sbor-pervyh-otzyvov) — так товар получит видеообзоры с оценкой 5 звёзд от топ-авторов;
   
   продвижение бренда — если вы выбрали [продвигаемый бренд](https://seller-edu.ozon.ru/how-to-sell-effectively/advertising-of-goods/promoted-brands).
 3. Если всё в порядке, нажмите **Отправить на модерацию**.
