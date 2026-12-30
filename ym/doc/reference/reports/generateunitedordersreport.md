@@ -2,8 +2,8 @@
 title: Отчет по заказам
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedOrdersReport.md"
-fetched_at: "2026-12-29T02:46:53Z"
-content_sha: a34232d672860484
+fetched_at: "2026-12-30T02:45:04Z"
+content_sha: 67af7a7f52653801
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedOrdersReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -49,14 +49,14 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+        /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
   - description: Язык отчета или документа.
     name: language
     in: query
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
+        /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
 headers: []
 body: |-
   {
@@ -643,6 +643,7 @@ string
 || BOOST | boost | Информация по услугам/Буст продаж | number ||
 || INSTALLMENT | installment | Информация по услугам/Рассрочка | number ||
 || BUYER_DELIVERY | buyerDelivery | Информация по услугам/Доставка покупателю | number ||
+|| LAAS_DELIVERY | laasDelivery | Информация по услугам/Доставка товаров для внешней площадки | number ||
 || BUSINESS_DELIVERY | businessDelivery | Информация по услугам/Доставка товаров бизнесу | number ||
 || CROSSREGIONAL_DELIVERY | crossregionalDelivery | Информация по услугам/Доставка (средняя миля) | number ||
 || ORDER_ASSEMBLY | orderAssembly | Информация по услугам/Сборка и распределение заказов | number ||
@@ -749,6 +750,7 @@ number
 || BOOST | boost | Информация по услугам/Буст продаж | number ||
 || INSTALLMENT | installment | Информация по услугам/Рассрочка | number ||
 || DELIVERY | delivery | Информация по услугам/Доставка покупателю | number ||
+|| LAAS_DELIVERY | laasDelivery | Информация по услугам/Доставка товаров для внешней площадки | number ||
 || BUSINESS_DELIVERY | businessDelivery | Информация по услугам/Доставка товаров бизнесу | number ||
 || EXPRESS_DELIVERY | expressDelivery | Информация по услугам/Экспресс-доставка покупателю | number ||
 || PAYMENT_ACCEPTING | paymentAccepting | Информация по услугам/Приём платежа покупателя | number ||

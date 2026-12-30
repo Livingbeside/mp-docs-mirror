@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: e10f6780c2a1859b
+content_sha: b2e5186ba62b3756
 ---
 
 # Получить информацию об отправлении по идентификатору
@@ -89,6 +89,9 @@ content_sha: e10f6780c2a1859b
     - `name` — string. Название товара.
     - `offer_id` — string. Идентификатор товара в системе продавца — артикул.
     - `quantity` — integer<int32>. Количество товара.
+    - `selling_price` — object. Цена реализации.
+      - `amount` — string. Сумма.
+      - `currency` — string. Валюта.
     - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.
     - `weight_max` — number<double>. Максимальный вес экземпляра.
   - `status` — string. Статус отправления: - `acceptance_in_progress` — идёт приёмка; - `arbitration` — арбитраж; - `awaiting_approve` — ожидает подтверждения; - `awaiting_deliver` — ожидает отгрузки; - `awaiting_packaging` — ожидает упаковки; - `awaiting_registration` — ожидает регистрации; - `cancelled` — отменено; - `client_arbitration` — клиентский арбитраж доставки; - `delivered` — доставлено; - `delivering` — доставляется; - `driver_pickup` — у водителя; - `not_accepted` — не принято на сортировочном центре.

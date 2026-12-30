@@ -2,8 +2,8 @@
 title: Информация о регионе
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/regions/searchRegionsById.md"
-fetched_at: "2026-12-29T02:47:10Z"
-content_sha: f24d3d4371d834be
+fetched_at: "2026-12-30T02:45:25Z"
+content_sha: 6c89fc25de194507
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/regions/searchRegionsById.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
 
 <!-- source: ru/api/regions/searchRegionsById.md -->
 <div class="openapi">
@@ -148,15 +148,12 @@ _regionId_{.json-schema-reset .json-schema-property .json-schema-required}
 
 ```json translate=no
 {
-  "regions": [
-    {
-      "id": 0,
-      "name": "example",
-      "type": "OTHER",
-      "parent": null
-    }
-  ],
-  "region": null
+  "region": {
+    "id": 0,
+    "name": "example",
+    "type": "OTHER",
+    "parent": null
+  }
 }
 ```
 
@@ -181,41 +178,6 @@ _region_{.json-schema-reset .json-schema-property .json-schema-required}
   "type": "OTHER",
   "parent": null
 }
-```
-
-{% endcut %}
-{.table-cell}
-||
-||
-
-_regions_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: [RegionDTO](#entity-RegionDTO)[] &#124; null
-
-Регион доставки.
-
-{% note warning "Параметр устарел и будет отключен 19.10.2026." %}
-
-В массиве всегда возвращается один регион, используйте поле `region` вместо него.
-
-{% endnote %}
-
-
-_Min items:_{.json-schema-reset .json-schema-assertion} `1`
-
-_Max items:_{.json-schema-reset .json-schema-assertion} `1`
-
-{% cut "**Example**" %}{.json-schema-example}
-
-```json translate=no
-[
-  {
-    "id": 0,
-    "name": "example",
-    "type": "OTHER",
-    "parent": null
-  }
-]
 ```
 
 {% endcut %}

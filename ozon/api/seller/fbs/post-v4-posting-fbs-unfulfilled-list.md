@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: bcecd44db501e0e2
+content_sha: 268a4b7e3007dcfd
 ---
 
 # Получить список необработанных отправлений
@@ -188,6 +188,9 @@ content_sha: bcecd44db501e0e2
     - `product_color` — string. Цвет товара.
     - `quantity` — integer<int32>. Количество товара в отправлении.
     - `sealing_allowed` — boolean. `true`, если товар можно опломбировать.
+    - `selling_price` — object. Цена реализации.
+      - `amount` — integer<int64>. Сумма.
+      - `currency` — string. Валюта.
     - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.
     - `weight` — number<double>. Вес товара в упаковке.
   - `prr_option` — string. Код услуги погрузочно-разгрузочных работ: - `lift` — подъём на лифте; - `stairs` — подъём по лестнице; - `none` — покупатель отказался от услуги, поднимать товары не нужно; - `delivery_default` — доставка включена в стоимость, по условиям оферты нужно доставить товар на этаж. Для КГТ-отправлений с доставкой силами продавца или интегрированной службой.

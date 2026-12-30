@@ -2,8 +2,8 @@
 title: Список магазинов пользователя
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/campaigns/getCampaigns.md"
-fetched_at: "2026-12-29T02:45:44Z"
-content_sha: ff2522ed4c1f13e7
+fetched_at: "2026-12-30T02:44:28Z"
+content_sha: a0d2cfa784a00855
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/campaigns/getCampaigns.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
 
 <!-- source: ru/api/campaigns/getCampaigns.md -->
 <div class="openapi">
@@ -313,7 +313,6 @@ _Example:_{.json-schema-reset .json-schema-example} ``
     {
       "domain": "example",
       "id": 1,
-      "clientId": 0,
       "business": {
         "id": 1,
         "name": "example"
@@ -355,7 +354,6 @@ _campaigns_{.json-schema-reset .json-schema-property .json-schema-required}
   {
     "domain": "example",
     "id": 1,
-    "clientId": 0,
     "business": {
       "id": 1,
       "name": "example"
@@ -593,22 +591,6 @@ _business_{.json-schema-reset .json-schema-property}
 ||
 ||
 
-_clientId_{.json-schema-reset .json-schema-property .json-schema-deprecated}_[ ](*Deprecated)_{.openapi-deprecated .openapi-deprecated-compact}
-{.table-cell}|
-**Type**: integer
-
-{% note warning "Параметр устарел и будет отключен 05.10.2026." %}
-
- 
-
-{% endnote %}
-
-Идентификатор плательщика в Яндекс Балансе.
-
-{.table-cell}
-||
-||
-
 _domain_{.json-schema-reset .json-schema-property}
 {.table-cell}|
 **Type**: string
@@ -666,7 +648,6 @@ _Enum:_{.json-schema-reset .json-schema-value} `FBS`, `FBY`, `DBS`, `LAAS`
 {
   "domain": "example",
   "id": 1,
-  "clientId": 0,
   "business": {
     "id": 1,
     "name": "example"

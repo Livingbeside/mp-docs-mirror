@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-prodavcov/sozdanie-zakaza-v-lichnom-kabinete-prodavca
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/sozdanie-zakaza-v-lichnom-kabinete-prodavca"
-updated: "2026-11-13 09:54:08"
+updated: "2026-12-29 15:39:17"
 doc_id: 77550
-fetched_at: "2026-11-14T02:49:10Z"
-content_sha: 33265cffdccd60a7
+fetched_at: "2026-12-30T02:41:35Z"
+content_sha: a94ebe22ab849a55
 ---
 
 # Создание заказа в личном кабинете продавца
@@ -58,7 +58,7 @@ FBO-заказы будут доступны в разделе **[FBO → Зак
 
 **на FBO** — в разделе **[Заказы со склада Ozon](https://seller.ozon.ru/app/postings/fbo)** по отправлениям во всех статусах кроме **Передаем курьеру** и** Курьер в пути**.
 
-После отмены восстановить заказ не получится. Отмены не повлияют на ваш рейтинг.
+После отмены восстановить заказ не получится. Отмены не приведут к штрафам.
 
 Также покупатель может отказаться от заказа при получении или не забирать его из пункта выдачи — после окончания срока хранения вернём заказ обратно.
 

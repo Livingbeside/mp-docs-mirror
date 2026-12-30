@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-biznesa/ozon-dostavka-dlya-biznesa-osobennosti
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-biznesa/ozon-dostavka-dlya-biznesa-osobennosti"
-updated: "2026-12-25 12:12:35"
+updated: "2026-12-29 15:41:25"
 doc_id: 72831
-fetched_at: "2026-12-26T02:51:53Z"
-content_sha: 1f233c639345e4e0
+fetched_at: "2026-12-30T02:41:35Z"
+content_sha: 6f76abcae9ab462c
 ---
 
 # Ozon Доставка для бизнеса: особенности работы
@@ -88,7 +88,7 @@ Ozon доставляет заказ покупателю — в ПВЗ или �
 
 # Сколько стоят услуги Ozon Доставки для бизнеса
 
-При работе с сервисом нет платы за продажу на Ozon, так как продаёте со своей площадки.
+При работе с сервисом нет платы за продажу на Ozon, так как продаёте со своей площадки, а также штрафов за нарушение сроков отгрузки, отмены по вине продавца и превышение индекса ошибок. Рейтинга продавца, как на маркетплейсе Ozon, в Ozon Доставке тоже нет.
 
 Будем брать плату за услуги:
 

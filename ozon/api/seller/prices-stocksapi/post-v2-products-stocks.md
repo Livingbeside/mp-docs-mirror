@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 8257101da1edcc2d
+content_sha: fa59f07fde59f663
 ---
 
 # Обновить количество товаров на складах
@@ -42,10 +42,6 @@ content_sha: 8257101da1edcc2d
 **Тело запроса** (`application/json`):
 
 - `stocks` — array[object] **обязательный**. Информация о товарах на складах.
-  - `offer_id` — string. Идентификатор товара в системе продавца — артикул.
-  - `product_id` — integer<int64> **обязательный**. Идентификатор товара в системе Ozon — `product_id`.
-  - `stock` — integer<int64> **обязательный**. Количество товара в наличии без учёта зарезервированных товаров.
-  - `warehouse_id` — integer<int64> **обязательный**. Идентификатор склада, полученный из метода [/v1/warehouse/list](#operation/WarehouseAPI_WarehouseList).
 
 ## Ответы
 

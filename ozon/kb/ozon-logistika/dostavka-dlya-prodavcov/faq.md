@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /ozon-logistika/dostavka-dlya-prodavcov/faq
 source: "https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/faq"
-updated: "2026-11-06 09:21:16"
+updated: "2026-12-29 15:40:38"
 doc_id: 36167
-fetched_at: "2026-11-07T02:53:28Z"
-content_sha: f5f08a3de70a2f15
+fetched_at: "2026-12-30T02:41:35Z"
+content_sha: d5fc71c843a1e9c6
 ---
 
 # Вопросы и ответы об Ozon Доставке для продавцов
@@ -63,6 +63,22 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 Подключение к Ozon Доставке — бесплатное. Возьмём плату только за фактически оказанные услуги доставки заказов.
 
 [Подробнее о расходах на Ozon Доставку](/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dostavku-cherez-ozon-logistiku)
+
+### Есть ли штрафы и рейтинг, как на Ozon?
+
+Нет. В Ozon Доставке нет рейтинга продавца, как на маркетплейсе Ozon, а также штрафов:
+
+за просроченные отгрузки;
+
+за отмены по вине продавца;
+
+за превышение индекса ошибок;
+
+за жалобы покупателей на недовложения и пересорт;
+
+за увеличенное время отгрузки.
+
+Но штрафы за нарушения правил для товаров действуют и здесь — например, за[ запрещённый товар](https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/rashody-na-dop-uslugi#%D1%88%D1%82%D1%80%D0%B0%D1%84-%D0%B7%D0%B0-%D0%B7%D0%B0%D0%BF%D1%80%D0%B5%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B8-%D1%82%D0%BE%D0%B2%D0%B0%D1%80).
 
 ### Можно ли подключить курьерскую доставку?
 
@@ -177,7 +193,7 @@ _Главная / Ozon Доставка / Ozon Доставка для прод�
 
 **на FBO** — в разделе **[Заказы со склада Ozon](https://seller.ozon.ru/app/postings/fbo)**** **по отправлениям во всех статусах кроме** Передаем курьеру и Курьер в пути.**
 
-После отмены восстановить заказ не получится. Отмены не повлияют на ваш рейтинг.
+После отмены восстановить заказ не получится. Отмены не приведут к штрафам.
 
 [Подробнее об отмене заказа](https://seller-edu.ozon.ru/libra/ozon-logistika/dostavka-dlya-prodavcov/sozdanie-zakaza-v-lichnom-kabinete-prodavca#%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D1%82%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0)
 

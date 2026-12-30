@@ -14,7 +14,7 @@ tags:
 spec_version: LATEST
 source: "https://yandex.ru/dev/market/partner-api/"
 deprecated: false
-content_sha: 20f8d132cafe83be
+content_sha: 875d577865a80b46
 ---
 
 # Информация о регионе
@@ -37,11 +37,6 @@ content_sha: 20f8d132cafe83be
 
 **200** — Найденный регион.
 
-- `regions` — array[object]. Регион доставки. {% note warning "Параметр устарел и будет отключен 19.10.2026." %} В массиве всегда возвращается один регион, используйте поле `region` вместо него. {% endnote %}
-  - `id` — integer<int64> **обязательный**. Идентификатор региона.
-  - `name` — string **обязательный**. Название региона.
-  - `type` — string (OTHER, CONTINENT, REGION, COUNTRY, COUNTRY_DISTRICT, REPUBLIC, CITY, VILLAGE, CITY_DISTRICT, SUBWAY_STATION, REPUBLIC_AREA) **обязательный**. Тип региона.
-  - `parent` — object. (циклическая ссылка ./RegionDTO.yaml)
 - `region` — object **обязательный**. Регион доставки.
   - `id` — integer<int64> **обязательный**. Идентификатор региона.
   - `name` — string **обязательный**. Название региона.

@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 78aab9abb88d8e9b
+content_sha: d0451a0a506749fe
 ---
 
 # Получить информацию об отправлении по идентификатору
@@ -174,6 +174,9 @@ content_sha: 78aab9abb88d8e9b
     - `name` — string. Название.
     - `offer_id` — string. Идентификатор товара в системе продавца — артикул.
     - `price` — string. Цена товара с учётом скидок — это значение показывается на карточке товара.
+    - `selling_price` — object. Цена реализации.
+      - `amount` — integer<int64>. Сумма.
+      - `currency` — string. Валюта.
     - `jw_uin` — array of strings. Уникальный идентификационный номер (УИН) ювелирного изделия.
     - `currency_code` — string. Валюта ваших цен. Совпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань.
     - `is_blr_traceable` — boolean. Признак прослеживаемости товара.
@@ -240,9 +243,6 @@ content_sha: 78aab9abb88d8e9b
     - `tariff_charge` — object. Скидка или надбавка.
       - `amount` — string. Сумма.
       - `currency` — string. Валюта.
-    - `tariff_deadline_at` — string<date-time>. Дата и время окончания этапа тарификации. После этой даты автоматически начинается следующий этап.
-    - `tariff_rate` — number<double>. Процент скидки или надбавки.
-    - `tariff_type` — string. Тип тарификации.
 
 **400** — Неверный параметр
 

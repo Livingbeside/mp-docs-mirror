@@ -4,10 +4,10 @@ marketplace: ozon
 kind: article
 path: /seller-rating/podpiska-premium-pro
 source: "https://seller-edu.ozon.ru/libra/seller-rating/podpiska-premium-pro"
-updated: "2026-12-24 08:29:00"
+updated: "2026-12-29 15:47:43"
 doc_id: 30502
-fetched_at: "2026-12-25T02:38:27Z"
-content_sha: e2674fffe7b646e7
+fetched_at: "2026-12-30T02:41:34Z"
+content_sha: 69fef4387826b235
 ---
 
 # Подписка Premium Pro
@@ -61,6 +61,7 @@ Premium Pro — это подписка для продавцов, которы�
 | Метки на товары. | ✔ | ✔ |
 | Инструменты кабинета бренда по подписке Premium Brand. Для этого нужно подать заявку на представительство и загрузить подтверждающие документы. Если пройдёте проверку, получите доступ к функционалу личного кабинета. | ✔ | ✔ |
 | Приоритетная поддержка в чатах. | ✔ | ✔ |
+| Голосовые сообщения в чате с поддержкой. | − | ✔ |
 | Обучение на образовательной платформе — получите доступ к эксклюзивным курсам и новым материалам, которые мы будем выпускать. | ✔ | ✔ |
 | **Аналитика в подписках от ООО «Озон Технологии»** |  |  |
 | Доступ к программному обеспечению «Расширенная Аналитика»: [Продажи моих товаров](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/prodaji/grafiki);[Акции](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/promo?tag=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0);[Тренды](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/trends?tag=%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0&page=2);[Конкуренты](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/competitive-position);[Воронка продаж](https://seller-edu.ozon.ru/analytics-and-metrics/graphs/prodaji/voronka_prodazh);[Категории](https://seller-edu.ozon.ru/analytics-and-metrics/analytics-for-premium/category-comparison);[Товары на Ozon](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/ozon-bestsellers-copy);[Распродано](https://seller-edu.ozon.ru/analytics-and-metrics/what-to-sell/rasprodano). | В расширенной конфигурации, для всех сотрудников. | В максимальной конфигурации, для всех сотрудников. |

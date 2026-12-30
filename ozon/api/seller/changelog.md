@@ -5,12 +5,21 @@ tag: News
 group: Обновления
 kind: changelog
 source: "https://docs.ozon.ru/api/seller/"
-content_sha: 0cb5908461757ffb
+content_sha: 899e7263a2fa6d5a
 ---
 
 # Обновления
 
 Следите за обновлениями документации на платформе для разработчиков [Ozon for dev](https://dev.ozon.ru/).
+
+## 29 декабря 2026
+
+| Метод | Изменение |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| [/v2/products/stocks](#operation/ProductAPI_ProductsStocksV2) | Обновили описание параметра `stocks.product_id` в запросе метода. |
+| [/v3/posting/fbs/get](#operation/PostingAPI_GetFbsPostingV3)<br>[/v2/posting/fbo/get](#operation/PostingAPI_GetFboPosting) | Добавили параметр `result.products.selling_price` в ответ методов. |
+| [/v4/posting/fbs/unfulfilled/list](#operation/PostingFbsUnfulfilledList)<br>[/v4/posting/fbs/list](#operation/PostingFbsList)<br>[/v1/posting/fbp/list](#operation/PostingFbpList)<br>[/v3/posting/fbo/list](#operation/PostingFboList) | Добавили параметр `postings.products.selling_price` в ответ методов. |
+| [/v1/posting/fbp/get](#operation/GetFbpPosting) | Добавили параметр `posting.products.selling_price` в ответ метода. |
 
 ## 25 декабря 2026
 

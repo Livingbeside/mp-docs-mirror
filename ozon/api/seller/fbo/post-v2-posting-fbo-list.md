@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: true
-content_sha: 0361ddfe5e6c8556
+content_sha: 71afdf679994747b
 ---
 
 # Список отправлений
@@ -99,6 +99,9 @@ content_sha: 0361ddfe5e6c8556
     - `offer_id` — string. Идентификатор товара в системе продавца — артикул.
     - `currency_code` — string. Валюта ваших цен. Совпадает с валютой, которая установлена в настройках личного кабинета. Возможные значения: - `RUB` — российский рубль, - `BYN` — белорусский рубль, - `KZT` — тенге, - `EUR` — евро, - `USD` — доллар США, - `CNY` — юань.
     - `price` — string. Цена товара.
+    - `selling_price` — object. Цена реализации.
+      - `amount` — string. Сумма.
+      - `currency` — string. Валюта.
     - `is_marketplace_buyout` — boolean. `true`, если Ozon выкупил товар. [Подробнее о выкупе товаров в Базе знаний продавца](https://seller-edu.ozon.ru/commissions-tariffs/commissions-tariffs-ozon/prodaji-tovarov-v-eaes-i-drugie-strany#какие-товары-выкупает-ozon)
     - `quantity` — integer<int64>. Количество товара в отправлении.
     - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.

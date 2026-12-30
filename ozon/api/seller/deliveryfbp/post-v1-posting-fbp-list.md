@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 69dec7453fb8f4fe
+content_sha: 7bfe069d5beef7f6
 ---
 
 # Получить список отправлений
@@ -91,6 +91,9 @@ content_sha: 69dec7453fb8f4fe
       - `currency` — string. Валюта.
     - `quantity` — integer<int32>. Количество товара в отправлении.
     - `seller_price` — object. Цена для продавца с учётом скидок Ozon.
+      - `amount` — string. Сумма.
+      - `currency` — string. Валюта.
+    - `selling_price` — object. Цена реализации.
       - `amount` — string. Сумма.
       - `currency` — string. Валюта.
     - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.

@@ -9,7 +9,7 @@ tags:
 spec_version: 2.1
 source: "https://docs.ozon.ru/api/seller/"
 deprecated: false
-content_sha: 77e8ddec03554681
+content_sha: 242411098d4049a2
 ---
 
 # Получить список отправлений
@@ -110,6 +110,9 @@ content_sha: 77e8ddec03554681
       - `amount` — string. Сумма.
       - `currency` — string. Валюта.
     - `quantity` — integer<int64>. Количество товара в отправлении.
+    - `selling_price` — object. Цена реализации.
+      - `amount` — integer<int64>. Сумма.
+      - `currency` — string. Валюта.
     - `sku` — integer<int64>. Идентификатор товара в системе Ozon — SKU.
   - `status` — string. Статус отправления: - `awaiting_packaging` — ожидает упаковки; - `awaiting_deliver` — ожидает отгрузки; - `delivering` — доставляется; - `delivered` — доставлено; - `cancelled` — отменено.
   - `substatus` — string. Подстатус отправления: - `posting_split_pending`, `posting_created` — создано; - `posting_packing` — на упаковке; - `posting_transferring_to_delivery` — передаётся в доставку; - `posting_on_way_to_city` — на пути в город доставки; - `posting_returned_to_warehouse` — возвращено на склад; - `posting_transferred_to_courier_service` — передаётся в службу доставки; - `posting_in_courier_service` — курьер в пути; - `posting_on_way_to_pickup_point` — в пути в пункт выдачи; - `posting_in_pickup_point` — в пункте выдачи; - `posting_delivered` — доставлено курьером; - `posting_received` — получено в пункте выдачи; - `posting_canceled` — отменено.

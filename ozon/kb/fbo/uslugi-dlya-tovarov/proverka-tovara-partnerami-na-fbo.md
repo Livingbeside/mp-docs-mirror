@@ -4,15 +4,17 @@ marketplace: ozon
 kind: article
 path: /fbo/uslugi-dlya-tovarov/proverka-tovara-partnerami-na-fbo
 source: "https://seller-edu.ozon.ru/libra/fbo/uslugi-dlya-tovarov/proverka-tovara-partnerami-na-fbo"
-updated: "2026-12-21 19:26:47"
+updated: "2026-12-29 09:40:03"
 doc_id: 98161
-fetched_at: "2026-12-22T02:51:57Z"
-content_sha: e6f7abd08e8a2a6c
+fetched_at: "2026-12-30T02:41:35Z"
+content_sha: 959f5447d9075a41
 ---
 
 # Пломбирование и проверка товара партнёрами на FBO
 
 _Главная / Продажа со склада Ozon (FBO) / Услуги для товаров_
+
+# Видео «FBO: пломбы для защиты от подмен»
 
 Проверка товара партнёрами — это услуга, которая позволяет защитить товар от подмены. Продавец закрепляет пломбы на товарах до отгрузки поставки, а сотрудники ПВЗ проверяют её целостность и сверяют её идентификатор с данными, который указал продавец при выдаче и возврате товара. Это работает так:
 

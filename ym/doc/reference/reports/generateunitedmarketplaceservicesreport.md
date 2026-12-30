@@ -2,8 +2,8 @@
 title: Отчет по стоимости услуг
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md"
-fetched_at: "2026-12-29T02:46:57Z"
-content_sha: b51c86d8ecb494fb
+fetched_at: "2026-12-30T02:45:08Z"
+content_sha: 5142f2e5e4c6721a
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22909008
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
 
 {% note warning "Структура и содержание отчетов могут изменяться без предварительного уведомления" %}
 
@@ -49,14 +49,14 @@ searchParams:
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
+        /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportFormatType
   - description: Язык отчета или документа.
     name: language
     in: query
     required: false
     schema:
       $ref: >-
-        /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
+        /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/reports/schemas.yaml#/ReportLanguageType
 headers: []
 body: |-
   {
@@ -160,12 +160,12 @@ schema:
         format: int64
         minimum: 1
   $defs:
-    /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Year:
+    /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Year:
       description: Год.
       type: integer
       format: int32
       example: 2025
-    /home/sandbox/.ya/build/build_root/aljr/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Month:
+    /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/common/schemas.yaml#/Month:
       description: Номер месяца.
       type: integer
       format: int32
@@ -941,6 +941,43 @@ servicePriceBeforeTariff
 number
 ||
 || LOCALITY_COEFFICIENT | localityCoefficient | Информация об услуге/Коэффициент локальности | number ||
+|| SERVICE_DATE_TIME | serviceDateTime | Информация об услуге/Дата и время оказания услуги | string ||
+|| ACT_DATE | actDate | Информация об услуге/Дата формирования акта | string ||
+|| SERVICE_PRICE | servicePrice | Информация об услуге/Стоимость услуги | number ||
+|#
+
+{% endcut %}
+
+{% cut "Лист **Доставка для внешней площадки** (файл **laas_delivery**)" %}
+
+#|
+|| **Название колонки в CSV** | **Название колонки в JSON** | **Название колонки в XLSX** | **Тип значения** ||
+|| BUSINESS_ID | businessId | Информация о бизнесе/ID бизнес-аккаунта | integer ||
+|| PLACEMENT_MODEL | placementModel | Информация о бизнесе/Модели работы | string ||
+|| PARTNER_ID | partnerId | Информация о бизнесе/ID магазинов | integer ||
+|| PARTNER_NAME | partnerName | Информация о бизнесе/Названия магазинов | string ||
+|| INN | inn | Информация о бизнесе/ИНН | string ||
+|| PLACEMENT_CONTRACT | placementContract | Информация о бизнесе/Номера договоров на размещение | string ||
+|| PROMOTION_CONTRACT | promotionContract | Информация о бизнесе/Номера договоров на продвижение | string ||
+|| ORDER_ID | orderId | Информация о заказе и товаре/Номер заказа или отгрузки | string ||
+||
+ORDER_CREATION_DATE_TIME
+|
+orderCreationDateTime
+|
+Информация о заказе и товаре/Дата создания заказа
+|
+string
+||
+|| CARGO_PLACE_TYPE | cargoPlaceType | Информация о заказе и товаре/Тип грузоместа | string ||
+|| COUNT | count | Информация о заказе и товаре/Количество, шт. | integer ||
+|| DIMENSIONAL_WEIGHT | dimensionalWeight | Информация о заказе и товаре/Объёмный вес, кг | number ||
+|| SERVICE_NAME | serviceName | Информация об услуге/Услуга | string ||
+|| FROM | from | Информация об услуге/Откуда | string ||
+|| TO | to | Информация об услуге/Куда | string ||
+|| DELIVERY_TYPE | deliveryType | Информация об услуге/Способ доставки | string ||
+|| TARIFF | tariff | Информация об услуге/Тариф за шт. | number ||
+|| UNIT | unit | Информация об услуге/Единица измерения | string ||
 || SERVICE_DATE_TIME | serviceDateTime | Информация об услуге/Дата и время оказания услуги | string ||
 || ACT_DATE | actDate | Информация об услуге/Дата формирования акта | string ||
 || SERVICE_PRICE | servicePrice | Информация об услуге/Стоимость услуги | number ||

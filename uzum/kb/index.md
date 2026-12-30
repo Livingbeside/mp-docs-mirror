@@ -2,7 +2,7 @@
 title: Инструкция для продавцов Uzum Market — оглавление
 marketplace: uzum
 source: "https://seller.uzum.uz/manual/"
-content_sha: 3fefa9e4810811bc
+content_sha: 01a3a70794ecf0d4
 ---
 
 # Инструкция для продавцов Uzum Market
@@ -88,6 +88,12 @@ content_sha: 3fefa9e4810811bc
   - 1.1 Принципы работы Uzum Market
   - 1.2 Как работает фулфилмент Uzum
 - [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-16/uz.md)
+  - 1.1 Uzum Market ning ishlash printsiplari
+  - 1.2 Uzum fulfilment qanday ishlaydi
+- [1. Как работает Uzum Market для продавцов](editions/2026-12-20.md)
+  - 1.1 Принципы работы Uzum Market
+  - 1.2 Как работает фулфилмент Uzum
+- [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-20/uz.md)
   - 1.1 Uzum Market ning ishlash printsiplari
   - 1.2 Uzum fulfilment qanday ishlaydi
 - [2. Требования к товарам и поставщикам](2-seller-requirements.md)
@@ -1139,6 +1145,46 @@ content_sha: 3fefa9e4810811bc
   - 5.16 Mahsulotning qadoqdagi vazn-gabarit tavsiflarini (VGT) kiritish
   - 5.17 Majburiy standart RUS o‘lchamiga muvofiqligi
   - 5.18 O‘lchamlar jadvalini to‘ldirish yo‘riqnomasi
+- [5. Создание карточек товара](editions/2026-12-20/5-product-creation.md)
+  - Зачем соблюдать правила
+  - 5.1 Общие правила оформления карточек
+  - 5.2 Категория товара
+  - 5.3 Название
+  - 5.4 Бренд
+  - 5.5 НДС
+  - 5.6 Описание
+  - 5.7 Фото и видео
+  - 5.8 Краткое описание
+  - 5.9 Характеристики
+  - 5.10 Дополнительные поля
+  - 5.11 SKU
+  - 5.12 Штрихкод
+  - 5.13 ИКПУ
+  - 5.14 Цена
+  - 5.15 Свойства для фильтров
+  - 5.16 ВГХ — вес и габариты
+  - 5.17 Соответствие обязательному стандартному размеру RUS
+  - 5.18 Инструкция по заполнению размерной сетки
+- [5. Tovar kartochkalarini yaratish](editions/2026-12-20/uz/5-product-creation.md)
+  - Nima uchun qoidalarga rioya qilish kerak?
+  - 5.1 Kartochkalarni rasmiylashtirishning umumiy qoidalari
+  - 5.2 Tovar toifasi
+  - 5.3 Nomlanish
+  - 5.4 Brend
+  - 5.5 QQS
+  - 5.6 Tavsif
+  - 5.7 Rasm va video
+  - 5.8 Tovarning qisqacha tavsifi
+  - 5.9 Xususiyatlar
+  - 5.10 Qo‘shimcha maydonlar
+  - 5.11 SKU
+  - 5.12 Shtrixkod
+  - 5.13 MXIK
+  - 5.14 Narx
+  - 5.15 Filtrlar uchun tovar xususiyatlari
+  - 5.16 VGX — og‘irlik va o‘lchamlar
+  - 5.17 Majburiy standart RUS o‘lchamiga moslik
+  - 5.18 O‘lchamlar jadvalini to‘ldirish bo‘yicha yo‘riqnoma
 - [6. Подготовка и отправка товаров на склад](6-product-preparation.md)
   - 6.1 Проверка и упаковка товара
   - 6.2 Формирование и печать этикетки
@@ -1947,6 +1993,22 @@ content_sha: 3fefa9e4810811bc
   - 11.4 Bust TOP
   - 11.5 Buyurtmalarni ko‘paytirish
   - 11.6 Reklama havolalari
+- [11. Продвижение товаров и магазинов](editions/2026-12-20/10-promotion.md)
+  - 11.1 Акции
+  - 11.2 Промокоды
+  - 11.3 Календарь акций
+  - 11.4 Буст в ТОП
+  - 11.5 Буст заказов
+  - 11.6 Рекламные ссылки
+  - 11.7 Артикулы
+- [11. Tovar va do‘konlar yuksalishi](editions/2026-12-20/uz/10-promotion.md)
+  - 11.1 Aksiyalar
+  - 11.2 Prоmоkоdlar
+  - 11.3 Aksiyalar taqvimi
+  - 11.4 Bust TOP
+  - 11.5 Buyurtmalarni ko‘paytirish
+  - 11.6 Reklama shartnomasi bo‘yicha hisobdan chiqarish
+  - 11.7 Аrtikul
 - [12. Работа с Аналитикой](11-analytics.md)
   - 12.1 Как работать с воронкой продаж
   - 12.2 Как работать с анализом событий
