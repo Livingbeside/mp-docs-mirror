@@ -2,8 +2,8 @@
 title: Получение информации о нескольких отгрузках
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/reference/shipments/searchShipments.md"
-fetched_at: "2026-12-30T02:44:52Z"
-content_sha: 8f90a3385372c213
+fetched_at: "2026-12-31T02:46:34Z"
+content_sha: 54a2f91981f1f770
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/reference/shipments/searchShipments.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22935751
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22935751
 
 <!-- source: ru/api/shipments/searchShipments.md -->
 <div class="openapi">
@@ -137,7 +137,7 @@ schema:
       type: boolean
       default: true
   $defs:
-    /home/sandbox/.ya/build/build_root/n4ui/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/shipments/schemas.yaml#/ShipmentStatusType:
+    /home/sandbox/.ya/build/build_root/fk11/00000c/market/mbi/docs/partner-api/docfiles/__docsbuild/.tmp_input/ru/openapi/partner-api-spec/shipments/schemas.yaml#/ShipmentStatusType:
       description: |
         Статус отгрузки:
 

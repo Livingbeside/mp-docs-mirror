@@ -2,7 +2,7 @@
 title: Инструкция для продавцов Uzum Market — оглавление
 marketplace: uzum
 source: "https://seller.uzum.uz/manual/"
-content_sha: 01a3a70794ecf0d4
+content_sha: e374a9fd53e8af40
 ---
 
 # Инструкция для продавцов Uzum Market
@@ -94,6 +94,12 @@ content_sha: 01a3a70794ecf0d4
   - 1.1 Принципы работы Uzum Market
   - 1.2 Как работает фулфилмент Uzum
 - [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-20/uz.md)
+  - 1.1 Uzum Market ning ishlash printsiplari
+  - 1.2 Uzum fulfilment qanday ishlaydi
+- [1. Как работает Uzum Market для продавцов](editions/2026-12-29.md)
+  - 1.1 Принципы работы Uzum Market
+  - 1.2 Как работает фулфилмент Uzum
+- [1. Uzum Market sotuvchilar uchun qanday ishlaydi?](editions/2026-12-29/uz.md)
   - 1.1 Uzum Market ning ishlash printsiplari
   - 1.2 Uzum fulfilment qanday ishlaydi
 - [2. Требования к товарам и поставщикам](2-seller-requirements.md)
@@ -1855,6 +1861,18 @@ content_sha: 01a3a70794ecf0d4
   - 8.4 Как работают возвраты FBS
   - 8.5 Что такое рейтинг продавца по FBS
 - [8. FBS sxemasi bo‘yicha buyurtmalar bilan ishlash](editions/2026-12-16/uz/8-fbs.md)
+  - 8.1 FBS bo‘yicha sotish qanday boshlanadi
+  - 8.2 Ombor qanday yaratiladi va sozlanadi
+  - 8.3 FBS buyurtmarlari bilan qanday ishlanadi
+  - 8.4 FBS qaytarishlari qanday ishlaydi
+  - 8.5 Sotuvchining FBS bo‘yicha reytingi nima
+- [8. Работа с заказами по схеме FBS](editions/2026-12-29/8-fbs.md)
+  - 8.1 Как начать продавать по FBS
+  - 8.2 Как создать и настроить склад
+  - 8.3 Как работать с заказами FBS
+  - 8.4 Как работают возвраты FBS
+  - 8.5 Что такое рейтинг продавца по FBS
+- [8. FBS sxemasi bo‘yicha buyurtmalar bilan ishlash](editions/2026-12-29/uz/8-fbs.md)
   - 8.1 FBS bo‘yicha sotish qanday boshlanadi
   - 8.2 Ombor qanday yaratiladi va sozlanadi
   - 8.3 FBS buyurtmarlari bilan qanday ishlanadi

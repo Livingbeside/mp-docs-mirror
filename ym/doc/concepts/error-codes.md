@@ -2,8 +2,8 @@
 title: Типы ошибок и что с ними делать
 marketplace: yandex-market
 source: "https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md"
-fetched_at: "2026-12-30T02:44:13Z"
-content_sha: ebe214e7f0889197
+fetched_at: "2026-12-31T02:45:58Z"
+content_sha: 7fe0246b87b0c155
 ---
 
 ---
@@ -17,14 +17,14 @@ alternate:
   - href: https://yandex.ru/dev/market/partner-api/doc/ru/concepts/error-codes.md
     type: text/markdown
     title: Markdown version
-  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
+  - href: https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22935751
     rel: describedby
 ---
 > **Documentation capabilities:** Search, read sources, and browse this documentation: [agent guide](https://yandex.ru/dev/market/partner-api/doc/docs-api/public/v1/overview?project=common%2Fdev-market-partner-api&lang=ru&installation=external).
 
 > **MCP server:** Connect to <https://yandex.ru/docs/mcp> (Streamable HTTP) and pass the documentation URL to `search_docs`, `read_doc` or `read_toc`.
 
-> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22920087
+> **Documentation Index:** Fetch the complete configuration index at https://yandex.ru/dev/market/partner-api/doc/ru/llms.txt?revision=r22935751
 
 # Типы ошибок и что с ними делать
 
@@ -213,6 +213,9 @@ alternate:
 ||**Status change was forbidden for client role = 'role'** | Изменение статуса заказа запрещено для роли клиента. | — | [PUT v2/campaigns/{campaignId}/orders/{orderId}/status](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/updateOrderStatus.md) ||
 
 ||**Status not allowed: 'status'** | Перевод заказа в передаваемый статус не допускается. | Проверьте корректность передаваемого статуса заказа. Допускается перевод заказа в статусы `PROCESSING`, `CANCELLED`, `DELIVERY`, `PICKUP`, `DELIVERED`.| [PUT v2/campaigns/{campaignId}/orders/{orderId}/status](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/updateOrderStatus.md) ||
+
+||**Statuses \['statuses'\ are not allowed**] | По указанным статусам нельзя фильтровать заказы. | Уберите перечисленные в ошибке статусы из параметра `status` для магазина или `statuses` для кабинета. Статус `RESERVED` доступен только при запросе заказов магазина по модели LaaS. | [GET v2/campaigns/{campaignId}/orders](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getOrders.md)
+[POST v1/businesses/{businessId}/orders](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/getBusinessOrders.md) ||
 
 ||**String (value) is not a valid country code according to ISO 3166-1 alpha-2** | Недопустимый код страны. | Укажите код страны в формате ISO 3166-1 alpha-2. | [PUT v2/campaigns/{campaignId}/orders/{orderId}/identifiers](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/provideOrderItemIdentifiers.md)
 [PUT v2/campaigns/{campaignId}/orders/{orderId}/boxes](https://yandex.ru/dev/market/partner-api/doc/ru/reference/orders/setOrderBoxLayout.md) ||
