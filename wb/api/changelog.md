@@ -4,8 +4,8 @@ api: wildberries
 kind: changelog
 source: "https://dev.wildberries.ru/release-notes"
 window: последние записи, страница отдаёт не всю историю
-fetched_at: "2026-12-31T02:45:48Z"
-content_sha: 28a6421c7a051e22
+fetched_at: "2027-01-01T02:43:28Z"
+content_sha: 5149e7b043fb6eb3
 ---
 
 # Журнал изменений WB API
@@ -14,9 +14,9 @@ content_sha: 28a6421c7a051e22
 
 # Журнал изменений
 
-2026
+2027
 
-Дек
+Янв
 
 Пн
 
